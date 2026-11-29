@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T02:08:40.449276+00:00",
+  "updated": "2026-11-29T10:20:36.434883+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-11-29T02:08:40.448744+00:00",
+  "quote_updated": "2026-11-29T10:20:36.434370+00:00",
   "quote_date": "2026-11-27",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-11-29T02:08:42.308838+00:00"
+    "updated": "2026-11-29T10:20:38.546763+00:00"
   },
   "vix": {
     "price": "16.55",
@@ -48,26 +48,26 @@
     "key": "BRENT",
     "quote_date": "2026-11-27",
     "label": "Brent Crude",
-    "price": "95.44",
-    "price_raw": 95.44,
+    "price": "90.84",
+    "price_raw": 90.84,
     "prev_close": 91.17,
     "prev_close_fmt": "91.17",
-    "change": 4.27,
-    "change_pct": 4.68,
-    "direction": "up",
+    "change": -0.33,
+    "change_pct": -0.36,
+    "direction": "down",
     "unit": "USD/bbl",
     "range_52w": {
       "low": 58.72,
       "high": 126.1,
       "low_fmt": "58.72",
       "high_fmt": "126.10",
-      "pos_pct": 54.5,
-      "pct_from_high": -24.31
+      "pos_pct": 47.7,
+      "pct_from_high": -27.96
     }
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-11-28",
+    "quote_date": "2026-11-29",
     "label": "INR / USD",
     "price": "92.99",
     "price_raw": 92.99,
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 95.44 USD/bbl (+4.68%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 90.84 USD/bbl (-0.36%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,21 +173,21 @@
         "key": "BRENT",
         "quote_date": "2026-11-27",
         "label": "Brent Crude",
-        "price": "95.44",
-        "price_raw": 95.44,
+        "price": "90.84",
+        "price_raw": 90.84,
         "prev_close": 91.17,
         "prev_close_fmt": "91.17",
-        "change": 4.27,
-        "change_pct": 4.68,
-        "direction": "up",
+        "change": -0.33,
+        "change_pct": -0.36,
+        "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
           "low": 58.72,
           "high": 126.1,
           "low_fmt": "58.72",
           "high_fmt": "126.10",
-          "pos_pct": 54.5,
-          "pct_from_high": -24.31
+          "pos_pct": 47.7,
+          "pct_from_high": -27.96
         }
       },
       "wti": {
@@ -236,12 +236,12 @@
         "key": "GOLD",
         "quote_date": "2026-11-27",
         "label": "Gold",
-        "price": "3,639.60",
-        "price_raw": 3639.6001,
+        "price": "3,668.50",
+        "price_raw": 3668.5,
         "prev_close": 3620.3999,
         "prev_close_fmt": "3,620.40",
-        "change": 19.2002,
-        "change_pct": 0.53,
+        "change": 48.1001,
+        "change_pct": 1.33,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,20 +249,20 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 9.9,
-          "pct_from_high": -34.85
+          "pos_pct": 11.3,
+          "pct_from_high": -34.33
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-11-27",
         "label": "Silver",
-        "price": "43.17",
-        "price_raw": 43.167,
+        "price": "43.70",
+        "price_raw": 43.702,
         "prev_close": 42.085,
         "prev_close_fmt": "42.08",
-        "change": 1.082,
-        "change_pct": 2.57,
+        "change": 1.617,
+        "change_pct": 3.84,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,47 +270,37 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 3.8,
-          "pct_from_high": -64.41
+          "pos_pct": 4.5,
+          "pct_from_high": -63.97
         }
       },
       "catalyst": {
-        "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
-        "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
-        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+        "title": "US-Iran war: Tehran reportedly used Starlink internet service to attack US forces; Musk fumed over unauthorised use",
+        "url": "https://www.livemint.com/companies/news/usiran-war-tehran-reportedly-used-starlink-internet-service-to-attack-us-forces-musk-fumed-over-unauthorised-use-11795927102744.html",
+        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
-        "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html",
+        "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/lic-portfolio-stocks-10-stocks-where-lic-had-the-highest-stake-in-q2-how-many-do-you-own/slideshow/136241053.cms",
-        "companies": [
-          {
-            "name": "LIC",
-            "symbol": "lic"
-          }
-        ],
+        "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
+        "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "Consumer earnings growth to hinge on margin recovery; Titan, Marico top picks: Motilal Oswal",
-        "url": "https://www.cnbctv18.com/market/titan-marico-radico-khaitan-fmcg-it-stocks-tech-mahindra-coforge-persistent-mphasis-motilal-oswal-2-alpha-article-20042668.htm",
-        "companies": [
-          {
-            "name": "Titan",
-            "symbol": "titan"
-          }
-        ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "title": "D-Link India Dividend: 6% Yield, 94% Payout Ratio – Can It Sustain the Generous Returns?",
+        "url": "https://www.ndtvprofit.com/markets/d-link-india-dividend-6-yield-94-payout-ratio-can-it-sustain-the-generous-returns-12391780#publisher=newsstand",
+        "companies": [],
+        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     ],
@@ -333,9 +323,9 @@
         }
       },
       "catalyst": {
-        "title": "How Kotak took on Wall Street giants to dominate India's equity capital markets",
-        "url": "https://www.livemint.com/companies/kotak-investment-banking-carves-out-ecm-top-spot-as-ipo-underwriting-competition-intensifies-11795609285380.html",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Smarter Sourcing, Cost Efficiencies In Focus As ITC Eyes Inflation Before Fresh Price Moves",
+        "url": "https://www.ndtvprofit.com/business/smarter-sourcing-cost-efficiencies-in-focus-as-itc-eyes-inflation-before-fresh-price-moves-12391795#publisher=newsstand",
+        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
         "source": ""
       }
     }
