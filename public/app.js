@@ -635,7 +635,7 @@ function isNearDuplicateStory(s1, s2) {
 // Main Render Function
 function render() {
   const isMonday = new Date().toLocaleDateString('en-US', { ...ist, weekday: 'short' }) === 'Mon';
-  const cutoff = Date.now() / 1000 - (horizon === 'week' ? 7 : isMonday ? 3 : 1) * 86400;
+  let cutoff = Date.now() / 1000 - (horizon === 'week' ? 7 : isMonday ? 3 : 1) * 86400;
 
   let base = briefing.stories.filter(s =>
     s.published &&
@@ -644,6 +644,17 @@ function render() {
     !isIrrelevantClient(s) &&
     (!$('new-only').checked || (s.published * 1000 > previousVisit))
   );
+
+  // Fallback to 48h window if today's 24h slice is too sparse (e.g. delayed upstream collector)
+  if (horizon !== 'week' && !$('new-only').checked && base.length < 12) {
+    cutoff = Date.now() / 1000 - 2 * 86400;
+    base = briefing.stories.filter(s =>
+      s.published &&
+      s.published >= cutoff &&
+      feedback[s.id] !== 'hide' &&
+      !isIrrelevantClient(s)
+    );
+  }
 
   // Watchlist filter
   if ($('watch-only').checked) {
@@ -1402,21 +1413,22 @@ function renderPremarket(data) {
 // Helper to fetch live API with static /data fallback for Cloudflare Pages
 async function safeFetch(primaryUrl, fallbackUrl) {
   const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
-  const first = isLocal ? primaryUrl : (fallbackUrl || primaryUrl);
-  const second = isLocal ? fallbackUrl : primaryUrl;
+  const addBust = u => (u && u.endsWith('.json')) ? `${u}?t=${Math.floor(Date.now() / 60000)}` : u;
+  const first = isLocal ? primaryUrl : addBust(fallbackUrl || primaryUrl);
+  const second = isLocal ? addBust(fallbackUrl) : primaryUrl;
 
-  const fetchOpt = { cache: 'no-cache' };
+  const fetchOpt = { cache: 'no-store' };
   try {
     const res = await fetch(first, fetchOpt);
     const ct = res.headers.get('content-type') || '';
-    if (res.ok && (ct.includes('json') || first.endsWith('.json'))) return res;
+    if (res.ok && (ct.includes('json') || first.includes('.json'))) return res;
   } catch (_) {}
 
   if (second && second !== first) {
     try {
       const fb = await fetch(second, fetchOpt);
       const ct = fb.headers.get('content-type') || '';
-      if (fb.ok && (ct.includes('json') || second.endsWith('.json'))) return fb;
+      if (fb.ok && (ct.includes('json') || second.includes('.json'))) return fb;
     } catch (_) {}
   }
   return fetch(first, fetchOpt);
