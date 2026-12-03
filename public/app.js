@@ -1413,9 +1413,10 @@ function renderPremarket(data) {
 // Helper to fetch live API with static /data fallback for Cloudflare Pages
 async function safeFetch(primaryUrl, fallbackUrl) {
   const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+  const hasEdgeApi = ['/api/briefing', '/api/market'].includes(primaryUrl);
   const addBust = u => (u && u.endsWith('.json')) ? `${u}?t=${Math.floor(Date.now() / 60000)}` : u;
-  const first = isLocal ? primaryUrl : addBust(fallbackUrl || primaryUrl);
-  const second = isLocal ? addBust(fallbackUrl) : primaryUrl;
+  const first = (isLocal || hasEdgeApi) ? primaryUrl : addBust(fallbackUrl || primaryUrl);
+  const second = (isLocal || hasEdgeApi) ? addBust(fallbackUrl) : primaryUrl;
 
   const fetchOpt = { cache: 'no-store' };
   try {

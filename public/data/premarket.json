@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-02T09:21:32.431361+00:00",
+  "updated": "2026-12-03T03:26:43.513052+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-02T09:21:32.430834+00:00",
+  "quote_updated": "2026-12-03T03:26:43.512031+00:00",
   "quote_date": "2026-12-02",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
-  "live_nifty_price": "25,627",
-  "live_pts": -266,
-  "live_pct": -1.03,
+  "live_nifty_price": "25,670",
+  "live_pts": -223,
+  "live_pct": -0.86,
   "nifty_prev_close": "25,893",
   "fii_dii": {
-    "date": "01 Dec 2026 (Prev Close)",
-    "fii_net_cr": 604.06,
-    "dii_net_cr": -119.36,
-    "net_cr": 484.7,
-    "trend": "DII Selling / FII Absorbing",
+    "date": "02 Dec 2026 (Prev Close)",
+    "fii_net_cr": 1288.4,
+    "dii_net_cr": 2268.03,
+    "net_cr": 3556.43,
+    "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-02T09:21:34.617922+00:00"
+    "updated": "2026-12-03T03:26:45.236766+00:00"
   },
   "vix": {
-    "price": "16.06",
-    "change": "+0.26",
-    "change_pct": "+1.63%",
+    "price": "16.10",
+    "change": "+0.30",
+    "change_pct": "+1.90%",
     "regime": "Normal Volatility"
   },
   "overnight": {
     "SP500": {
-      "val": "7,404",
-      "pct": 0.81,
-      "date": "2026-12-01"
+      "val": "7,401",
+      "pct": -0.04,
+      "date": "2026-12-02"
     },
     "NASDAQ": {
-      "val": "24,800",
-      "pct": 1.31,
-      "date": "2026-12-01"
+      "val": "24,689",
+      "pct": -0.45,
+      "date": "2026-12-02"
     },
     "US10Y": {
-      "val": "5.05%",
-      "pct": 2.66,
-      "date": "2026-12-01"
+      "val": "5.08%",
+      "pct": 0.44,
+      "date": "2026-12-02"
     }
   },
   "brent": {
     "key": "BRENT",
     "quote_date": "2026-12-02",
     "label": "Brent Crude",
-    "price": "95.60",
-    "price_raw": 95.6,
+    "price": "92.50",
+    "price_raw": 92.5,
     "prev_close": 92.47,
     "prev_close_fmt": "92.47",
-    "change": 3.13,
-    "change_pct": 3.38,
+    "change": 0.03,
+    "change_pct": 0.03,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,20 +61,20 @@
       "high": 126.1,
       "low_fmt": "58.72",
       "high_fmt": "126.10",
-      "pos_pct": 54.7,
-      "pct_from_high": -24.19
+      "pos_pct": 50.1,
+      "pct_from_high": -26.65
     }
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-02",
+    "quote_date": "2026-12-03",
     "label": "INR / USD",
-    "price": "92.97",
-    "price_raw": 92.975,
-    "prev_close": 92.49,
-    "prev_close_fmt": "92.49",
-    "change": 0.485,
-    "change_pct": 0.52,
+    "price": "92.98",
+    "price_raw": 92.98,
+    "prev_close": 92.97,
+    "prev_close_fmt": "92.97",
+    "change": 0.01,
+    "change_pct": 0.01,
     "direction": "up",
     "unit": "",
     "range_52w": {
@@ -88,97 +88,97 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25945,
-      "s1": 25813,
-      "r1": 26025,
-      "s2": 25732,
-      "r2": 26158,
-      "date": "2026-12-01"
+      "pivot": 25674,
+      "s1": 25533,
+      "r1": 25810,
+      "s2": 25397,
+      "r2": 25951,
+      "date": "2026-12-02"
     },
     "banknifty": {
-      "pivot": 64282,
-      "s1": 63901,
-      "r1": 64549,
-      "s2": 63634,
-      "r2": 64930,
-      "date": "2026-12-01"
+      "pivot": 63682,
+      "s1": 63343,
+      "r1": 64124,
+      "s2": 62901,
+      "r2": 64462,
+      "date": "2026-12-02"
     }
   },
   "posture": {
-    "dma50": 23821,
-    "dma50_fmt": "23,821",
-    "pct_dma50": 7.58,
+    "dma50": 23822,
+    "dma50_fmt": "23,822",
+    "pct_dma50": 7.76,
     "dma200": 24006,
     "dma200_fmt": "24,006",
-    "pct_dma200": 6.75,
+    "pct_dma200": 6.93,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -2.83,
-    "pos_52w": 82.2,
+    "pct_from_high52": -2.67,
+    "pos_52w": 83.2,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
-    "advances": 0,
+    "advances": 1,
     "total": 5,
     "sectors": [
       {
-        "name": "Metal",
-        "pct": -0.23
+        "name": "Auto",
+        "pct": 0.08
       },
       {
-        "name": "Auto",
-        "pct": -0.27
+        "name": "Metal",
+        "pct": -0.12
       },
       {
         "name": "Bank",
-        "pct": -0.71
+        "pct": -0.6
       },
       {
         "name": "FMCG",
-        "pct": -1.69
+        "pct": -1.45
       },
       {
         "name": "IT",
-        "pct": -2.33
+        "pct": -2.24
       }
     ],
-    "summary": "0/5 sectors in green"
+    "summary": "1/5 sectors in green"
   },
   "session_drivers": [
     {
       "num": "01",
       "title": "Institutional flows",
       "bias": "Context",
-      "desc": "FII +604 crore; DII -119 crore. Combined net buying ₹485 crore."
+      "desc": "FII +1,288 crore; DII +2,268 crore. Combined net buying ₹3,556 crore."
     },
     {
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 95.60 USD/bbl (+3.38%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 92.50 USD/bbl (+0.03%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 2.8% below 52W high (26,373), trading 6.8% above 200-DMA (24,006). Sector participation: 0/5 sectors in green (Top: Metal -0.23%)."
+      "desc": "Nifty is 2.7% below 52W high (26,373), trading 6.9% above 200-DMA (24,006). Sector participation: 1/5 sectors in green (Top: Auto +0.08%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,627 (-1.03% versus previous close). Latest Nifty reading is below the 25,945 pivot. Next calculated resistance above this reading: 26,025. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.8% from 52W peak, +6.8% vs 200-DMA). Sector breadth: 0/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,670 (-0.86% versus previous close). Latest Nifty reading is below the 25,674 pivot. Next calculated resistance above this reading: 25,810. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 1/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": {
         "key": "BRENT",
         "quote_date": "2026-12-02",
         "label": "Brent Crude",
-        "price": "95.60",
-        "price_raw": 95.6,
+        "price": "92.50",
+        "price_raw": 92.5,
         "prev_close": 92.47,
         "prev_close_fmt": "92.47",
-        "change": 3.13,
-        "change_pct": 3.38,
+        "change": 0.03,
+        "change_pct": 0.03,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "58.72",
           "high_fmt": "126.10",
-          "pos_pct": 54.7,
-          "pct_from_high": -24.19
+          "pos_pct": 50.1,
+          "pct_from_high": -26.65
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-02",
         "label": "WTI Crude",
-        "price": "86.96",
-        "price_raw": 86.96,
+        "price": "86.95",
+        "price_raw": 86.95,
         "prev_close": 86.68,
         "prev_close_fmt": "86.68",
-        "change": 0.28,
-        "change_pct": 0.32,
+        "change": 0.27,
+        "change_pct": 0.31,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -208,40 +208,40 @@
           "low_fmt": "54.98",
           "high_fmt": "119.48",
           "pos_pct": 49.6,
-          "pct_from_high": -27.22
+          "pct_from_high": -27.23
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-02",
         "label": "Natural Gas",
-        "price": "3.53",
-        "price_raw": 3.534,
+        "price": "3.49",
+        "price_raw": 3.494,
         "prev_close": 3.526,
         "prev_close_fmt": "3.53",
-        "change": 0.008,
-        "change_pct": 0.23,
-        "direction": "up",
+        "change": -0.032,
+        "change_pct": -0.91,
+        "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
           "low": 2.48,
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 19.7,
-          "pct_from_high": -54.85
+          "pos_pct": 18.9,
+          "pct_from_high": -55.36
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-02",
         "label": "Gold",
-        "price": "3,650.30",
-        "price_raw": 3650.3,
+        "price": "3,688.50",
+        "price_raw": 3688.5,
         "prev_close": 3626.2,
         "prev_close_fmt": "3,626.20",
-        "change": 24.1001,
-        "change_pct": 0.66,
+        "change": 62.3,
+        "change_pct": 1.72,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,20 +249,20 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 10.4,
-          "pct_from_high": -34.66
+          "pos_pct": 12.2,
+          "pct_from_high": -33.97
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-02",
         "label": "Silver",
-        "price": "43.93",
-        "price_raw": 43.93,
+        "price": "45.83",
+        "price_raw": 45.835,
         "prev_close": 43.265,
         "prev_close_fmt": "43.26",
-        "change": 0.665,
-        "change_pct": 1.54,
+        "change": 2.57,
+        "change_pct": 5.94,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,41 +270,41 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 4.8,
-          "pct_from_high": -63.78
+          "pos_pct": 7.1,
+          "pct_from_high": -62.21
         }
       },
       "catalyst": {
-        "title": "Gold, silver gain up to 0.5% on MCX despite stronger US dollar, Red rate hike bets: Gold Silver Rates Live Updates",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
+        "title": "Gold eases after rally as focus shifts to US payrolls report",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms",
         "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "Steamhouse India shares jump 9% on ₹409-crore GIDC order win",
-        "url": "https://www.business-standard.com/markets/news/steamhouse-india-shares-jump-9-on-409-crore-gidc-order-win-126120200324_1.html",
-        "companies": [],
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+        "url": "https://www.cnbctv18.com/market/snowflake-lifts-annual-product-revenue-forecast-deepens-microsoft-partnership-20046959.htm",
+        "companies": [
+          {
+            "name": "Microsoft",
+            "symbol": "microsoft"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "Marvell stock falls after earnings: 6 key things investors need to know",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/marvell-stock-falls-after-earnings-6-key-things-investors-need-to-know/slideshow/136359339.cms",
+        "title": "Salesforce shares slide 11% afterhours after Q4 guidance disappoints street",
+        "url": "https://www.cnbctv18.com/market/salesforce-q3-results-stock-tanks-afterhours-q4-guidance-below-estimates-ai-contribution-20046937.htm",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
-        "companies": [
-          {
-            "name": "HAL",
-            "symbol": "hal"
-          }
-        ],
+        "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+        "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+        "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       }
@@ -312,24 +312,24 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,404",
-          "pct": 0.81,
-          "date": "2026-12-01"
+          "val": "7,401",
+          "pct": -0.04,
+          "date": "2026-12-02"
         },
         "NASDAQ": {
-          "val": "24,800",
-          "pct": 1.31,
-          "date": "2026-12-01"
+          "val": "24,689",
+          "pct": -0.45,
+          "date": "2026-12-02"
         },
         "US10Y": {
-          "val": "5.05%",
-          "pct": 2.66,
-          "date": "2026-12-01"
+          "val": "5.08%",
+          "pct": 0.44,
+          "date": "2026-12-02"
         }
       },
       "catalyst": {
-        "title": "Gold, silver gain up to 0.5% on MCX despite stronger US dollar, Red rate hike bets: Gold Silver Rates Live Updates",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
+        "title": "Asian Markets Rise Despite Wall Street's AI Pullback. Nikkei Reclaims 60,900, Extends Rally To 6 Days",
+        "url": "https://www.ndtvprofit.com/markets/asian-markets-rise-despite-wall-streets-ai-pullback-nikkei-crosses-60-900-extends-rally-to-6-days-kospi-asx-200-ai-trade-dow-jones-rbi-mpc-nifty-50-se-12409864#publisher=newsstand",
         "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
