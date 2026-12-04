@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-04T07:54:06.654477+00:00",
+  "updated": "2026-12-04T16:33:19.823098+00:00",
   "calls": [
+    {
+      "id": "7e93e9d358e67ed8",
+      "title": "Growth trap? Elara assigns 'sell' call to Milky Mist, signals 65% downside",
+      "summary": "Emkay sees little-to-no scope for value creation in Milky Mist amid its approach to prioritise growth over profitability.",
+      "url": "https://www.business-standard.com/markets/news/growth-trap-emkay-assigns-sell-call-to-milky-mist-signals-65-downside-126120400638_1.html",
+      "published": 1796376726.0,
+      "published_str": "04 Dec, 03:02 PM",
+      "source": "Business Standard",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/growth-trap-emkay-assigns-sell-call-to-milky-mist-signals-65-downside-126120400638_1.html"
+        }
+      ],
+      "brokerage": "Emkay Global",
+      "brokerages": [
+        "Emkay Global"
+      ],
+      "action": "SELL",
+      "action_label": "Sell ▼",
+      "sentiment": "bearish",
+      "target": "65% Downside",
+      "stock": "Multi / Sector",
+      "symbol": null,
+      "market": "India"
+    },
+    {
+      "id": "d1bc1c3284ef1198",
+      "title": "Jio Platforms gets another bullish call as CLSA sees 25% upside; check price target",
+      "summary": "CLSA expects these factors to drive Jio Platforms' revenue and earnings before interest, taxes, depreciation and amortisation (EBITDA) compound annual growth rates (CAGRs) of 15-17% through FY29.",
+      "url": "https://www.cnbctv18.com/market/jio-platforms-share-price-clsa-sees-25-upside-target-returns-cash-flow-debt-free-returns-20048350.htm",
+      "published": 1796375715.0,
+      "published_str": "04 Dec, 02:45 PM",
+      "source": "CNBC-TV18",
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/jio-platforms-share-price-clsa-sees-25-upside-target-returns-cash-flow-debt-free-returns-20048350.htm"
+        }
+      ],
+      "brokerage": "CLSA",
+      "brokerages": [
+        "CLSA"
+      ],
+      "action": "BUY",
+      "action_label": "Buy ▲",
+      "sentiment": "bullish",
+      "target": "25% Upside",
+      "stock": "Multi / Sector",
+      "symbol": null,
+      "market": "India"
+    },
+    {
+      "id": "149293913a9b4ddb",
+      "title": "Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",
+      "summary": "Sensex and Nifty rebounded after the RBI raised its repo rate by 50 basis points to 6%, while realty stocks weakened. Technical analyst Amol Athawale recommends Hindalco, Axis Bank and Nykaa for the next one to two weeks",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html",
+      "published": 1796372491.0,
+      "published_str": "04 Dec, 01:51 PM",
+      "source": "Mint Markets",
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html"
+        }
+      ],
+      "brokerage": "Street Consensus",
+      "brokerages": [
+        "Street Consensus"
+      ],
+      "action": "BUY",
+      "action_label": "Buy ▲",
+      "sentiment": "bullish",
+      "target": null,
+      "stock": "Hindalco Industries",
+      "symbol": "HINDALCO.NS",
+      "market": "India"
+    },
     {
       "id": "37f2cd64dad04131",
       "title": "Explained: Why Morgan Stanley is Overweight on Jio Platforms, sees 21% upside",
@@ -138,12 +216,8 @@
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
       "published": 1796363131.0,
       "published_str": "04 Dec, 11:15 AM",
-      "source": "Zerodha Pulse",
+      "source": "ET Markets",
       "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms"
-        },
         {
           "name": "ET Markets",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms"
@@ -4377,16 +4451,16 @@
     }
   ],
   "stats": {
-    "total": 162,
-    "bullish": 121,
-    "bearish": 21,
+    "total": 165,
+    "bullish": 123,
+    "bearish": 22,
     "neutral": 20,
-    "india": 147,
+    "india": 150,
     "us": 15,
     "top_brokerages": [
       {
         "name": "Street Consensus",
-        "count": 37
+        "count": 38
       },
       {
         "name": "Jefferies",
