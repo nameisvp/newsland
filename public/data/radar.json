@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-07T10:28:32.079031+00:00",
+  "updated": "2026-12-07T23:59:38.458664+00:00",
   "calls": [
+    {
+      "id": "13b2d11bbeeb9181",
+      "title": "Citi downgrades Reliance Industries to 'neutral', raises target to ₹1,500",
+      "summary": "The brokerage flagged continued pressure on retail profitability, potential moderation in oil-to-chemicals earnings and limited visibility on contributions from new energy",
+      "url": "https://www.business-standard.com/markets/news/citi-downgrades-reliance-industries-to-neutral-raises-target-to-1-500-126120701151_1.html",
+      "published": 1796650979.0,
+      "published_str": "07 Dec, 07:12 PM",
+      "source": "Business Standard",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/citi-downgrades-reliance-industries-to-neutral-raises-target-to-1-500-126120701151_1.html"
+        }
+      ],
+      "brokerage": "Citi",
+      "brokerages": [
+        "Citi"
+      ],
+      "action": "SELL",
+      "action_label": "Sell ▼",
+      "sentiment": "bearish",
+      "target": "₹1,500",
+      "stock": "Reliance Industries",
+      "symbol": "RELIANCE.NS",
+      "market": "India"
+    },
     {
       "id": "92e3f066ba55f9ac",
       "title": "Goldman Sachs cuts Deutsche Telekom stock rating on Starlink competition risk",
@@ -199,6 +225,10 @@
         {
           "name": "CNBC-TV18",
           "url": "https://www.cnbctv18.com/market/reliance-industries-ril-share-price-can-rise-32-pc-led-by-o2c-jio-goldman-sachs-projects-20049316.htm"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/citi-downgrades-reliance-industries-to-neutral-raises-target-to-1-500-126120701151_1.html"
         }
       ],
       "brokerage": "Goldman Sachs",
@@ -4928,11 +4958,11 @@
     }
   ],
   "stats": {
-    "total": 183,
+    "total": 184,
     "bullish": 136,
-    "bearish": 23,
+    "bearish": 24,
     "neutral": 24,
-    "india": 167,
+    "india": 168,
     "us": 16,
     "top_brokerages": [
       {
@@ -4956,15 +4986,15 @@
         "count": 12
       },
       {
+        "name": "Citi",
+        "count": 10
+      },
+      {
         "name": "ICICI Securities",
         "count": 10
       },
       {
         "name": "Nomura",
-        "count": 9
-      },
-      {
-        "name": "Citi",
         "count": 9
       },
       {

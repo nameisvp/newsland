@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07T10:28:28.952128+00:00",
+  "updated": "2026-12-07T23:59:35.844544+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-07T10:28:28.951607+00:00",
-  "quote_date": "2026-12-07",
+  "quote_updated": "2026-12-07T23:59:35.844013+00:00",
+  "quote_date": "2026-12-04",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -12,14 +12,14 @@
   "live_pct": 0.87,
   "nifty_prev_close": "25,699",
   "fii_dii": {
-    "date": "04 Dec 2026 (Prev Close)",
-    "fii_net_cr": -456.31,
-    "dii_net_cr": 743.19,
-    "net_cr": 286.88,
-    "trend": "FII Selling / DII Absorbing",
+    "date": "07 Dec 2026 (Prev Close)",
+    "fii_net_cr": 683.64,
+    "dii_net_cr": 3344.6,
+    "net_cr": 4028.24,
+    "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-07T10:28:32.008050+00:00"
+    "updated": "2026-12-07T23:59:38.386684+00:00"
   },
   "vix": {
     "price": "15.06",
@@ -29,31 +29,31 @@
   },
   "overnight": {
     "SP500": {
-      "val": "7,297",
-      "pct": -1.47,
-      "date": "2026-12-04"
+      "val": "7,223",
+      "pct": -1.02,
+      "date": "2026-12-07"
     },
     "NASDAQ": {
-      "val": "24,187",
-      "pct": -2.37,
-      "date": "2026-12-04"
+      "val": "23,826",
+      "pct": -1.49,
+      "date": "2026-12-07"
     },
     "US10Y": {
-      "val": "5.02%",
-      "pct": -1.06,
-      "date": "2026-12-04"
+      "val": "5.00%",
+      "pct": -0.36,
+      "date": "2026-12-07"
     }
   },
   "brent": {
     "key": "BRENT",
     "quote_date": "2026-12-07",
     "label": "Brent Crude",
-    "price": "92.60",
-    "price_raw": 92.6,
+    "price": "89.37",
+    "price_raw": 89.37,
     "prev_close": 93.04,
     "prev_close_fmt": "93.04",
-    "change": -0.44,
-    "change_pct": -0.47,
+    "change": -3.67,
+    "change_pct": -3.94,
     "direction": "down",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "58.72",
       "high_fmt": "126.10",
-      "pos_pct": 50.3,
-      "pct_from_high": -26.57
+      "pos_pct": 45.5,
+      "pct_from_high": -29.13
     }
   },
   "usdinr": {
@@ -88,35 +88,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25840,
-      "s1": 25758,
-      "r1": 26003,
-      "s2": 25596,
-      "r2": 26084,
-      "date": "2026-12-07"
+      "pivot": 25653,
+      "s1": 25503,
+      "r1": 25849,
+      "s2": 25307,
+      "r2": 25998,
+      "date": "2026-12-04"
     },
     "banknifty": {
-      "pivot": 64080,
-      "s1": 63884,
-      "r1": 64462,
-      "s2": 63502,
-      "r2": 64659,
-      "date": "2026-12-07"
+      "pivot": 63705,
+      "s1": 63030,
+      "r1": 64794,
+      "s2": 61941,
+      "r2": 65469,
+      "date": "2026-12-04"
     }
   },
   "posture": {
-    "dma50": 23966,
-    "dma50_fmt": "23,966",
-    "pct_dma50": 8.16,
+    "dma50": 23914,
+    "dma50_fmt": "23,914",
+    "pct_dma50": 7.46,
     "dma200": 24004,
     "dma200_fmt": "24,004",
-    "pct_dma200": 7.99,
+    "pct_dma200": 7.06,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -1.71,
-    "pos_52w": 89.2,
+    "pct_from_high52": -2.56,
+    "pos_52w": 83.9,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -151,34 +151,34 @@
       "num": "01",
       "title": "Institutional flows",
       "bias": "Context",
-      "desc": "FII -456 crore; DII +743 crore. Combined net buying ₹287 crore."
+      "desc": "FII +684 crore; DII +3,345 crore. Combined net buying ₹4,028 crore."
     },
     {
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 92.60 USD/bbl (-0.47%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 89.37 USD/bbl (-3.94%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 1.7% below 52W high (26,373), trading 8.0% above 200-DMA (24,004). Sector participation: 5/5 sectors in green (Top: IT +4.62%)."
+      "desc": "Nifty is 2.6% below 52W high (26,373), trading 7.1% above 200-DMA (24,004). Sector participation: 5/5 sectors in green (Top: IT +4.62%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,921 (+0.87% versus previous close). Latest Nifty reading is above the 25,840 pivot. Next calculated resistance above this reading: 26,003. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-1.7% from 52W peak, +8.0% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,921 (+0.87% versus previous close). Latest Nifty reading is above the 25,653 pivot. Next calculated resistance above this reading: 25,998. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.6% from 52W peak, +7.1% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": {
         "key": "BRENT",
         "quote_date": "2026-12-07",
         "label": "Brent Crude",
-        "price": "92.60",
-        "price_raw": 92.6,
+        "price": "89.37",
+        "price_raw": 89.37,
         "prev_close": 93.04,
         "prev_close_fmt": "93.04",
-        "change": -0.44,
-        "change_pct": -0.47,
+        "change": -3.67,
+        "change_pct": -3.94,
         "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "58.72",
           "high_fmt": "126.10",
-          "pos_pct": 50.3,
-          "pct_from_high": -26.57
+          "pos_pct": 45.5,
+          "pct_from_high": -29.13
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-07",
         "label": "WTI Crude",
-        "price": "83.87",
-        "price_raw": 83.87,
+        "price": "81.13",
+        "price_raw": 81.13,
         "prev_close": 84.44,
         "prev_close_fmt": "84.44",
-        "change": -0.57,
-        "change_pct": -0.68,
+        "change": -3.31,
+        "change_pct": -3.92,
         "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,8 +207,8 @@
           "high": 119.48,
           "low_fmt": "54.98",
           "high_fmt": "119.48",
-          "pos_pct": 44.8,
-          "pct_from_high": -29.8
+          "pos_pct": 40.5,
+          "pct_from_high": -32.1
         }
       },
       "natgas": {
@@ -216,11 +216,11 @@
         "quote_date": "2026-12-07",
         "label": "Natural Gas",
         "price": "3.50",
-        "price_raw": 3.498,
+        "price_raw": 3.501,
         "prev_close": 3.543,
         "prev_close_fmt": "3.54",
-        "change": -0.045,
-        "change_pct": -1.27,
+        "change": -0.042,
+        "change_pct": -1.19,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -229,19 +229,19 @@
           "low_fmt": "2.48",
           "high_fmt": "7.83",
           "pos_pct": 19.0,
-          "pct_from_high": -55.31
+          "pct_from_high": -55.27
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-07",
         "label": "Gold",
-        "price": "3,808.20",
-        "price_raw": 3808.2,
+        "price": "3,803.50",
+        "price_raw": 3803.5,
         "prev_close": 3792.1001,
         "prev_close_fmt": "3,792.10",
-        "change": 16.0999,
-        "change_pct": 0.42,
+        "change": 11.3999,
+        "change_pct": 0.3,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,56 +249,56 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 17.7,
-          "pct_from_high": -31.83
+          "pos_pct": 17.5,
+          "pct_from_high": -31.91
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-07",
         "label": "Silver",
-        "price": "46.07",
-        "price_raw": 46.07,
+        "price": "45.55",
+        "price_raw": 45.55,
         "prev_close": 45.96,
         "prev_close_fmt": "45.96",
-        "change": 0.11,
-        "change_pct": 0.24,
-        "direction": "up",
+        "change": -0.41,
+        "change_pct": -0.89,
+        "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
           "low": 40.05,
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 7.4,
-          "pct_from_high": -62.02
+          "pos_pct": 6.8,
+          "pct_from_high": -62.45
         }
       },
       "catalyst": {
-        "title": "Nifty may hit 30,000 by next year as crude prices ease: Alchemy's Hiren Ved",
-        "url": "https://www.cnbctv18.com/market/nifty-can-touch-30000-if-crude-falls-and-fii-inflows-continue-alchemy-capitals-hiren-ved-rbi-union-budget-ltcg-artificial-intelligence-it-services-stocks-market-analysts-20049577.htm",
-        "why_it_matters": "Falling crude can ease India’s import bill and input costs for airlines and paints, while reducing upstream oil realizations.",
+        "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+        "url": "https://www.livemint.com/market/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus-11796670842348.html",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
-        "url": "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html",
-        "companies": [],
-        "why_it_matters": "Falling crude can ease India’s import bill and input costs for airlines and paints, while reducing upstream oil realizations.",
-        "source": ""
-      },
-      {
-        "title": "SpiceJet's Q4 loss widens to ₹705 crore amid fleet maintenance delays, airspace restrictions",
-        "url": "https://www.cnbctv18.com/market/earnings/spicejet-q4-loss-widens-to-rs-705-crore-auditor-flags-negative-net-worth-cash-flow-concerns-20049006.htm",
+        "title": "Collins Foods HY27 slides: record revenue, margins dip, Germany drags",
+        "url": "https://www.investing.com/news/company-news/collins-foods-hy27-slides-record-revenue-margins-dip-germany-drags-93CH-5072161",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+        "title": "Encube Ethicals IPO: Radhakishan Damani-backed issue to list on December 10 - check FY26 revenue, profit and key details",
+        "url": "https://www.livemint.com/companies/news/encube-ethicals-ipo-radhakishan-damani-backed-issue-to-list-on-december-10-check-fy26-revenue-profit-and-key-details-11796663152935.html",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Samir Arora sees global investors warming up to India; Nilesh Shah flags earnings, capex strength",
+        "url": "https://www.cnbctv18.com/market/samir-arora-sees-global-investors-warming-up-to-india-nilesh-shah-flags-earnings-capex-strength-20049764.htm",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -307,24 +307,24 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,297",
-          "pct": -1.47,
-          "date": "2026-12-04"
+          "val": "7,223",
+          "pct": -1.02,
+          "date": "2026-12-07"
         },
         "NASDAQ": {
-          "val": "24,187",
-          "pct": -2.37,
-          "date": "2026-12-04"
+          "val": "23,826",
+          "pct": -1.49,
+          "date": "2026-12-07"
         },
         "US10Y": {
-          "val": "5.02%",
-          "pct": -1.06,
-          "date": "2026-12-04"
+          "val": "5.00%",
+          "pct": -0.36,
+          "date": "2026-12-07"
         }
       },
       "catalyst": {
-        "title": "Rupee inches higher as Fed rate hike bets cool, traders cite muted flows",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms",
+        "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
+        "url": "https://www.livemint.com/market/stocks-drop-with-tesla-nvidia-yields-and-dollar-ease-ahead-of-fed-11796668908436.html",
         "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
