@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T19:16:49.788750+00:00",
+  "updated": "2026-12-07T01:27:24.497801+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-06T19:16:49.788240+00:00",
+  "quote_updated": "2026-12-07T01:27:24.497237+00:00",
   "quote_date": "2026-12-04",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII Selling / DII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-06T19:16:52.506688+00:00"
+    "updated": "2026-12-07T01:27:27.231741+00:00"
   },
   "vix": {
     "price": "15.06",
@@ -46,14 +46,14 @@
   },
   "brent": {
     "key": "BRENT",
-    "quote_date": "2026-12-04",
+    "quote_date": "2026-12-06",
     "label": "Brent Crude",
-    "price": "91.63",
-    "price_raw": 91.63,
-    "prev_close": 89.35,
-    "prev_close_fmt": "89.35",
-    "change": 2.28,
-    "change_pct": 2.55,
+    "price": "92.07",
+    "price_raw": 92.07,
+    "prev_close": 91.63,
+    "prev_close_fmt": "91.63",
+    "change": 0.44,
+    "change_pct": 0.48,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,20 +61,20 @@
       "high": 126.1,
       "low_fmt": "58.72",
       "high_fmt": "126.10",
-      "pos_pct": 48.8,
-      "pct_from_high": -27.34
+      "pos_pct": 49.5,
+      "pct_from_high": -26.99
     }
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-06",
+    "quote_date": "2026-12-07",
     "label": "INR / USD",
     "price": "92.96",
     "price_raw": 92.96,
-    "prev_close": 92.874,
-    "prev_close_fmt": "92.87",
-    "change": 0.086,
-    "change_pct": 0.09,
+    "prev_close": 92.96,
+    "prev_close_fmt": "92.96",
+    "change": 0.0,
+    "change_pct": 0.0,
     "direction": "up",
     "unit": "",
     "range_52w": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 91.63 USD/bbl (+2.55%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 92.07 USD/bbl (+0.48%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -171,14 +171,14 @@
     "commodities": {
       "brent": {
         "key": "BRENT",
-        "quote_date": "2026-12-04",
+        "quote_date": "2026-12-06",
         "label": "Brent Crude",
-        "price": "91.63",
-        "price_raw": 91.63,
-        "prev_close": 89.35,
-        "prev_close_fmt": "89.35",
-        "change": 2.28,
-        "change_pct": 2.55,
+        "price": "92.07",
+        "price_raw": 92.07,
+        "prev_close": 91.63,
+        "prev_close_fmt": "91.63",
+        "change": 0.44,
+        "change_pct": 0.48,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,41 +186,41 @@
           "high": 126.1,
           "low_fmt": "58.72",
           "high_fmt": "126.10",
-          "pos_pct": 48.8,
-          "pct_from_high": -27.34
+          "pos_pct": 49.5,
+          "pct_from_high": -26.99
         }
       },
       "wti": {
         "key": "WTI",
-        "quote_date": "2026-12-04",
+        "quote_date": "2026-12-06",
         "label": "WTI Crude",
-        "price": "83.15",
-        "price_raw": 83.15,
-        "prev_close": 83.57,
-        "prev_close_fmt": "83.57",
-        "change": -0.42,
-        "change_pct": -0.5,
-        "direction": "down",
+        "price": "83.48",
+        "price_raw": 83.48,
+        "prev_close": 83.15,
+        "prev_close_fmt": "83.15",
+        "change": 0.33,
+        "change_pct": 0.4,
+        "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
           "low": 54.98,
           "high": 119.48,
           "low_fmt": "54.98",
           "high_fmt": "119.48",
-          "pos_pct": 43.7,
-          "pct_from_high": -30.41
+          "pos_pct": 44.2,
+          "pct_from_high": -30.13
         }
       },
       "natgas": {
         "key": "NATGAS",
-        "quote_date": "2026-12-04",
+        "quote_date": "2026-12-06",
         "label": "Natural Gas",
-        "price": "3.58",
-        "price_raw": 3.584,
-        "prev_close": 3.685,
-        "prev_close_fmt": "3.68",
-        "change": -0.101,
-        "change_pct": -2.74,
+        "price": "3.51",
+        "price_raw": 3.505,
+        "prev_close": 3.584,
+        "prev_close_fmt": "3.58",
+        "change": -0.079,
+        "change_pct": -2.2,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,20 +228,20 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 20.6,
-          "pct_from_high": -54.21
+          "pos_pct": 19.1,
+          "pct_from_high": -55.22
         }
       },
       "gold": {
         "key": "GOLD",
-        "quote_date": "2026-12-04",
+        "quote_date": "2026-12-06",
         "label": "Gold",
-        "price": "3,783.30",
-        "price_raw": 3783.3,
-        "prev_close": 3697.6001,
-        "prev_close_fmt": "3,697.60",
-        "change": 85.7,
-        "change_pct": 2.32,
+        "price": "3,794.50",
+        "price_raw": 3794.5,
+        "prev_close": 3783.3,
+        "prev_close_fmt": "3,783.30",
+        "change": 11.2,
+        "change_pct": 0.3,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,21 +249,21 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 16.6,
-          "pct_from_high": -32.27
+          "pos_pct": 17.1,
+          "pct_from_high": -32.07
         }
       },
       "silver": {
         "key": "SILVER",
-        "quote_date": "2026-12-04",
+        "quote_date": "2026-12-06",
         "label": "Silver",
-        "price": "46.12",
-        "price_raw": 46.123,
-        "prev_close": 44.405,
-        "prev_close_fmt": "44.40",
-        "change": 1.718,
-        "change_pct": 3.87,
-        "direction": "up",
+        "price": "46.11",
+        "price_raw": 46.11,
+        "prev_close": 46.123,
+        "prev_close_fmt": "46.12",
+        "change": -0.013,
+        "change_pct": -0.03,
+        "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
           "low": 40.05,
@@ -271,27 +271,27 @@
           "low_fmt": "40.05",
           "high_fmt": "121.30",
           "pos_pct": 7.5,
-          "pct_from_high": -61.98
+          "pct_from_high": -61.99
         }
       },
       "catalyst": {
-        "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
-        "url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "Brent Crude prices hold off around $91 after two-day fall; Supply fears persist",
+        "url": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-today-brent-wti-supply-persian-gulf-us-iran-saudi-houthi-hormuz-exports-levels-20049243.htm",
+        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "SpiceJet's Q4 loss widens to ₹705 crore amid fleet maintenance delays, airspace restrictions",
-        "url": "https://www.cnbctv18.com/market/earnings/spicejet-q4-loss-widens-to-rs-705-crore-auditor-flags-negative-net-worth-cash-flow-concerns-20049006.htm",
+        "title": "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
+        "url": "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html",
         "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "why_it_matters": "Falling crude can ease India’s import bill and input costs for airlines and paints, while reducing upstream oil realizations.",
         "source": ""
       },
       {
-        "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+        "title": "Metcash 1H27 slides: revenue hits $10B but profit pressure weighs",
+        "url": "https://www.investing.com/news/company-news/metcash-1h27-slides-revenue-hits-10b-but-profit-pressure-weighs-93CH-5069826",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -323,8 +323,8 @@
         }
       },
       "catalyst": {
-        "title": "US markets week ahead: Federal Reserve rate decision, November inflation data, Broadcom results to drive Wall Street",
-        "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html",
+        "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+        "url": "https://www.cnbctv18.com/access/next-weeks-fed-meeting-inflation-data-could-be-the-years-last-major-catalysts-heres-whats-ahead-20049250.htm",
         "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
