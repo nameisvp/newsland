@@ -176,7 +176,7 @@ class LiveEngineParityTests(unittest.TestCase):
         script = ("import{groupStories,assessStory,detectRegion}from'./lib/engine.mjs';"
                   "let d='';for await(const c of process.stdin)d+=c;const raw=JSON.parse(d);"
                   "console.log(JSON.stringify({assessed:raw.map(s=>assessStory(s.title,detectRegion(s.title,'India'))),grouped:groupStories(raw)}))")
-        out = json.loads(subprocess.run(['node', '--input-type=module', '-e', script], input=json.dumps(raw),
+        out = json.loads(subprocess.run(['node', '--import', './test_json_hook.mjs', '--input-type=module', '-e', script], input=json.dumps(raw),
                                         capture_output=True, text=True, check=True, cwd=Path(__file__).parent).stdout)
         keys = ('title', 'tier', 'score', 'region', 'category', 'cluster_count', 'reason', 'impact_assets', 'impact_chain', 'companies')
         pick = lambda items: [{k: s.get(k) for k in keys} for s in items]

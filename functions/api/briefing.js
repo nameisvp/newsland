@@ -1,6 +1,6 @@
 import { fetchAllMarketTickers, fetchChartQuote } from './market.js';
 
-import SOURCES from '../../sources.json' with { type: 'json' };
+import SOURCES from '../../sources.json';
 import { assessStory, detectRegion, groupStories, isIrrelevant, parseDate } from '../../lib/engine.mjs';
 
 function decodeEntities(str) {
