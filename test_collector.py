@@ -1,5 +1,10 @@
+import json
+import shutil
+import subprocess
+import time
 import unittest
-from server import assess_story, group, timestamp, clean
+from pathlib import Path
+from server import assess_story, detect_story_region, group, timestamp, clean
 class CollectorTests(unittest.TestCase):
     def story(self,title,source='A'):
         return {'title':title,'region':'India','score':4,'published':1,'sources':[{'name':source,'url':'https://example.com/'+source}]}
@@ -149,6 +154,37 @@ class BriefEvidenceTests(unittest.TestCase):
         self.assertIn('fii_net_cr', flows)
         self.assertIn('dii_net_cr', flows)
         self.assertIn('date', flows)
+
+class LiveEngineParityTests(unittest.TestCase):
+    """The live site (lib/engine.mjs) must filter exactly like server.py."""
+    HEADLINES = [
+        'Fed raises interest rates by 25 bps', 'Rupee buoyed by flows despite hawkish Fed rate hike',
+        'Stocks to watch: Coal India, Paytm', 'Bitcoin jumps as inflation cools', 'Century Plyboards Q2 profit rises 20%',
+        'Kohli scores century in Test match', 'Sensex rises 100 points', 'Sensex falls 400 points',
+        'Crude oil surges as OPEC cuts supply', 'RBI keeps repo rate unchanged', 'Infosys Q3 results: net profit rises',
+        'SEBI circular tightens derivatives margin rules', 'Italy GDP falls', 'HAL bags Rs 5,000 crore defence order',
+    ]
+
+    @unittest.skipUnless(shutil.which('node'), 'node not installed')
+    def test_same_output(self):
+        now = int(time.time())
+        raw = []
+        for i, title in enumerate(self.HEADLINES):
+            region = detect_story_region(title, 'India')
+            raw.append(dict(assess_story(title, region), title=title, url=f'https://example.com/{i}', summary='',
+                            region=region, published=now - i * 600, sources=[{'name': f'S{i % 4}', 'url': ''}]))
+        script = ("import{groupStories,assessStory,detectRegion}from'./lib/engine.mjs';"
+                  "let d='';for await(const c of process.stdin)d+=c;const raw=JSON.parse(d);"
+                  "console.log(JSON.stringify({assessed:raw.map(s=>assessStory(s.title,detectRegion(s.title,'India'))),grouped:groupStories(raw)}))")
+        out = json.loads(subprocess.run(['node', '--input-type=module', '-e', script], input=json.dumps(raw),
+                                        capture_output=True, text=True, check=True, cwd=Path(__file__).parent).stdout)
+        keys = ('title', 'tier', 'score', 'region', 'category', 'cluster_count', 'reason', 'impact_assets', 'impact_chain', 'companies')
+        pick = lambda items: [{k: s.get(k) for k in keys} for s in items]
+        self.assertEqual(out['assessed'], [assess_story(s['title'], s['region']) for s in raw])
+        self.assertEqual(pick(out['grouped']), pick(group([dict(s, sources=list(s['sources'])) for s in raw])))
+
+    def test_sebi_date_is_parsed(self):
+        self.assertEqual(timestamp('09 Dec, 2026 +0530'), timestamp('2026-12-09T00:00:00+05:30'))
 
 if __name__ == '__main__':
     unittest.main()

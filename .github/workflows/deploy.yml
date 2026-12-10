@@ -12,6 +12,7 @@ on:
       - '.github/workflows/**'
       - 'build_static.py'
       - 'server.py'
+      - 'rules.json'
       - 'requirements.txt'
 
 jobs:

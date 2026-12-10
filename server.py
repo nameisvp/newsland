@@ -46,48 +46,48 @@ RADAR_DATA = {'updated': None, 'calls': [], 'stats': {'total': 0, 'bullish': 0, 
 
 CALENDAR_URL = 'https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics'
 CALENDAR = {'checked': None, 'status': 'pending', 'events': []}
-RULES = [
- ('Monetary policy', r'\b(rbi|federal reserve|fed|fomc|repo|rate cut|rate hike|interest rates?|ecb|bank of japan|monetary policy)\b', 5, 'Rates and liquidity can influence valuations, borrowing costs and banks.'),
- ('Economic data', r'\b(cpi|inflation|payrolls?|jobs report|jobs data|employment situation|unemployment|gdp|pmi|producer price|job openings|nonfarm|economic indicators?|exports?|imports?|trade balance|trade data|current account|forex reserves?|fiscal deficit)\b', 4, 'Compare the release with expectations; the surprise can affect rates and risk appetite.'),
- ('Regulation', r'\b(sebi|circular|derivatives|futures|margin rules|regulat\w*|tariffs?|sanctions?|exchange rules?|trade talks?|trade deals?|trade agreements?|trade negotiations?)\b', 4, 'Check who is covered, whether it is proposed or final, and its effective date.'),
- ('Earnings', r'\b(earnings|quarterly results|guidance|profit|revenue|q[1-4]|pat|ebitda)\b', 3, 'Compare results and guidance with expectations for the company and its sector.'),
- ('Energy & geopolitics', r'\b(crude|oil|opec|war|missile|ceasefire|invasion|strait|shipping|geopolit\w*|hostilities)\b', 4, 'Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.'),
- ('Market flows', r'\b(fii|fpi|dii|treasury|bond yields?|rupee|dollar|foreign investors|nifty|sensex|hang seng|nikkei|kospi|shanghai|msci|equity flows?|market indices|stock market|asian stocks|european stocks|us stocks|chipmakers?|wall street)\b', 3, 'Flows, currency and yields provide context for Indian equity risk appetite.')
-]
-NOISE = re.compile(
-    r'\b(stocks to buy|buy or sell|multibagger|target price|horoscope|stock recommendations|technical picks|box office|movie review|celebrity|wedding|marriage|engaged|fianc[eé]|dating|rumours|sports betting|iphone deals?|gmp today|grey market premium)\b|'
-    r'recovery certificate|remittance order|release order|settlement order|verification system|notice of demand|notice of attachment|appeal no\.|summons|case status|decree holder|'
-    r'searched (?:his|her|their) home|feud explained|campaigns in [a-z]+|banning \d+ media|judge indefinitely blocks|'
-    r'\b(?:cmo|cco|clo|director|officer|general counsel|chief [a-z]+ officer)\b.*?\b(?:sells?|disposes?|buys?)\b.*?\$\d{1,3},\d{3}\b',
-    re.I
-)
+# Filter rules are shared with the live engine (lib/engine.mjs).
+SHARED = json.loads((ROOT / 'rules.json').read_text())
+RULES = [tuple(r) for r in SHARED['topics']]
+NOISE = re.compile(SHARED['patterns']['noise'], re.I)
 
 # ── Irrelevant & Non-Financial Content Filters ──────────────────────────
-IRRELEVANT_PATTERNS = re.compile(
-    r'\b('
-    # Sports / Cricket / Matches / Tournaments
-    r'cricket|test ton|test match|ipl|wpl|bcci|icc|world cup|asia cup|t20|odi|innings|wicket|bowler|batsman|batsmen|batting|bowling|'
-    r'runs in|century|hat-trick|fifa|football|soccer|tennis|badminton|hockey|kabaddi|olympics|medal|coach|captaincy|'
-    r'rishabh pant|virat kohli|rohit sharma|ms dhoni|jasprit bumrah|kl rahul|hardik pandya|babar azam|gilchrist|mccullum|'
-    r'live streaming|match prediction|when and where to watch|pitch report|toss updates?|rising stars match|playing xi|squad announced|'
-    # Civic / Municipal / City infrastructure disruptions
-    r'water crisis|water supply|water cut|supply disruption|pipeline burst|sewage|drainage|drinking water|potholes|'
-    r'auto strike|taxi strike|cab strike|bus strike|metro strike|commuters need to know|traffic advisory|traffic jam|route diverted|route diversion|local train delayed|road closed|'
-    r'panvel residents|mumbai commuters|pune commuters|delhi commuters|thane and other maharashtra cities|'
-    r'weather forecast|heavy rains? (?:in|alerts?)|heatwave|dense fog|aqi level|air pollution in (?:delhi|mumbai|noida)|air quality index|'
-    # Gaming / Social Media / Viral / Entertainment / Horoscope
-    r'gta\s*[56v]|grand theft auto|playstation|xbox|video game|pubg|bgmi|pavel durov|telegram jibe|viral video|meme|'
-    r'box office collection|ott release|movie review|trailer out|teaser out|horoscope|astrology|tarot|rashifal|zodiac|'
-    # Foreign Domestic Holiday / Travel Trivia
-    r'thanksgiving holiday|delayed ahead of thanksgiving|flight delays? ahead of thanksgiving|holiday travel rush|black friday sales'
-    r')\b',
-    re.I
-)
+IRRELEVANT_PATTERNS = re.compile(SHARED['patterns']['irrelevantPatterns'], re.I)
 
-IRRELEVANT_URL_PATTERNS = re.compile(
-    r'/(?:sports|cricket|entertainment|lifestyle|trending|viral|travel|gaming|astrology|bollywood|horoscope)/',
-    re.I
-)
+IRRELEVANT_URL_PATTERNS = re.compile(SHARED['patterns']['irrelevantUrlPatterns'], re.I)
+
+JUNK = re.compile(SHARED['patterns']['junk'], re.I)
+SOFT = re.compile(SHARED['patterns']['soft'], re.I)
+MUST_KNOW_LIMIT = SHARED['mustKnowLimit']
+
+def rate_event(title):
+    """Central bank whose rate decision this headline covers, else None."""
+    if re.search(r"\b(rates?|hikes?|hiked|fomc|mpc|hawkish|dovish|repo|monetary|post-fed|fed decision|fed signals?)\b", title, re.I):
+        for bank, pattern in [('fed', '\\b(fed|federal reserve|fomc)\\b'), ('rbi', '\\b(rbi|mpc)\\b')]:
+            if re.search(pattern, title, re.I):
+                return bank
+    return None
+
+def promote_decision(cluster):
+    """Lead a rate cluster with the decision itself, not a side-effect headline."""
+    if not rate_event(cluster['title']):
+        return
+    for pattern in (r"^(?:the )?(?:us )?(?:fed|federal reserve|fomc|rbi)(?: mpc)? (?:\w+ )?(?:raises|hikes|cuts|holds|keeps|lowers|delivers)\b", r"^(?:the )?(?:us )?(?:fed|federal reserve|fomc|rbi)(?: mpc)? rate (?:hike|cut)\b"):
+        if re.search(pattern, cluster['title'], re.I):
+            return
+        for item in cluster.get('related', []):
+            if re.search(pattern, item['title'], re.I):
+                old = {'title': cluster['title'], 'url': cluster.get('url', ''),
+                       'source': cluster['sources'][0]['name'] if cluster.get('sources') else '',
+                       'published': cluster.get('published')}
+                cluster.update(title=item['title'], url=item['url'], published=item['published'], summary='')
+                cluster['related'] = [old] + [r for r in cluster['related'] if r is not item]
+                return
+
+def direction(title):
+    up = bool(re.search(r"\b(rises?|gains?|jumps?|surges?|rall(?:y|ies)|climbs?|soars?|higher)\b", title, re.I))
+    down = bool(re.search(r"\b(falls?|drops?|slips?|slumps?|plunges?|crash(?:es)?|tanks?|declines?|down|lower)\b", title, re.I))
+    return None if up == down else up
 
 def is_irrelevant_story(title, url='', summary=''):
     t = str(title or '').strip()
@@ -99,50 +99,13 @@ def is_irrelevant_story(title, url='', summary=''):
     return False
 
 # ── Content-Aware Region Intelligence ──────────────────────────────────
-INDIA_MARKET_PATTERNS = re.compile(
-    r'('
-    r'₹|\brs\.?\s*\d|\bcrores?\b|\bcr\b|\blakhs?\b|'
-    r'\b('
-    r'nifty|sensex|rupee|inr|paise|rbi|sebi|bse|nse|dalal street|d-street|'
-    r'india|indian|new delhi|mumbai|bengaluru|hyderabad|chennai|kolkata|'
-    r'finmin|nirmala sitharaman|saktikanta das|gst council|fii|dii|fpi|'
-    r'reliance|ril|tcs|infosys|infy|hdfc|icici|sbi|axis bank|kotak|itc|l&t|tata motors|tata steel|tata power|'
-    r'maruti|bharti airtel|airtel|adani|swiggy|zomato|paytm|indusind|apl apollo|tbz|aurobindo|'
-    r'nalco|iifl|sterlite|paradeep|persistent|dabur|eicher|bajaj|vedanta|hindalco|jsw|ongc|bpcl|ioc|'
-    r'bhel|lic|coforge|meesho|triveni|hindustan copper|power grid|dr reddy|sun pharma|cipla|divis|kathpalia'
-    r')\b'
-    r')',
-    re.I
-)
+INDIA_MARKET_PATTERNS = re.compile(SHARED['patterns']['indiaMarketPatterns'], re.I)
 
-PURE_GLOBAL_PATTERNS = re.compile(
-    r'\b('
-    r'wall street|nasdaq|s&p 500|s&p|dow jones|dow|nyse|fed|federal reserve|fomc|jerome powell|'
-    r'us inflation|us economy|us jobs|us stocks|us treasury|treasury yields|treasury futures|treasuries|'
-    r'dollar edges|dollar firms|dollar index|dxy|greenback|yen softens|yen|yuan|euro|pound sterling|'
-    r'trump|biden|white house|pentagon|'
-    r'yemen|houthi|saudi oil|saudi aramco|saudi arabia|saudi|opec|iran|tehran|israel|gaza|lebanon|beirut|middle east|'
-    r'ukraine|russia|putin|zelenskyy|'
-    r'china|chinese|beijing|xi jinping|taiwan\w*|tsmc|'
-    r'south korea\w*|korea\w*|kospi|seoul|tokyo|japan\w*|nikkei|bank of japan|boj|'
-    r'australia\w*|south australian|sydney|bhp|rio tinto|'
-    r'indonesia\w*|prabowo|dalio|jakarta|'
-    r'ecb|european central bank|eurozone|frankfurt|london|ftse|bank of england|'
-    r'anthropic|openai|chatgpt|sam altman|coreweave|sellas|momentus|'
-    r'thanksgiving|global stocks|global equities'
-    r')\b',
-    re.I
-)
+PURE_GLOBAL_PATTERNS = re.compile(SHARED['patterns']['pureGlobalPatterns'], re.I)
 
-GLOBAL_COMMODITY_PATTERNS = re.compile(
-    r'\b(copper|crude|brent|wti|gold|silver|bullion|metals? turmoil)\b.*(?:\$|\busd\b|iran war|opec|global)|(?:\$|\busd\b).*(?:copper|crude|brent|wti|metals?)',
-    re.I
-)
+GLOBAL_COMMODITY_PATTERNS = re.compile(SHARED['patterns']['globalCommodityPatterns'], re.I)
 
-GLOBAL_CURRENCY_OR_DOLLAR = re.compile(
-    r'(\$\s*\d|\busd\b|\bcents?\b|\byen\b|\beuro\b|\bpounds?\b)',
-    re.I
-)
+GLOBAL_CURRENCY_OR_DOLLAR = re.compile(SHARED['patterns']['globalCurrencyOrDollar'], re.I)
 
 def detect_story_region(title, source_region='Global', summary='', url=''):
     t = str(title or '').strip()
@@ -165,17 +128,17 @@ def detect_story_region(title, source_region='Global', summary='', url=''):
 
     return source_region if source_region in ('India', 'Global') else 'Global'
 
-MARKET_ACTION = re.compile(r'\b(cuts?|hikes?|holds?|keeps?|raises?|lowers?|beats?|misses?|surges?|jumps?|plunges?|falls?|drops?|rises?|dips?|slumps?|declin\w*|retreat\w*|weak\w*|strengthen\w*|weaken\w*|sell.?offs?|approves?|bans?|releases?|announces?|orders?|suspends?|delays?|tightens?|eases?)\b', re.I)
-INDIA_LINK = re.compile(r'\b(india|indian|rbi|sebi|rupee|nifty|sensex|nse|bse|mumbai|new delhi)\b', re.I)
-LOW_SIGNAL = re.compile(r'\b(opinion|explainer|what to know|what it means|top stocks|best stocks|should you|price target|analyst pick|reshaped markets|look back|year in review|retrospective|charts indicate|technical indicators|dead cat bounce)\b', re.I)
-HISTORICAL = re.compile(r'\b(world war (ii|i|2|1)|century.old|war machine|history of|decades ago)\b', re.I)
-GLOBAL_SECONDARY_CB = re.compile(r'\b(ecb|european central bank|bank of japan|boj)\b', re.I)
-PERIPHERAL_ECONOMY = re.compile(r'\b(italy|italian|germany|german|france|french|spain|spanish|sweden|swedish|norway|norwegian|switzerland|swiss|netherlands|dutch|australia|australian|canada|canadian|britain|british|uk|united kingdom)\b', re.I)
-GLOBAL_EARNINGS_FOCUS = re.compile(r'\b(apple|microsoft|nvidia|alphabet|google|amazon|meta|tesla|accenture|jpmorgan|berkshire|exxon|chevron|tsmc|samsung|walmart|boeing|caterpillar|coca.cola|pepsi)\b', re.I)
-COMPANY_SHARE_MOVE = re.compile(r'\b(shares?|share price|stock)\b.{0,70}\b(soars?|surges?|jumps?|rall(?:y|ies)|rises?|falls?|drops?|crashes?|slumps?|plunges?|lower circuit|upper circuit|52.week low|record high)\b|\b(soars?|surges?|jumps?|rall(?:y|ies)|rises?|falls?|drops?|crashes?|slumps?|plunges?)\b.{0,70}\b(shares?|share price|stock)\b', re.I)
-INDIA_MATERIAL_ORDER = re.compile(r'\b(order|orders|contract|contracts|wins?)\b', re.I)
-LARGE_VALUE = re.compile(r'(₹|\brs\.?\s*|\binr\s*|\$|€)\s*\d|\b\d[\d,.]*\s*(crore|cr|billion|million)\b', re.I)
-AVIATION_COST = re.compile(r'\b(airline|airlines|airfares?|fuel surcharge|fuel charges|atf prices?)\b', re.I)
+MARKET_ACTION = re.compile(SHARED['patterns']['marketAction'], re.I)
+INDIA_LINK = re.compile(SHARED['patterns']['indiaLink'], re.I)
+LOW_SIGNAL = re.compile(SHARED['patterns']['lowSignal'], re.I)
+HISTORICAL = re.compile(SHARED['patterns']['historical'], re.I)
+GLOBAL_SECONDARY_CB = re.compile(SHARED['patterns']['globalSecondaryCb'], re.I)
+PERIPHERAL_ECONOMY = re.compile(SHARED['patterns']['peripheralEconomy'], re.I)
+GLOBAL_EARNINGS_FOCUS = re.compile(SHARED['patterns']['globalEarningsFocus'], re.I)
+COMPANY_SHARE_MOVE = re.compile(SHARED['patterns']['companyShareMove'], re.I)
+INDIA_MATERIAL_ORDER = re.compile(SHARED['patterns']['indiaMaterialOrder'], re.I)
+LARGE_VALUE = re.compile(SHARED['patterns']['largeValue'], re.I)
+AVIATION_COST = re.compile(SHARED['patterns']['aviationCost'], re.I)
 STOP = set('the a an and or to of in for on as at with by is are from after amid says said market markets stock stocks news live updates today'.split())
 
 def assess_story(title, region='Global', official=False):
@@ -250,6 +213,7 @@ def clean(value):
     return re.sub(r'\s+', ' ', html.unescape(re.sub('<[^>]+>', ' ', value or ''))).strip()
 
 def timestamp(value):
+    value = re.sub(r'^(\d{1,2} \w{3}), (\d{4}) ([+-]\d{4})$', r'\1 \2 00:00:00 \3', (value or '').strip())
     try:
         dt = parsedate_to_datetime(value)
     except (ValueError, TypeError):
@@ -474,120 +438,7 @@ def get_impact_chain(title, category, ents):
 
     return None
 
-COMPANY_DISPLAY_MAP = {
-    'tcs': 'TCS',
-    'infosys': 'Infosys',
-    'infy': 'Infosys',
-    'wipro': 'Wipro',
-    'tata elxsi': 'Tata Elxsi',
-    'persistent systems': 'Persistent',
-    'persistent': 'Persistent',
-    'reliance': 'Reliance',
-    'ril': 'Reliance',
-    'ongc': 'ONGC',
-    'oil india': 'Oil India',
-    'bpcl': 'BPCL',
-    'hpcl': 'HPCL',
-    'ioc': 'IOC',
-    'asian paints': 'Asian Paints',
-    'indigo': 'IndiGo',
-    'interglobe aviation': 'IndiGo',
-    'mrf': 'MRF',
-    'apollo tyres': 'Apollo Tyres',
-    'sbi': 'SBI',
-    'state bank': 'SBI',
-    'icici bank': 'ICICI Bank',
-    'icici': 'ICICI Bank',
-    'hdfc bank': 'HDFC Bank',
-    'hdfc': 'HDFC Bank',
-    'axis bank': 'Axis Bank',
-    'axis': 'Axis Bank',
-    'kotak bank': 'Kotak Bank',
-    'kotak mahindra bank': 'Kotak Bank',
-    'kotak': 'Kotak Bank',
-    'indusind bank': 'IndusInd Bank',
-    'indusind': 'IndusInd Bank',
-    'dlf': 'DLF',
-    'godrej properties': 'Godrej Prop',
-    'godrej prop': 'Godrej Prop',
-    'tata motors': 'Tata Motors',
-    'tata steel': 'Tata Steel',
-    'tata power': 'Tata Power',
-    'apl apollo tubes': 'APL Apollo',
-    'apl apollo': 'APL Apollo',
-    'jsw steel': 'JSW Steel',
-    'jsw': 'JSW Steel',
-    'hindalco': 'Hindalco',
-    'vedanta': 'Vedanta',
-    'nalco': 'NALCO',
-    'hindustan copper': 'Hindustan Copper',
-    'sterlite tech': 'Sterlite Tech',
-    'sterlite': 'Sterlite Tech',
-    'paradeep phosphates': 'Paradeep Phosphates',
-    'paradeep': 'Paradeep Phosphates',
-    'tbz': 'TBZ',
-    'tribhovandas bhimji zaveri': 'TBZ',
-    'aurobindo pharma': 'Aurobindo Pharma',
-    'aurobindo': 'Aurobindo Pharma',
-    'iifl finance': 'IIFL',
-    'iifl': 'IIFL',
-    'bajaj finance': 'Bajaj Finance',
-    'bajaj finserv': 'Bajaj Finserv',
-    'bajaj auto': 'Bajaj Auto',
-    'eicher motors': 'Eicher Motors',
-    'eicher': 'Eicher Motors',
-    'maruti suzuki': 'Maruti Suzuki',
-    'maruti': 'Maruti Suzuki',
-    'sun pharma': 'Sun Pharma',
-    'cipla': 'Cipla',
-    'dr reddy': "Dr Reddy's",
-    'divis': "Divi's Lab",
-    'voltas': 'Voltas',
-    'dixon tech': 'Dixon Tech',
-    'havells': 'Havells',
-    'titan': 'Titan',
-    'kalyan jewellers': 'Kalyan Jewellers',
-    'senco gold': 'Senco Gold',
-    'pc jeweller': 'PC Jeweller',
-    'muthoot finance': 'Muthoot Fin',
-    'l&t': 'L&T',
-    'larsen & toubro': 'L&T',
-    'larsen': 'L&T',
-    'bel': 'BEL',
-    'bharat electronics': 'BEL',
-    'hal': 'HAL',
-    'hindustan aeronautics': 'HAL',
-    'mazagon dock': 'Mazagon Dock',
-    'solar industries': 'Solar Ind',
-    'adani enterprises': 'Adani',
-    'adani ports': 'Adani',
-    'adani power': 'Adani',
-    'adani green': 'Adani',
-    'adani': 'Adani',
-    'fino payments': 'Fino Payments',
-    'itc': 'ITC',
-    'tech mahindra': 'Tech Mahindra',
-    'hcl tech': 'HCL Tech',
-    'ntpc': 'NTPC',
-    'power grid': 'Power Grid',
-    'coal india': 'Coal India',
-    'bhel': 'BHEL',
-    'lic': 'LIC',
-    'swiggy': 'Swiggy',
-    'zomato': 'Zomato',
-    'paytm': 'Paytm',
-    'one97': 'Paytm',
-    'tsmc': 'TSMC',
-    'nvidia': 'Nvidia',
-    'apple': 'Apple',
-    'tesla': 'Tesla',
-    'microsoft': 'Microsoft',
-    'google': 'Google',
-    'meta': 'Meta',
-    'amazon': 'Amazon',
-    'bhp': 'BHP',
-    'momentus': 'Momentus',
-}
+COMPANY_DISPLAY_MAP = SHARED['companies']
 
 def extract_company_entities(title):
     """Extract named corporate entities from headline for instant X-Ray inspection."""
@@ -603,9 +454,7 @@ def extract_company_entities(title):
                 seen.add(disp)
     return found
 
-COMMON_FILLER_WORDS = set('''
-the a an and or to of in for on as at with by is are was were from after amid says said market markets stock stocks news live updates today what why how who when its their this that these those check here list into over under out up down than then share shares price prices point points gain gains jump jumps surge surges rally rallies rise rises slump slumps drop drops crash crashes tank tanks fall falls details ahead lies strong weak best top decode vs experts expert buzz buzzing trend trending key factors reasons behind buck trend day
-'''.split())
+COMMON_FILLER_WORDS = set(SHARED['fillerWords'])
 
 def normalize_title(title):
     t = str(title or '').lower()
@@ -705,6 +554,15 @@ def should_cluster(s1, s2):
     if r1 and r2 and r1 != r2:
         return False
 
+    # One rate decision is one story, whatever angle each outlet takes.
+    bank = rate_event(t1_low)
+    if bank and bank == rate_event(t2_low):
+        return True
+    # Opposite moves are not corroborating coverage.
+    d1, d2 = direction(t1_low), direction(t2_low)
+    if d1 is not None and d2 is not None and d1 != d2:
+        return False
+
     subj1 = extract_primary_subject(s1.get('title', ''))
     subj2 = extract_primary_subject(s2.get('title', ''))
 
@@ -782,7 +640,7 @@ def should_cluster(s1, s2):
 
     # Intraday Benchmark Crash / Market Fall Live Coverage
     if bool(re.search(r'\b(sensex|nifty|market|dalal street|d-street)\b', t1_low)) and bool(re.search(r'\b(sensex|nifty|market|dalal street|d-street)\b', t2_low)):
-        if any(re.search(rf'\b{w}\b', t1_low) for w in ['crash', 'down', 'slump', 'tank', 'fall', 'falls', 'drop', 'drops', 'live', 'plunge', 'red', 'negative']) and any(re.search(rf'\b{w}\b', t2_low) for w in ['crash', 'down', 'slump', 'tank', 'fall', 'falls', 'drop', 'drops', 'live', 'plunge', 'red', 'negative']):
+        if any(re.search(rf'\b{w}\b', t1_low) for w in ['crash', 'down', 'slump', 'tank', 'fall', 'falls', 'drop', 'drops', 'plunge', 'red', 'negative']) and any(re.search(rf'\b{w}\b', t2_low) for w in ['crash', 'down', 'slump', 'tank', 'fall', 'falls', 'drop', 'drops', 'plunge', 'red', 'negative']):
             return True
 
     # Regulatory Mandates (e.g. Risk-o-meter for debt)
@@ -841,6 +699,7 @@ def group(stories):
 
     # Enrich clusters with Multi-Source Confirmation Boost & Catalyst Intelligence
     for c in clusters:
+        promote_decision(c)
         num_sources = len(c.get('sources', []))
         c['cluster_count'] = num_sources
         
@@ -877,7 +736,7 @@ def group(stories):
         s = c.get('summary', '')
         if is_irrelevant_story(t, u, s) or c.get('tier') == 'Exclude' or c.get('category') == 'Irrelevant':
             continue
-        if NOISE.search(t):
+        if NOISE.search(t) or JUNK.search(t):
             continue
         # Drop stories with 0 score that have only 1 uncorroborated source and no recognized entity
         if (c.get('score', 0) or 0) <= 0 and c.get('cluster_count', 1) <= 1:
@@ -897,7 +756,15 @@ def group(stories):
         else: rec = -8.0
         return score + rec
 
-    return sorted(curated_clusters, key=lambda s: (_cluster_rank(s), s.get('published', 0) or 0), reverse=True)
+    ranked = sorted(curated_clusters, key=lambda s: (_cluster_rank(s), s.get('published', 0) or 0), reverse=True)
+    must = 0
+    for c in ranked:
+        if c['tier'] == 'Must know':
+            if SOFT.search(c['title']) or must >= MUST_KNOW_LIMIT:
+                c['tier'] = 'Watch'
+            else:
+                must += 1
+    return ranked
 
 def refresh():
     global CACHE
