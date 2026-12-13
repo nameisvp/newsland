@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T02:14:09.543271+00:00",
+  "updated": "2026-12-13T16:02:31.070101+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-13T02:14:09.542738+00:00",
+  "quote_updated": "2026-12-13T16:02:31.069664+00:00",
   "quote_date": "2026-12-11",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII Selling / DII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-13T02:14:11.647998+00:00"
+    "updated": "2026-12-13T16:02:32.625547+00:00"
   },
   "vix": {
     "price": "14.85",
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-11",
     "label": "Brent Crude",
-    "price": "84.77",
-    "price_raw": 84.77,
+    "price": "83.04",
+    "price_raw": 83.04,
     "prev_close": 88.05,
     "prev_close_fmt": "88.05",
-    "change": -3.28,
-    "change_pct": -3.73,
+    "change": -5.01,
+    "change_pct": -5.69,
     "direction": "down",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,13 +61,13 @@
       "high": 126.1,
       "low_fmt": "58.72",
       "high_fmt": "126.10",
-      "pos_pct": 38.7,
-      "pct_from_high": -32.78
+      "pos_pct": 36.1,
+      "pct_from_high": -34.15
     }
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-12",
+    "quote_date": "2026-12-13",
     "label": "INR / USD",
     "price": "92.42",
     "price_raw": 92.42,
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 84.77 USD/bbl (-3.73%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 83.04 USD/bbl (-5.69%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,12 +173,12 @@
         "key": "BRENT",
         "quote_date": "2026-12-11",
         "label": "Brent Crude",
-        "price": "84.77",
-        "price_raw": 84.77,
+        "price": "83.04",
+        "price_raw": 83.04,
         "prev_close": 88.05,
         "prev_close_fmt": "88.05",
-        "change": -3.28,
-        "change_pct": -3.73,
+        "change": -5.01,
+        "change_pct": -5.69,
         "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,8 +186,8 @@
           "high": 126.1,
           "low_fmt": "58.72",
           "high_fmt": "126.10",
-          "pos_pct": 38.7,
-          "pct_from_high": -32.78
+          "pos_pct": 36.1,
+          "pct_from_high": -34.15
         }
       },
       "wti": {
@@ -257,12 +257,12 @@
         "key": "SILVER",
         "quote_date": "2026-12-11",
         "label": "Silver",
-        "price": "43.29",
-        "price_raw": 43.292,
+        "price": "43.68",
+        "price_raw": 43.682,
         "prev_close": 42.745,
         "prev_close_fmt": "42.74",
-        "change": 0.547,
-        "change_pct": 1.28,
+        "change": 0.937,
+        "change_pct": 2.19,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,46 +270,37 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 4.0,
-          "pct_from_high": -64.31
+          "pos_pct": 4.5,
+          "pct_from_high": -63.99
         }
       },
       "catalyst": {
-        "title": "Families Fear Losing Pledged Gold As Prices Crash. What Borrowers Can Do Now",
-        "url": "https://www.ndtvprofit.com/markets/families-fear-losing-pledged-gold-as-prices-crash-what-borrowers-can-do-now-12455442#publisher=newsstand",
+        "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+        "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
         "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech",
-        "url": "https://www.livemint.com/market/stock-market-news/dividend-growth-streak-six-stocks-that-raised-dps-for-3-years-in-row-itc-wipro-nmdc-pfc-to-cybertech-11797060527611.html",
-        "companies": [
-          {
-            "name": "Wipro",
-            "symbol": "wipro"
-          },
-          {
-            "name": "ITC",
-            "symbol": "itc"
-          }
-        ],
+        "title": "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?",
+        "url": "https://www.livemint.com/market/stock-market-news/rising-dollar-5-us-bond-yields-challenge-fpi-flows-can-indias-earnings-growth-keep-foreign-investors-interested-11797147058380.html",
+        "companies": [],
+        "why_it_matters": "Measures institutional risk appetite and liquidity; sustained foreign outflows cap benchmark equity upside.",
+        "source": ""
+      },
+      {
+        "title": "REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?",
+        "url": "https://www.livemint.com/market/stock-market-news/rec-vs-pfc-vs-nmdc-which-psu-dividend-stock-has-delivered-the-biggest-yield-jump-11797150739113.html",
+        "companies": [],
         "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       },
       {
-        "title": "Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week/articleshow/136671883.cms",
+        "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
+        "url": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-        "companies": [],
-        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
     ],
@@ -332,9 +323,9 @@
         }
       },
       "catalyst": {
-        "title": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms",
-        "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+        "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+        "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     }
