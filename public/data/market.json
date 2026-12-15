@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-14T06:26:02.182135+00:00",
+  "updated": "2026-12-15T02:32:28.154702+00:00",
   "tickers": [
     {
       "key": "SENSEX",
-      "quote_date": "2026-12-14",
+      "quote_date": "2026-12-11",
       "label": "Sensex",
-      "price": "84,418",
-      "price_raw": 84418.3281,
+      "price": "84,350",
+      "price_raw": 84350.42,
       "prev_close": 84623.6875,
       "prev_close_fmt": "84,624",
-      "change": -205.3594,
-      "change_pct": -0.24,
+      "change": -273.2675,
+      "change_pct": -0.32,
       "direction": "down",
       "unit": "",
       "range_52w": {
@@ -18,20 +18,20 @@
         "high": 85883.5,
         "low_fmt": "71,293",
         "high_fmt": "85,884",
-        "pos_pct": 90.0,
-        "pct_from_high": -1.71
+        "pos_pct": 89.5,
+        "pct_from_high": -1.79
       }
     },
     {
       "key": "NIFTY",
-      "quote_date": "2026-12-14",
+      "quote_date": "2026-12-11",
       "label": "Nifty 50",
-      "price": "25,874",
-      "price_raw": 25874.4004,
+      "price": "25,932",
+      "price_raw": 25931.5,
       "prev_close": 25942.5508,
       "prev_close_fmt": "25,943",
-      "change": -68.1504,
-      "change_pct": -0.26,
+      "change": -11.0508,
+      "change_pct": -0.04,
       "direction": "down",
       "unit": "",
       "range_52w": {
@@ -39,20 +39,20 @@
         "high": 26373.2,
         "low_fmt": "22,180",
         "high_fmt": "26,373",
-        "pos_pct": 88.1,
-        "pct_from_high": -1.89
+        "pos_pct": 89.5,
+        "pct_from_high": -1.67
       }
     },
     {
       "key": "INDIAVIX",
-      "quote_date": "2026-12-14",
+      "quote_date": "2026-12-11",
       "label": "India VIX",
-      "price": "14.98",
-      "price_raw": 14.9775,
+      "price": "14.97",
+      "price_raw": 14.967,
       "prev_close": 14.8475,
       "prev_close_fmt": "14.85",
-      "change": 0.13,
-      "change_pct": 0.88,
+      "change": 0.1195,
+      "change_pct": 0.8,
       "direction": "up",
       "unit": "",
       "range_52w": {
@@ -61,19 +61,19 @@
         "low_fmt": "8.86",
         "high_fmt": "28.91",
         "pos_pct": 30.5,
-        "pct_from_high": -48.19
+        "pct_from_high": -48.23
       }
     },
     {
       "key": "GOLD",
       "quote_date": "2026-12-14",
       "label": "Gold",
-      "price": "3,728.60",
-      "price_raw": 3728.6001,
-      "prev_close": 3732.3,
-      "prev_close_fmt": "3,732.30",
-      "change": -3.7,
-      "change_pct": -0.1,
+      "price": "3,693.20",
+      "price_raw": 3693.2,
+      "prev_close": 3721.7,
+      "prev_close_fmt": "3,721.70",
+      "change": -28.5,
+      "change_pct": -0.77,
       "direction": "down",
       "unit": "USD/oz",
       "range_52w": {
@@ -81,20 +81,20 @@
         "high": 5586.2,
         "low_fmt": "3,425.20",
         "high_fmt": "5,586.20",
-        "pos_pct": 14.0,
-        "pct_from_high": -33.25
+        "pos_pct": 12.4,
+        "pct_from_high": -33.89
       }
     },
     {
       "key": "SILVER",
       "quote_date": "2026-12-14",
       "label": "Silver",
-      "price": "43.31",
-      "price_raw": 43.31,
-      "prev_close": 43.535,
-      "prev_close_fmt": "43.53",
-      "change": -0.225,
-      "change_pct": -0.52,
+      "price": "42.07",
+      "price_raw": 42.07,
+      "prev_close": 43.325,
+      "prev_close_fmt": "43.33",
+      "change": -1.255,
+      "change_pct": -2.9,
       "direction": "down",
       "unit": "USD/oz",
       "range_52w": {
@@ -102,20 +102,20 @@
         "high": 121.3,
         "low_fmt": "40.05",
         "high_fmt": "121.30",
-        "pos_pct": 4.0,
-        "pct_from_high": -64.3
+        "pos_pct": 2.5,
+        "pct_from_high": -65.32
       }
     },
     {
       "key": "BRENT",
       "quote_date": "2026-12-14",
       "label": "Brent Crude",
-      "price": "83.72",
-      "price_raw": 83.72,
-      "prev_close": 83.68,
-      "prev_close_fmt": "83.68",
-      "change": 0.04,
-      "change_pct": 0.05,
+      "price": "84.61",
+      "price_raw": 84.61,
+      "prev_close": 83.96,
+      "prev_close_fmt": "83.96",
+      "change": 0.65,
+      "change_pct": 0.77,
       "direction": "up",
       "unit": "USD/bbl",
       "range_52w": {
@@ -123,71 +123,71 @@
         "high": 126.1,
         "low_fmt": "58.72",
         "high_fmt": "126.10",
-        "pos_pct": 37.1,
-        "pct_from_high": -33.61
+        "pos_pct": 38.4,
+        "pct_from_high": -32.9
       }
     },
     {
       "key": "WTI",
       "quote_date": "2026-12-14",
       "label": "WTI Crude",
-      "price": "77.79",
-      "price_raw": 77.79,
-      "prev_close": 77.75,
-      "prev_close_fmt": "77.75",
-      "change": 0.04,
-      "change_pct": 0.05,
-      "direction": "up",
+      "price": "77.44",
+      "price_raw": 77.44,
+      "prev_close": 77.96,
+      "prev_close_fmt": "77.96",
+      "change": -0.52,
+      "change_pct": -0.67,
+      "direction": "down",
       "unit": "USD/bbl",
       "range_52w": {
         "low": 54.98,
         "high": 119.48,
         "low_fmt": "54.98",
         "high_fmt": "119.48",
-        "pos_pct": 35.4,
-        "pct_from_high": -34.89
+        "pos_pct": 34.8,
+        "pct_from_high": -35.19
       }
     },
     {
       "key": "NATGAS",
       "quote_date": "2026-12-14",
       "label": "Natural Gas",
-      "price": "3.95",
-      "price_raw": 3.952,
-      "prev_close": 3.89,
-      "prev_close_fmt": "3.89",
-      "change": 0.062,
-      "change_pct": 1.59,
-      "direction": "up",
+      "price": "3.88",
+      "price_raw": 3.877,
+      "prev_close": 3.915,
+      "prev_close_fmt": "3.91",
+      "change": -0.038,
+      "change_pct": -0.97,
+      "direction": "down",
       "unit": "USD/MMBtu",
       "range_52w": {
         "low": 2.48,
         "high": 7.83,
         "low_fmt": "2.48",
         "high_fmt": "7.83",
-        "pos_pct": 27.5,
-        "pct_from_high": -49.51
+        "pos_pct": 26.1,
+        "pct_from_high": -50.47
       }
     },
     {
       "key": "USDINR",
-      "quote_date": "2026-12-14",
+      "quote_date": "2026-12-15",
       "label": "INR / USD",
-      "price": "92.11",
-      "price_raw": 92.105,
-      "prev_close": 92.318,
-      "prev_close_fmt": "92.32",
-      "change": -0.213,
-      "change_pct": -0.23,
-      "direction": "down",
+      "price": "92.17",
+      "price_raw": 92.17,
+      "prev_close": 92.17,
+      "prev_close_fmt": "92.17",
+      "change": 0.0,
+      "change_pct": 0.0,
+      "direction": "up",
       "unit": "",
       "range_52w": {
         "low": 85.86,
         "high": 97.05,
         "low_fmt": "85.86",
         "high_fmt": "97.05",
-        "pos_pct": 55.8,
-        "pct_from_high": -5.1
+        "pos_pct": 56.4,
+        "pct_from_high": -5.03
       }
     }
   ],
