@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T19:16:54.067983+00:00",
+  "updated": "2026-12-17T23:00:11.894101+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-17T19:16:54.067150+00:00",
+  "quote_updated": "2026-12-17T23:00:11.893683+00:00",
   "quote_date": "2026-12-16",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-17T19:16:58.071011+00:00"
+    "updated": "2026-12-17T23:00:13.927330+00:00"
   },
   "vix": {
     "price": "14.16",
@@ -29,18 +29,18 @@
   },
   "overnight": {
     "SP500": {
-      "val": "7,174",
-      "pct": 2.87,
+      "val": "7,197",
+      "pct": 3.19,
       "date": "2026-12-17"
     },
     "NASDAQ": {
-      "val": "24,348",
-      "pct": 3.84,
+      "val": "24,420",
+      "pct": 4.14,
       "date": "2026-12-17"
     },
     "US10Y": {
       "val": "4.97%",
-      "pct": 1.63,
+      "pct": 1.55,
       "date": "2026-12-17"
     }
   },
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-17",
     "label": "Brent Crude",
-    "price": "87.30",
-    "price_raw": 87.3,
+    "price": "87.46",
+    "price_raw": 87.46,
     "prev_close": 86.4,
     "prev_close_fmt": "86.40",
-    "change": 0.9,
-    "change_pct": 1.04,
+    "change": 1.06,
+    "change_pct": 1.23,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.41",
       "high_fmt": "126.10",
-      "pos_pct": 41.8,
-      "pct_from_high": -30.77
+      "pos_pct": 42.1,
+      "pct_from_high": -30.64
     }
   },
   "usdinr": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 87.30 USD/bbl (+1.04%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 87.46 USD/bbl (+1.23%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,12 +173,12 @@
         "key": "BRENT",
         "quote_date": "2026-12-17",
         "label": "Brent Crude",
-        "price": "87.30",
-        "price_raw": 87.3,
+        "price": "87.46",
+        "price_raw": 87.46,
         "prev_close": 86.4,
         "prev_close_fmt": "86.40",
-        "change": 0.9,
-        "change_pct": 1.04,
+        "change": 1.06,
+        "change_pct": 1.23,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.41",
           "high_fmt": "126.10",
-          "pos_pct": 41.8,
-          "pct_from_high": -30.77
+          "pos_pct": 42.1,
+          "pct_from_high": -30.64
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-17",
         "label": "WTI Crude",
-        "price": "80.73",
-        "price_raw": 80.73,
+        "price": "80.64",
+        "price_raw": 80.64,
         "prev_close": 79.92,
         "prev_close_fmt": "79.92",
-        "change": 0.81,
-        "change_pct": 1.01,
+        "change": 0.72,
+        "change_pct": 0.9,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,20 +207,20 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 39.2,
-          "pct_from_high": -32.43
+          "pos_pct": 39.0,
+          "pct_from_high": -32.51
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-17",
         "label": "Natural Gas",
-        "price": "3.62",
-        "price_raw": 3.619,
+        "price": "3.63",
+        "price_raw": 3.63,
         "prev_close": 3.933,
         "prev_close_fmt": "3.93",
-        "change": -0.314,
-        "change_pct": -7.98,
+        "change": -0.303,
+        "change_pct": -7.7,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,20 +228,20 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 21.3,
-          "pct_from_high": -53.76
+          "pos_pct": 21.5,
+          "pct_from_high": -53.62
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-17",
         "label": "Gold",
-        "price": "3,726.40",
-        "price_raw": 3726.3999,
+        "price": "3,714.20",
+        "price_raw": 3714.2,
         "prev_close": 3695.3,
         "prev_close_fmt": "3,695.30",
-        "change": 31.0999,
-        "change_pct": 0.84,
+        "change": 18.8999,
+        "change_pct": 0.51,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,20 +249,20 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 13.9,
-          "pct_from_high": -33.29
+          "pos_pct": 13.4,
+          "pct_from_high": -33.51
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-17",
         "label": "Silver",
-        "price": "43.62",
-        "price_raw": 43.62,
+        "price": "43.61",
+        "price_raw": 43.61,
         "prev_close": 43.045,
         "prev_close_fmt": "43.04",
-        "change": 0.575,
-        "change_pct": 1.34,
+        "change": 0.565,
+        "change_pct": 1.31,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -271,7 +271,7 @@
           "low_fmt": "40.05",
           "high_fmt": "121.30",
           "pos_pct": 4.4,
-          "pct_from_high": -64.04
+          "pct_from_high": -64.05
         }
       },
       "catalyst": {
@@ -283,22 +283,22 @@
     },
     "earnings": [
       {
-        "title": "Hinduja Global gets ₹587-crore relief as tribunal rules cable TV revenue cannot attract telecom levy",
-        "url": "https://www.cnbctv18.com/business/companies/hinduja-global-gets-rs587-crore-relief-as-tribunal-rules-cable-tv-revenue-cannot-attract-telecom-levy-20056725.htm",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Accenture Q1 results out! Earnings beat Wall Street estimates; consulting revenue rose 5% to $9.82 billion - Details",
-        "url": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-out-earnings-beat-wall-street-estimates-consulting-revenue-rose-5-to-9-82-billion-details-11797509415239.html",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Nike is set to report earnings after the bell. Here's what to expect",
+        "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
         "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Micron FQ1 2027 slides: record $63.6B revenue, AI demand drives outlook",
+        "url": "https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -307,18 +307,18 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,174",
-          "pct": 2.87,
+          "val": "7,197",
+          "pct": 3.19,
           "date": "2026-12-17"
         },
         "NASDAQ": {
-          "val": "24,348",
-          "pct": 3.84,
+          "val": "24,420",
+          "pct": 4.14,
           "date": "2026-12-17"
         },
         "US10Y": {
           "val": "4.97%",
-          "pct": 1.63,
+          "pct": 1.55,
           "date": "2026-12-17"
         }
       },
