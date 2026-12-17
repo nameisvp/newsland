@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T14:34:46.763517+00:00",
+  "updated": "2026-12-17T19:16:54.067983+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-17T14:34:46.762873+00:00",
-  "quote_date": "2026-12-17",
+  "quote_updated": "2026-12-17T19:16:54.067150+00:00",
+  "quote_date": "2026-12-16",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-17T14:34:48.632266+00:00"
+    "updated": "2026-12-17T19:16:58.071011+00:00"
   },
   "vix": {
     "price": "14.16",
@@ -29,18 +29,18 @@
   },
   "overnight": {
     "SP500": {
-      "val": "7,076",
-      "pct": 1.47,
+      "val": "7,174",
+      "pct": 2.87,
       "date": "2026-12-17"
     },
     "NASDAQ": {
-      "val": "23,917",
-      "pct": 2.0,
+      "val": "24,348",
+      "pct": 3.84,
       "date": "2026-12-17"
     },
     "US10Y": {
-      "val": "4.95%",
-      "pct": 1.14,
+      "val": "4.97%",
+      "pct": 1.63,
       "date": "2026-12-17"
     }
   },
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-17",
     "label": "Brent Crude",
-    "price": "86.91",
-    "price_raw": 86.91,
+    "price": "87.30",
+    "price_raw": 87.3,
     "prev_close": 86.4,
     "prev_close_fmt": "86.40",
-    "change": 0.51,
-    "change_pct": 0.59,
+    "change": 0.9,
+    "change_pct": 1.04,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.41",
       "high_fmt": "126.10",
-      "pos_pct": 41.2,
-      "pct_from_high": -31.08
+      "pos_pct": 41.8,
+      "pct_from_high": -30.77
     }
   },
   "usdinr": {
@@ -88,35 +88,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25599,
-      "s1": 25518,
-      "r1": 25741,
-      "s2": 25375,
-      "r2": 25822,
-      "date": "2026-12-17"
+      "pivot": 25728,
+      "s1": 25576,
+      "r1": 25819,
+      "s2": 25485,
+      "r2": 25971,
+      "date": "2026-12-16"
     },
     "banknifty": {
-      "pivot": 63381,
-      "s1": 63059,
-      "r1": 63902,
-      "s2": 62538,
-      "r2": 64223,
-      "date": "2026-12-17"
+      "pivot": 63444,
+      "s1": 62878,
+      "r1": 63816,
+      "s2": 62505,
+      "r2": 64382,
+      "date": "2026-12-16"
     }
   },
   "posture": {
-    "dma50": 24445,
-    "dma50_fmt": "24,445",
-    "pct_dma50": 4.97,
+    "dma50": 24383,
+    "dma50_fmt": "24,383",
+    "pct_dma50": 5.27,
     "dma200": 24011,
     "dma200_fmt": "24,011",
-    "pct_dma200": 6.87,
+    "pct_dma200": 6.89,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -2.7,
-    "pos_52w": 83.0,
+    "pct_from_high52": -2.68,
+    "pos_52w": 83.2,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 86.91 USD/bbl (+0.59%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 87.30 USD/bbl (+1.04%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -166,19 +166,19 @@
       "desc": "Nifty is 2.7% below 52W high (26,373), trading 6.9% above 200-DMA (24,011). Sector participation: 2/5 sectors in green (Top: Bank +0.53%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,660 (+0.04% versus previous close). Latest Nifty reading is above the 25,599 pivot. Next calculated resistance above this reading: 25,741. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,660 (+0.04% versus previous close). Latest Nifty reading is below the 25,728 pivot. Next calculated resistance above this reading: 25,819. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": {
         "key": "BRENT",
         "quote_date": "2026-12-17",
         "label": "Brent Crude",
-        "price": "86.91",
-        "price_raw": 86.91,
+        "price": "87.30",
+        "price_raw": 87.3,
         "prev_close": 86.4,
         "prev_close_fmt": "86.40",
-        "change": 0.51,
-        "change_pct": 0.59,
+        "change": 0.9,
+        "change_pct": 1.04,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.41",
           "high_fmt": "126.10",
-          "pos_pct": 41.2,
-          "pct_from_high": -31.08
+          "pos_pct": 41.8,
+          "pct_from_high": -30.77
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-17",
         "label": "WTI Crude",
-        "price": "80.43",
-        "price_raw": 80.43,
+        "price": "80.73",
+        "price_raw": 80.73,
         "prev_close": 79.92,
         "prev_close_fmt": "79.92",
-        "change": 0.51,
-        "change_pct": 0.64,
+        "change": 0.81,
+        "change_pct": 1.01,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,20 +207,20 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 38.7,
-          "pct_from_high": -32.68
+          "pos_pct": 39.2,
+          "pct_from_high": -32.43
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-17",
         "label": "Natural Gas",
-        "price": "3.68",
-        "price_raw": 3.68,
+        "price": "3.62",
+        "price_raw": 3.619,
         "prev_close": 3.933,
         "prev_close_fmt": "3.93",
-        "change": -0.253,
-        "change_pct": -6.43,
+        "change": -0.314,
+        "change_pct": -7.98,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,41 +228,41 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 22.4,
-          "pct_from_high": -52.98
+          "pos_pct": 21.3,
+          "pct_from_high": -53.76
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-17",
         "label": "Gold",
-        "price": "3,687.40",
-        "price_raw": 3687.3999,
+        "price": "3,726.40",
+        "price_raw": 3726.3999,
         "prev_close": 3695.3,
         "prev_close_fmt": "3,695.30",
-        "change": -7.9001,
-        "change_pct": -0.21,
-        "direction": "down",
+        "change": 31.0999,
+        "change_pct": 0.84,
+        "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
           "low": 3425.2,
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 12.1,
-          "pct_from_high": -33.99
+          "pos_pct": 13.9,
+          "pct_from_high": -33.29
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-17",
         "label": "Silver",
-        "price": "43.44",
-        "price_raw": 43.445,
+        "price": "43.62",
+        "price_raw": 43.62,
         "prev_close": 43.045,
         "prev_close_fmt": "43.04",
-        "change": 0.4,
-        "change_pct": 0.93,
+        "change": 0.575,
+        "change_pct": 1.34,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,18 +270,25 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 4.2,
-          "pct_from_high": -64.18
+          "pos_pct": 4.4,
+          "pct_from_high": -64.04
         }
       },
       "catalyst": {
-        "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
-        "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-        "why_it_matters": "Rising crude can increase India’s import bill and input costs, while supporting upstream oil realizations.",
+        "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+        "url": "https://www.livemint.com/market/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains-11797534571719.html",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     },
     "earnings": [
+      {
+        "title": "Hinduja Global gets ₹587-crore relief as tribunal rules cable TV revenue cannot attract telecom levy",
+        "url": "https://www.cnbctv18.com/business/companies/hinduja-global-gets-rs587-crore-relief-as-tribunal-rules-cable-tv-revenue-cannot-attract-telecom-levy-20056725.htm",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
       {
         "title": "Accenture Q1 results out! Earnings beat Wall Street estimates; consulting revenue rose 5% to $9.82 billion - Details",
         "url": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-out-earnings-beat-wall-street-estimates-consulting-revenue-rose-5-to-9-82-billion-details-11797509415239.html",
@@ -290,15 +297,8 @@
         "source": ""
       },
       {
-        "title": "Accenture Trims FY27 EPS Forecast On Currency Hit, But Q1 Beat Sends Shares Up 8% In Pre-Market",
-        "url": "https://www.ndtvprofit.com/markets/accenture-trims-fy27-eps-forecast-on-currency-hit-but-q1-beat-sends-shares-up-8-in-pre-market-12478422#publisher=newsstand",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Accenture Trims FY27 EPS Forecast On Currency Hit, But Q1 Beat Sends Shares Up 8% In Pre-Market",
-        "url": "https://www.ndtvprofit.com/markets/accenture-trims-fy27-eps-forecast-on-currency-hit-but-q1-beat-sends-shares-up-8-in-pre-market-12478422#publisher=newsstand",
+        "title": "Nike is set to report earnings after the bell. Here's what to expect",
+        "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -307,24 +307,24 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,076",
-          "pct": 1.47,
+          "val": "7,174",
+          "pct": 2.87,
           "date": "2026-12-17"
         },
         "NASDAQ": {
-          "val": "23,917",
-          "pct": 2.0,
+          "val": "24,348",
+          "pct": 3.84,
           "date": "2026-12-17"
         },
         "US10Y": {
-          "val": "4.95%",
-          "pct": 1.14,
+          "val": "4.97%",
+          "pct": 1.63,
           "date": "2026-12-17"
         }
       },
       "catalyst": {
-        "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
-        "url": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
+        "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+        "url": "https://www.livemint.com/market/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains-11797534571719.html",
         "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
