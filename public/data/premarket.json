@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T19:59:53.599248+00:00",
+  "updated": "2026-12-18T23:41:45.953902+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-18T19:59:53.595700+00:00",
+  "quote_updated": "2026-12-18T23:41:45.953517+00:00",
   "quote_date": "2026-12-17",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-18T19:59:57.257528+00:00"
+    "updated": "2026-12-18T23:41:48.233052+00:00"
   },
   "vix": {
     "price": "13.39",
@@ -29,13 +29,13 @@
   },
   "overnight": {
     "SP500": {
-      "val": "7,305",
-      "pct": 1.51,
+      "val": "7,301",
+      "pct": 1.46,
       "date": "2026-12-18"
     },
     "NASDAQ": {
-      "val": "24,831",
-      "pct": 1.68,
+      "val": "24,888",
+      "pct": 1.92,
       "date": "2026-12-18"
     },
     "US10Y": {
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-18",
     "label": "Brent Crude",
-    "price": "87.95",
-    "price_raw": 87.95,
+    "price": "88.23",
+    "price_raw": 88.23,
     "prev_close": 87.45,
     "prev_close_fmt": "87.45",
-    "change": 0.5,
-    "change_pct": 0.57,
+    "change": 0.78,
+    "change_pct": 0.89,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.41",
       "high_fmt": "126.10",
-      "pos_pct": 42.8,
-      "pct_from_high": -30.25
+      "pos_pct": 43.2,
+      "pct_from_high": -30.03
     }
   },
   "usdinr": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 87.95 USD/bbl (+0.57%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 88.23 USD/bbl (+0.89%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,12 +173,12 @@
         "key": "BRENT",
         "quote_date": "2026-12-18",
         "label": "Brent Crude",
-        "price": "87.95",
-        "price_raw": 87.95,
+        "price": "88.23",
+        "price_raw": 88.23,
         "prev_close": 87.45,
         "prev_close_fmt": "87.45",
-        "change": 0.5,
-        "change_pct": 0.57,
+        "change": 0.78,
+        "change_pct": 0.89,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.41",
           "high_fmt": "126.10",
-          "pos_pct": 42.8,
-          "pct_from_high": -30.25
+          "pos_pct": 43.2,
+          "pct_from_high": -30.03
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-18",
         "label": "WTI Crude",
-        "price": "80.76",
-        "price_raw": 80.76,
+        "price": "81.05",
+        "price_raw": 81.05,
         "prev_close": 80.57,
         "prev_close_fmt": "80.57",
-        "change": 0.19,
-        "change_pct": 0.24,
+        "change": 0.48,
+        "change_pct": 0.6,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,20 +207,20 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 39.2,
-          "pct_from_high": -32.41
+          "pos_pct": 39.7,
+          "pct_from_high": -32.16
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-18",
         "label": "Natural Gas",
-        "price": "3.58",
-        "price_raw": 3.579,
+        "price": "3.57",
+        "price_raw": 3.571,
         "prev_close": 3.612,
         "prev_close_fmt": "3.61",
-        "change": -0.033,
-        "change_pct": -0.91,
+        "change": -0.041,
+        "change_pct": -1.14,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,20 +228,20 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 20.5,
-          "pct_from_high": -54.27
+          "pos_pct": 20.4,
+          "pct_from_high": -54.38
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-18",
         "label": "Gold",
-        "price": "3,670.80",
-        "price_raw": 3670.8,
+        "price": "3,675.10",
+        "price_raw": 3675.1001,
         "prev_close": 3690.8,
         "prev_close_fmt": "3,690.80",
-        "change": -20.0,
-        "change_pct": -0.54,
+        "change": -15.7,
+        "change_pct": -0.43,
         "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,20 +249,20 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 11.4,
-          "pct_from_high": -34.29
+          "pos_pct": 11.6,
+          "pct_from_high": -34.21
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-18",
         "label": "Silver",
-        "price": "43.04",
-        "price_raw": 43.04,
+        "price": "43.10",
+        "price_raw": 43.105,
         "prev_close": 42.885,
         "prev_close_fmt": "42.88",
-        "change": 0.155,
-        "change_pct": 0.36,
+        "change": 0.22,
+        "change_pct": 0.51,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,8 +270,8 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 3.7,
-          "pct_from_high": -64.52
+          "pos_pct": 3.8,
+          "pct_from_high": -64.46
         }
       },
       "catalyst": {
@@ -282,6 +282,18 @@
       }
     },
     "earnings": [
+      {
+        "title": "Nvidia proposes new revenue-sharing, server-ownership model to cloud providers outside US — here is how it works",
+        "url": "https://www.livemint.com/companies/news/nvidia-propose-new-revenue-sharing-server-ownership-model-to-cloud-providers-outside-us-here-is-how-it-works-11797564162863.html",
+        "companies": [
+          {
+            "name": "Nvidia",
+            "symbol": "nvidia"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
       {
         "title": "US Markets Q1 Results Today: Carnival, Darden, Winnebago among 17 companies set to report numbers; check full list",
         "url": "https://www.livemint.com/market/stock-market-news/us-markets-q1-results-today-carnival-darden-winnebago-among-17-companies-set-to-report-numbers-check-full-list-11797599019888.html",
@@ -295,30 +307,18 @@
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
-      },
-      {
-        "title": "Nvidia proposes new revenue-sharing, server-ownership model to cloud providers outside US — here is how it works",
-        "url": "https://www.livemint.com/companies/news/nvidia-propose-new-revenue-sharing-server-ownership-model-to-cloud-providers-outside-us-here-is-how-it-works-11797564162863.html",
-        "companies": [
-          {
-            "name": "Nvidia",
-            "symbol": "nvidia"
-          }
-        ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
       }
     ],
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,305",
-          "pct": 1.51,
+          "val": "7,301",
+          "pct": 1.46,
           "date": "2026-12-18"
         },
         "NASDAQ": {
-          "val": "24,831",
-          "pct": 1.68,
+          "val": "24,888",
+          "pct": 1.92,
           "date": "2026-12-18"
         },
         "US10Y": {
@@ -328,9 +328,9 @@
         }
       },
       "catalyst": {
-        "title": "Gold, silver prices today: MCX gold falls ₹1,944, silver ₹3,125; is a strong dollar, Fed rate hike fears weighing?",
-        "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+        "url": "https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5094619",
+        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
         "source": ""
       }
     }
