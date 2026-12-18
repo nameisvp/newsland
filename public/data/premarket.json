@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T02:17:57.400333+00:00",
+  "updated": "2026-12-18T03:24:06.278535+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-18T02:17:57.399914+00:00",
-  "quote_date": "2026-12-16",
+  "quote_updated": "2026-12-18T03:24:06.278026+00:00",
+  "quote_date": "2026-12-17",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-17T23:00:13.927330+00:00"
+    "updated": "2026-12-18T03:24:08.316332+00:00"
   },
   "vix": {
     "price": "14.16",
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-17",
     "label": "Brent Crude",
-    "price": "87.57",
-    "price_raw": 87.57,
+    "price": "87.51",
+    "price_raw": 87.51,
     "prev_close": 86.4,
     "prev_close_fmt": "86.40",
-    "change": 1.17,
-    "change_pct": 1.35,
+    "change": 1.11,
+    "change_pct": 1.28,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.41",
       "high_fmt": "126.10",
-      "pos_pct": 42.2,
-      "pct_from_high": -30.56
+      "pos_pct": 42.1,
+      "pct_from_high": -30.6
     }
   },
   "usdinr": {
@@ -88,35 +88,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25728,
-      "s1": 25576,
-      "r1": 25819,
-      "s2": 25485,
-      "r2": 25971,
-      "date": "2026-12-16"
+      "pivot": 25599,
+      "s1": 25518,
+      "r1": 25741,
+      "s2": 25375,
+      "r2": 25822,
+      "date": "2026-12-17"
     },
     "banknifty": {
-      "pivot": 63444,
-      "s1": 62878,
-      "r1": 63816,
-      "s2": 62505,
-      "r2": 64382,
-      "date": "2026-12-16"
+      "pivot": 63381,
+      "s1": 63059,
+      "r1": 63902,
+      "s2": 62538,
+      "r2": 64223,
+      "date": "2026-12-17"
     }
   },
   "posture": {
-    "dma50": 24383,
-    "dma50_fmt": "24,383",
-    "pct_dma50": 5.27,
+    "dma50": 24445,
+    "dma50_fmt": "24,445",
+    "pct_dma50": 4.97,
     "dma200": 24011,
     "dma200_fmt": "24,011",
-    "pct_dma200": 6.89,
+    "pct_dma200": 6.87,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -2.68,
-    "pos_52w": 83.2,
+    "pct_from_high52": -2.7,
+    "pos_52w": 83.0,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 87.57 USD/bbl (+1.35%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 87.51 USD/bbl (+1.28%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -166,19 +166,19 @@
       "desc": "Nifty is 2.7% below 52W high (26,373), trading 6.9% above 200-DMA (24,011). Sector participation: 2/5 sectors in green (Top: Bank +0.53%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,660 (+0.04% versus previous close). Latest Nifty reading is below the 25,728 pivot. Next calculated resistance above this reading: 25,819. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,660 (+0.04% versus previous close). Latest Nifty reading is above the 25,599 pivot. Next calculated resistance above this reading: 25,741. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": {
         "key": "BRENT",
         "quote_date": "2026-12-17",
         "label": "Brent Crude",
-        "price": "87.57",
-        "price_raw": 87.57,
+        "price": "87.51",
+        "price_raw": 87.51,
         "prev_close": 86.4,
         "prev_close_fmt": "86.40",
-        "change": 1.17,
-        "change_pct": 1.35,
+        "change": 1.11,
+        "change_pct": 1.28,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.41",
           "high_fmt": "126.10",
-          "pos_pct": 42.2,
-          "pct_from_high": -30.56
+          "pos_pct": 42.1,
+          "pct_from_high": -30.6
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-17",
         "label": "WTI Crude",
-        "price": "80.68",
-        "price_raw": 80.68,
+        "price": "80.66",
+        "price_raw": 80.66,
         "prev_close": 79.92,
         "prev_close_fmt": "79.92",
-        "change": 0.76,
-        "change_pct": 0.95,
+        "change": 0.74,
+        "change_pct": 0.93,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -208,7 +208,7 @@
           "low_fmt": "55.76",
           "high_fmt": "119.48",
           "pos_pct": 39.1,
-          "pct_from_high": -32.47
+          "pct_from_high": -32.49
         }
       },
       "natgas": {
@@ -216,11 +216,11 @@
         "quote_date": "2026-12-17",
         "label": "Natural Gas",
         "price": "3.62",
-        "price_raw": 3.623,
+        "price_raw": 3.616,
         "prev_close": 3.933,
         "prev_close_fmt": "3.93",
-        "change": -0.31,
-        "change_pct": -7.88,
+        "change": -0.317,
+        "change_pct": -8.06,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,20 +228,20 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 21.3,
-          "pct_from_high": -53.71
+          "pos_pct": 21.2,
+          "pct_from_high": -53.8
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-17",
         "label": "Gold",
-        "price": "3,724.40",
-        "price_raw": 3724.3999,
+        "price": "3,695.70",
+        "price_raw": 3695.7,
         "prev_close": 3695.3,
         "prev_close_fmt": "3,695.30",
-        "change": 29.0999,
-        "change_pct": 0.79,
+        "change": 0.3999,
+        "change_pct": 0.01,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,29 +249,29 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 13.8,
-          "pct_from_high": -33.33
+          "pos_pct": 12.5,
+          "pct_from_high": -33.84
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-17",
         "label": "Silver",
-        "price": "43.42",
-        "price_raw": 43.425,
+        "price": "42.99",
+        "price_raw": 42.985,
         "prev_close": 43.045,
         "prev_close_fmt": "43.04",
-        "change": 0.38,
-        "change_pct": 0.88,
-        "direction": "up",
+        "change": -0.06,
+        "change_pct": -0.14,
+        "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
           "low": 40.05,
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 4.2,
-          "pct_from_high": -64.2
+          "pos_pct": 3.6,
+          "pct_from_high": -64.56
         }
       },
       "catalyst": {
@@ -283,22 +283,27 @@
     },
     "earnings": [
       {
+        "title": "Micron beats earnings estimates, but shares slide 7%: Why stock is falling — 3 reasons investors are turning cautious",
+        "url": "https://www.livemint.com/market/stock-market-news/micron-beats-earnings-estimates-but-shares-slide-7-why-stock-is-falling-3-reasons-investors-are-turning-cautious-11797560333489.html",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+        "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
+        "companies": [
+          {
+            "name": "Nvidia",
+            "symbol": "nvidia"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
         "title": "Micron Q1 revenue went up 4x, yet the stock falls 9% in extended trade - Find out why",
         "url": "https://www.cnbctv18.com/market/micron-q1-fiscal-2027-results-beat-guidance-demand-outlook-disappoints-share-price-falls-20056747.htm",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-        "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:17:22.300580+00:00",
+  "updated": "2026-12-18T03:23:27.389234+00:00",
   "stories": [
     {
       "id": "193609bd496e8289",
@@ -10,12 +10,16 @@
       "official": false,
       "sources": [
         {
+          "name": "Zerodha Pulse",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms"
+        },
+        {
           "name": "ET Markets",
           "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html"
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-metal-will-outperform-in-2027-as-ubs-expects-two-more-fed-rate-hikes-in-q1-11797562622261.html"
         },
         {
           "name": "CNBC World",
@@ -36,10 +40,10 @@
       "tier": "Must know",
       "related": [
         {
-          "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount",
-          "url": "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html",
-          "source": "Business Standard",
-          "published": 1797441095.0
+          "title": "Gold vs Silver prices: Which metal will outperform in 2027 as UBS expects two more Fed rate hikes in Q1?",
+          "url": "https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-metal-will-outperform-in-2027-as-ubs-expects-two-more-fed-rate-hikes-in-q1-11797562622261.html",
+          "source": "Mint Markets",
+          "published": 1797563247.0
         },
         {
           "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -54,7 +58,7 @@
           "published": 1797559652.0
         }
       ],
-      "cluster_count": 4,
+      "cluster_count": 5,
       "impact_assets": [
         "Rates",
         "Equities",
@@ -132,6 +136,252 @@
       "companies": []
     },
     {
+      "id": "65ca3336dff9fdde",
+      "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
+      "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+      "published": 1797563542.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498"
+        },
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        }
+      ],
+      "score": 7,
+      "summary": "",
+      "category": "Monetary policy",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [
+        "Monetary policy"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "source": "CNBC World",
+          "published": 1797563430.0
+        },
+        {
+          "title": "BOJ raises interest rates to 31-year high",
+          "url": "https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102",
+          "source": "Investing.com",
+          "published": 1797563179.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Rates",
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "237fd21cb3222229",
+      "title": "Infosys, TCS, HCLTech, other IT stocks react to Accenture results; CLSA sees more downside risks",
+      "url": "https://www.cnbctv18.com/market/infosys-tcs-hcltech-coforge-wipro-share-price-accenture-result-reaction-clsa-downside-eps-risks-nomura-top-picks-20056786.htm",
+      "published": 1797561358.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/infosys-tcs-hcltech-coforge-wipro-share-price-accenture-result-reaction-clsa-downside-eps-risks-nomura-top-picks-20056786.htm"
+        },
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/doing-everything-other-than-increasing-salaries-infosys-office-attendance-rule-sparks-backlash-11797482175800.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms"
+        }
+      ],
+      "score": 7,
+      "summary": "Nomura takes a more constructive long-term view, expecting improved revenue growth for the Indian IT services sector in FY28 compared to FY27, and naming TCS, Infosys, and Cognizant as its preferred large-cap picks, alongside Coforge in the mid-cap space.",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
+      "matched": [
+        "Earnings"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "‘Doing everything other than increasing salaries’: Infosys office attendance rule sparks backlash",
+          "url": "https://www.livemint.com/companies/news/doing-everything-other-than-increasing-salaries-infosys-office-attendance-rule-sparks-backlash-11797482175800.html",
+          "source": "Mint Companies",
+          "published": 1797482584.0
+        },
+        {
+          "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+          "source": "ET Markets",
+          "published": 1797482371.0
+        }
+      ],
+      "cluster_count": 3,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Infosys",
+          "symbol": "infosys"
+        },
+        {
+          "name": "TCS",
+          "symbol": "tcs"
+        }
+      ]
+    },
+    {
+      "id": "083ee9a6651542da",
+      "title": "No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence",
+      "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html",
+      "published": 1797555608.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html"
+        },
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece"
+        },
+        {
+          "name": "ET Recos",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm"
+        }
+      ],
+      "score": 8,
+      "summary": "Foreign airlines have again asked Adani-owned Mumbai airport to explain why their historical departure slots will be cancelled from April next year.",
+      "category": "Sector & corporate news",
+      "reason": "Airfares, fuel charges and aviation costs can affect airline demand and margins.",
+      "matched": [
+        "Sector & corporate news"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+          "url": "https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece",
+          "source": "Zerodha Pulse",
+          "published": 1797531802.0
+        },
+        {
+          "title": "For Tata, a year to forget. Ambani and Adani emerge as winners",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms",
+          "source": "ET Recos",
+          "published": 1797561519.0
+        },
+        {
+          "title": "NCLT approves Ambuja Cements merger with Orient Cement, paves way for Adani companies to combine",
+          "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm",
+          "source": "CNBC-TV18",
+          "published": 1797492724.0
+        }
+      ],
+      "cluster_count": 4,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Adani",
+          "symbol": "adani"
+        }
+      ]
+    },
+    {
+      "id": "5a2bc342bcfe1055",
+      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+      "url": "https://www.livemint.com/market/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains-11797534571719.html",
+      "published": 1797534571.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains-11797534571719.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/commodities/gold-silver-rebound-on-mcx-after-two-week-low-can-the-recovery-sustain-20056367.htm"
+        }
+      ],
+      "score": 11,
+      "summary": "GLOBAL-PRECIOUS:Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+      "category": "Monetary policy",
+      "reason": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+      "matched": [
+        "Monetary policy",
+        "Market flows"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Gold holds steady as markets assess Fed rate outlook",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms",
+          "source": "ET Markets",
+          "published": 1797472869.0
+        },
+        {
+          "title": "Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?",
+          "url": "https://www.livemint.com/market/commodities/gold-silver-outlook-december-2026-bullion-rebounds-as-dollar-rally-stalls-can-precious-metals-end-the-year-in-green-11797506736258.html",
+          "source": "Mint Markets",
+          "published": 1797515616.0
+        },
+        {
+          "title": "Gold, silver rebound on MCX after two-week low: Can the recovery sustain",
+          "url": "https://www.cnbctv18.com/market/commodities/gold-silver-rebound-on-mcx-after-two-week-low-can-the-recovery-sustain-20056367.htm",
+          "source": "CNBC-TV18",
+          "published": 1797496868.0
+        }
+      ],
+      "cluster_count": 3,
+      "impact_assets": [
+        "Rates",
+        "Equities",
+        "Commodities",
+        "FX"
+      ],
+      "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+      "impact_chain": {
+        "rule": "GOLD_RALLY",
+        "catalyst": "Gold / Bullion Surge",
+        "tailwinds": [
+          "Titan",
+          "Kalyan Jewellers",
+          "Senco Gold",
+          "Muthoot Finance"
+        ],
+        "headwinds": [],
+        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
+      },
+      "companies": []
+    },
+    {
       "id": "b20d7e7b69ced929",
       "title": "ECB raises interest rates again under ‘cloud of uncertainty’",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
@@ -167,85 +417,37 @@
       "companies": []
     },
     {
-      "id": "5a2bc342bcfe1055",
-      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-      "url": "https://www.livemint.com/market/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains-11797534571719.html",
-      "published": 1797534571.0,
+      "id": "12a80c89ae4519bf",
+      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms",
+      "published": 1797559685.0,
       "region": "Global",
       "official": false,
       "sources": [
         {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains-11797534571719.html"
+          "name": "Zerodha Pulse",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
         },
         {
           "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/commodities/gold-silver-rebound-on-mcx-after-two-week-low-can-the-recovery-sustain-20056367.htm"
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
         }
       ],
-      "score": 12,
-      "summary": "GLOBAL-PRECIOUS:Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-      "category": "Monetary policy",
-      "reason": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+      "score": 6,
+      "summary": "Oil prices eased Friday but stayed on course for weekly gains as Iranian tanker attacks fueled supply concerns. Brent and US crude futures dipped after sharp increases over the prior two sessions. Iran struck at least eight tankers near Iraq’s Basra port Thursday, prompting crew evacuations; analysts said Hormuz traffic remained largely uninterrupt",
+      "category": "Energy & geopolitics",
+      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
       "matched": [
-        "Monetary policy",
-        "Market flows"
+        "Energy & geopolitics"
       ],
       "tier": "Must know",
-      "related": [
-        {
-          "title": "Gold holds steady as markets assess Fed rate outlook",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms",
-          "source": "ET Markets",
-          "published": 1797472869.0
-        },
-        {
-          "title": "Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite",
-          "url": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-          "source": "Investing.com",
-          "published": 1797557989.0
-        },
-        {
-          "title": "Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?",
-          "url": "https://www.livemint.com/market/commodities/gold-silver-outlook-december-2026-bullion-rebounds-as-dollar-rally-stalls-can-precious-metals-end-the-year-in-green-11797506736258.html",
-          "source": "Mint Markets",
-          "published": 1797515616.0
-        },
-        {
-          "title": "Gold, silver rebound on MCX after two-week low: Can the recovery sustain",
-          "url": "https://www.cnbctv18.com/market/commodities/gold-silver-rebound-on-mcx-after-two-week-low-can-the-recovery-sustain-20056367.htm",
-          "source": "CNBC-TV18",
-          "published": 1797496868.0
-        }
-      ],
-      "cluster_count": 4,
+      "related": [],
+      "cluster_count": 2,
       "impact_assets": [
-        "Rates",
-        "Equities",
-        "Commodities",
-        "FX"
+        "Commodities"
       ],
-      "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
-      "impact_chain": {
-        "rule": "GOLD_RALLY",
-        "catalyst": "Gold / Bullion Surge",
-        "tailwinds": [
-          "Titan",
-          "Kalyan Jewellers",
-          "Senco Gold",
-          "Muthoot Finance"
-        ],
-        "headwinds": [],
-        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
-      },
+      "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+      "impact_chain": null,
       "companies": []
     },
     {
@@ -257,12 +459,12 @@
       "official": false,
       "sources": [
         {
-          "name": "ET Markets",
+          "name": "Zerodha Pulse",
           "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms"
         },
         {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988"
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms"
         }
       ],
       "score": 6,
@@ -282,62 +484,6 @@
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": []
-    },
-    {
-      "id": "083ee9a6651542da",
-      "title": "No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence",
-      "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html",
-      "published": 1797555608.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms"
-        }
-      ],
-      "score": 7,
-      "summary": "Foreign airlines have again asked Adani-owned Mumbai airport to explain why their historical departure slots will be cancelled from April next year.",
-      "category": "Sector & corporate news",
-      "reason": "Airfares, fuel charges and aviation costs can affect airline demand and margins.",
-      "matched": [
-        "Sector & corporate news"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "NCLT approves Ambuja Cements merger with Orient Cement, paves way for Adani companies to combine",
-          "url": "https://www.cnbctv18.com/market/nclt-approves-ambuja-cements-merger-with-orient-cement-paves-way-for-adani-companies-to-combine-share-price-20056305.htm",
-          "source": "CNBC-TV18",
-          "published": 1797492724.0
-        },
-        {
-          "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
-          "source": "ET Markets",
-          "published": 1797482371.0
-        }
-      ],
-      "cluster_count": 3,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Adani",
-          "symbol": "adani"
-        }
-      ]
     },
     {
       "id": "2ebc3fbeb4e153a9",
@@ -387,39 +533,58 @@
       "companies": []
     },
     {
-      "id": "22cb0e1273124db4",
-      "title": "Dow Jones surges 1,000 points, Nasdaq up 4% in Wall Street rally - Here are the contributing factors",
-      "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-big-rally-on-wall-street-what-contributed-nvidia-yields-dollar-oil-macros-20056746.htm",
-      "published": 1797550868.0,
+      "id": "e4ea1db6b0fdc5ad",
+      "title": "Plan 2027 like a pro: Start with the AI picks that beat Wall Street in 2026",
+      "url": "https://www.investing.com/news/stock-market-news/plan-2027-like-a-pro-start-with-the-ai-picks-that-beat-wall-street-in-2026-5094095",
+      "published": 1797562740.0,
       "region": "Global",
       "official": false,
       "sources": [
         {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-big-rally-on-wall-street-what-contributed-nvidia-yields-dollar-oil-macros-20056746.htm"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms"
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/plan-2027-like-a-pro-start-with-the-ai-picks-that-beat-wall-street-in-2026-5094095"
         }
       ],
-      "score": 6,
-      "summary": "Looking ahead, JPMorgan notes that year-end portfolio rebalancing could funnel up to $140 billion into equities while triggering corresponding selling in the bond market.",
+      "score": 4,
+      "summary": "",
       "category": "Market flows",
       "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
       "matched": [
         "Market flows"
       ],
-      "tier": "Must know",
-      "related": [
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "f54626f105590bef",
+      "title": "HEG, Graphite India shares may rally up to 49% on improving graphite electrode outlook, Emkay says",
+      "url": "https://www.cnbctv18.com/market/heg-graphite-india-shares-may-rally-improving-graphite-electrode-outlook-emkay-20056796.htm",
+      "published": 1797562348.0,
+      "region": "India",
+      "official": false,
+      "sources": [
         {
-          "title": "Dow Jones Highlights: Nasdaq, S&P surge 1% as semiconductor stocks lift US markets",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
-          "source": "ET Markets",
-          "published": 1797426172.0
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/heg-graphite-india-shares-may-rally-improving-graphite-electrode-outlook-emkay-20056796.htm"
         }
       ],
-      "cluster_count": 2,
+      "score": 3,
+      "summary": "Brokerage firm Emkay has increased its price target for HEG by 13% to ₹875 from ₹775, while the target for Graphite India has been raised by 10% to ₹1,150 from ₹1,050.",
+      "category": "Company move",
+      "reason": "A named company or share-price move may affect that stock and its peers.",
+      "matched": [
+        "Company move"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
       "impact_assets": [
         "Equities"
       ],
@@ -452,7 +617,7 @@
         "Energy & geopolitics",
         "Market flows"
       ],
-      "tier": "Must know",
+      "tier": "Watch",
       "related": [
         {
           "title": "Indian bonds fall, hit by higher oil prices, US yields",
@@ -485,54 +650,24 @@
       "companies": []
     },
     {
-      "id": "12a80c89ae4519bf",
-      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms",
-      "published": 1797559685.0,
-      "region": "Global",
+      "id": "56fa37b965178f95",
+      "title": "SEBI's GMP clampdown: Will retail IPO participation take a hit?",
+      "url": "https://www.business-standard.com/markets/news/sebi-s-gmp-clampdown-will-retail-ipo-participation-take-a-hit-126121800070_1.html",
+      "published": 1797560447.0,
+      "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/sebi-s-gmp-clampdown-will-retail-ipo-participation-take-a-hit-126121800070_1.html"
         }
       ],
       "score": 4,
-      "summary": "Oil prices eased Friday but stayed on course for weekly gains as Iranian tanker attacks fueled supply concerns. Brent and US crude futures dipped after sharp increases over the prior two sessions. Iran struck at least eight tankers near Iraq’s Basra port Thursday, prompting crew evacuations; analysts said Hormuz traffic remained largely uninterrupt",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
+      "summary": "Average retail subscription across IPOs stood at 6.24 times during 2015-2019. This more than tripled to 21.76 times during 2021-2026.",
+      "category": "Regulation",
+      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
       "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "caab66458562ec20",
-      "title": "Asian stocks rise after US tech rally, yen frail before BOJ",
-      "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-      "published": 1797558501.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036"
-        }
-      ],
-      "score": 4,
-      "summary": "",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
+        "Regulation"
       ],
       "tier": "Watch",
       "related": [],
@@ -540,7 +675,7 @@
       "impact_assets": [
         "Equities"
       ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
       "impact_chain": null,
       "companies": []
     },
@@ -573,155 +708,6 @@
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": []
-    },
-    {
-      "id": "eb83a61167b21ed5",
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "published": 1797552010.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-        }
-      ],
-      "score": 5,
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "category": "Economic data",
-      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
-      "matched": [
-        "Economic data"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "1aa413dec03614dc",
-      "title": "Nifty Outlook for December 18: Index move hinges on IT stocks reaction; 25,500 remains key support",
-      "url": "https://www.cnbctv18.com/market/nifty-outlook-friday-december-18-index-move-hinges-on-it-stocks-reaction-25500-remains-key-support-20056654.htm",
-      "published": 1797557179.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/nifty-outlook-friday-december-18-index-move-hinges-on-it-stocks-reaction-25500-remains-key-support-20056654.htm"
-        }
-      ],
-      "score": 3,
-      "summary": "The Nifty50 could extend its consolidation over the next few sessions, with analysts identifying 25,500-25,450 as a crucial support zone. A sustained move above 25,800 may open the way for an advance towards 26,000-26,100.",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "29ce89f3fca86d1e",
-      "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
-      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html",
-      "published": 1797503652.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/us-stock-market-today-dow-jones-s-nvidia-jumps-8-20056626.htm"
-        },
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
-        },
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms"
-        }
-      ],
-      "score": 11,
-      "summary": "US Stock Market Today: US stock futures rallied on Thursday as fresh AI deals lifted sentiment, with Nvidia shares gaining 5% and Nasdaq futures jumping nearly 2%. Investors now await Micron's earnings and key US economic data for fresh cues on AI demand and the interest rate outlook.",
-      "category": "Regulation",
-      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
-      "matched": [
-        "Regulation",
-        "Market flows"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
-          "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
-          "source": "Mint Markets",
-          "published": 1797522318.0
-        },
-        {
-          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq rise for second day; Nvidia jumps 8%",
-          "url": "https://www.cnbctv18.com/market/us-stock-market-today-dow-jones-s-nvidia-jumps-8-20056626.htm",
-          "source": "CNBC-TV18",
-          "published": 1797520228.0
-        },
-        {
-          "title": "Nvidia options did something interesting during Lutnick's testimony",
-          "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-          "source": "CNBC World",
-          "published": 1797535158.0
-        },
-        {
-          "title": "Up to $211bn of Nvidia’s sales next year rides on cash-strapped neoclouds. How far will it go to save them?",
-          "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html",
-          "source": "Mint Companies",
-          "published": 1797515648.0
-        },
-        {
-          "title": "E2E Networks adds 1,000-plus NVIDIA GPUs to expand its AI computing capacity",
-          "url": "https://www.cnbctv18.com/market/stocks/e2e-networks-adds-1000-plus-nvidia-gpus-to-expand-its-ai-computing-capacity-20056463.htm",
-          "source": "CNBC-TV18",
-          "published": 1797504551.0
-        },
-        {
-          "title": "Anthropic eyes $17 billion debt for Nvidia chips",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
-          "source": "ET Markets",
-          "published": 1797475645.0
-        }
-      ],
-      "cluster_count": 5,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Nvidia",
-          "symbol": "nvidia"
-        }
-      ]
     },
     {
       "id": "acab701062f15cc6",
@@ -778,56 +764,67 @@
       ]
     },
     {
-      "id": "e37b7874cf51c342",
-      "title": "Inverse ETFs on the table as fund houses seek derivatives access",
-      "url": "https://www.livemint.com/market/inverse-etfs-in-india-futures-and-options-trading-sebi-mutual-fund-rules-11797494349671.html",
-      "published": 1797553245.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/inverse-etfs-in-india-futures-and-options-trading-sebi-mutual-fund-rules-11797494349671.html"
-        }
-      ],
-      "score": 4,
-      "summary": "The proposed product could give investors a way to benefit from falling markets without having to short-sell securities themselves.",
-      "category": "Regulation",
-      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
-      "matched": [
-        "Regulation"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "aad61ecdfdb3e511",
-      "title": "Micron Q1 revenue went up 4x, yet the stock falls 9% in extended trade - Find out why",
-      "url": "https://www.cnbctv18.com/market/micron-q1-fiscal-2027-results-beat-guidance-demand-outlook-disappoints-share-price-falls-20056747.htm",
-      "published": 1797551588.0,
-      "region": "India",
+      "id": "22cb0e1273124db4",
+      "title": "Dow Jones surges 1,000 points, Nasdaq up 4% in Wall Street rally - Here are the contributing factors",
+      "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-big-rally-on-wall-street-what-contributed-nvidia-yields-dollar-oil-macros-20056746.htm",
+      "published": 1797550868.0,
+      "region": "Global",
       "official": false,
       "sources": [
         {
           "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/micron-q1-fiscal-2027-results-beat-guidance-demand-outlook-disappoints-share-price-falls-20056747.htm"
+          "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-big-rally-on-wall-street-what-contributed-nvidia-yields-dollar-oil-macros-20056746.htm"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms"
         }
       ],
-      "score": 4,
-      "summary": "In its investor presentation, Micron added that it continues to monitor factors like export control licensing, data center regulations and financing, and consumer market weakness, factors which have impacted their demand outlook.",
+      "score": 6,
+      "summary": "Looking ahead, JPMorgan notes that year-end portfolio rebalancing could funnel up to $140 billion into equities while triggering corresponding selling in the bond market.",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "Dow Jones Highlights: Nasdaq, S&P surge 1% as semiconductor stocks lift US markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
+          "source": "ET Markets",
+          "published": 1797426172.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "0cfc8397d576f758",
+      "title": "Micron beats earnings estimates, but shares slide 7%: Why stock is falling — 3 reasons investors are turning cautious",
+      "url": "https://www.livemint.com/market/stock-market-news/micron-beats-earnings-estimates-but-shares-slide-7-why-stock-is-falling-3-reasons-investors-are-turning-cautious-11797560333489.html",
+      "published": 1797561125.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/micron-beats-earnings-estimates-but-shares-slide-7-why-stock-is-falling-3-reasons-investors-are-turning-cautious-11797560333489.html"
+        }
+      ],
+      "score": 2,
+      "summary": "Micron beat fiscal first-quarter earnings and revenue estimates, with soaring AI-related memory demand driving sharp growth.",
       "category": "Earnings",
       "reason": "Compare results and guidance with expectations for the company and its sector.",
       "matched": [
         "Earnings"
       ],
-      "tier": "Watch",
+      "tier": "More",
       "related": [],
       "cluster_count": 1,
       "impact_assets": [
@@ -838,43 +835,141 @@
       "companies": []
     },
     {
-      "id": "c973e521405b7a4b",
-      "title": "Trade Setup For Dec. 18: Nifty Bulls Eye 25,800 Breakout Amid Wall Street's Recovery. Check Key Levels",
-      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-18-nifty-bulls-eye-25-800-breakout-amid-wall-streets-recovery-check-key-levels-12479895#publisher=newsstand",
-      "published": 1797526592.0,
-      "region": "India",
+      "id": "aec682d7d78c939c",
+      "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
+      "published": 1797522318.0,
+      "region": "Global",
       "official": false,
       "sources": [
         {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-18-nifty-bulls-eye-25-800-breakout-amid-wall-streets-recovery-check-key-levels-12479895#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-18-nifty-bulls-eye-25-800-breakout-amid-wall-streets-recovery-check-key-levels-12479895#publisher=newsstand"
-        },
-        {
           "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-18-december-experts-eye-recovery-above-25-800-check-support-resistance-levels-11797517098932.html"
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/us-stock-market-today-dow-jones-s-nvidia-jumps-8-20056626.htm"
+        },
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
+        },
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms"
         }
       ],
-      "score": 7,
-      "summary": "Going ahead, the 64,000-64,100 zone is expected to act as a crucial resistance area for the Bank Nifty.",
+      "score": 10,
+      "summary": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&amp;P 500 remains about 9% below its record high and faces a fourth straight month of losses.",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
+      "matched": [
+        "Earnings",
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq rise for second day; Nvidia jumps 8%",
+          "url": "https://www.cnbctv18.com/market/us-stock-market-today-dow-jones-s-nvidia-jumps-8-20056626.htm",
+          "source": "CNBC-TV18",
+          "published": 1797520228.0
+        },
+        {
+          "title": "Nvidia options did something interesting during Lutnick's testimony",
+          "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+          "source": "CNBC World",
+          "published": 1797535158.0
+        },
+        {
+          "title": "Up to $211bn of Nvidia’s sales next year rides on cash-strapped neoclouds. How far will it go to save them?",
+          "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html",
+          "source": "Mint Companies",
+          "published": 1797515648.0
+        },
+        {
+          "title": "E2E Networks adds 1,000-plus NVIDIA GPUs to expand its AI computing capacity",
+          "url": "https://www.cnbctv18.com/market/stocks/e2e-networks-adds-1000-plus-nvidia-gpus-to-expand-its-ai-computing-capacity-20056463.htm",
+          "source": "CNBC-TV18",
+          "published": 1797504551.0
+        },
+        {
+          "title": "Anthropic eyes $17 billion debt for Nvidia chips",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
+          "source": "ET Markets",
+          "published": 1797475645.0
+        }
+      ],
+      "cluster_count": 5,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Nvidia",
+          "symbol": "nvidia"
+        }
+      ]
+    },
+    {
+      "id": "f261f2d8007ab3f7",
+      "title": "Asian stocks edge higher after US tech rally; yen awaits BOJ rate call",
+      "url": "https://www.business-standard.com/markets/news/asian-stocks-edge-higher-after-us-tech-rally-yen-awaits-boj-rate-call-126121800061_1.html",
+      "published": 1797559857.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/asian-stocks-edge-higher-after-us-tech-rally-yen-awaits-boj-rate-call-126121800061_1.html"
+        }
+      ],
+      "score": 3,
+      "summary": "Global stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days",
       "category": "Market flows",
       "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
       "matched": [
         "Market flows"
       ],
       "tier": "Watch",
-      "related": [
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "1aa413dec03614dc",
+      "title": "Nifty Outlook for December 18: Index move hinges on IT stocks reaction; 25,500 remains key support",
+      "url": "https://www.cnbctv18.com/market/nifty-outlook-friday-december-18-index-move-hinges-on-it-stocks-reaction-25500-remains-key-support-20056654.htm",
+      "published": 1797557179.0,
+      "region": "India",
+      "official": false,
+      "sources": [
         {
-          "title": "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
-          "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-18-december-experts-eye-recovery-above-25-800-check-support-resistance-levels-11797517098932.html",
-          "source": "Mint Markets",
-          "published": 1797517632.0
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/nifty-outlook-friday-december-18-index-move-hinges-on-it-stocks-reaction-25500-remains-key-support-20056654.htm"
         }
       ],
-      "cluster_count": 3,
+      "score": 3,
+      "summary": "The Nifty50 could extend its consolidation over the next few sessions, with analysts identifying 25,500-25,450 as a crucial support zone. A sustained move above 25,800 may open the way for an advance towards 26,000-26,100.",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
       "impact_assets": [
         "Equities"
       ],
@@ -887,7 +982,7 @@
       "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
       "url": "https://www.livemint.com/companies/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees-11797536537565.html",
       "published": 1797536537.0,
-      "region": "India",
+      "region": "Global",
       "official": false,
       "sources": [
         {
@@ -941,32 +1036,103 @@
       ]
     },
     {
-      "id": "d9267e0b73446090",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "published": 1797549666.0,
+      "id": "c998345ebcac4dee",
+      "title": "'Grok led him into gambling debt, suicide': Why Elon Musk and SpaceX face 'wrongful death' lawsuit",
+      "url": "https://www.livemint.com/companies/news/grok-led-him-into-gambling-debt-suicide-why-elon-musk-and-spacex-face-wrongful-death-lawsuit-11797559723129.html",
+      "published": 1797560210.0,
       "region": "Global",
       "official": false,
       "sources": [
         {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/grok-led-him-into-gambling-debt-suicide-why-elon-musk-and-spacex-face-wrongful-death-lawsuit-11797559723129.html"
+        },
+        {
           "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
         }
       ],
       "score": 2,
-      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "category": "Earnings",
-      "reason": "Compare results and guidance with expectations for the company and its sector.",
-      "matched": [
-        "Earnings"
-      ],
+      "summary": "The lawsuit, filed in Texas federal court, joins a growing number filed against the world’s generative AI companies over claims AI chatbots have advised people on self-harm or violence against others.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
       "tier": "More",
+      "related": [
+        {
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+          "source": "CNBC World",
+          "published": 1797550416.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "11a320e22490cf61",
+      "title": "Bank of England holds rates, says February hike ‘possible’",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms",
+      "published": 1797559222.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms"
+        }
+      ],
+      "score": 2,
+      "summary": "The Bank of England held interest rates at 4%, defying expectations of an increase and sending the pound lower. Five policymakers backed the decision as next year’s inflation outlook eased to 4% from around 5%. Recent data offered little sign of broader price pressures, though officials sought clearer evidence on wages and company margins. Markets ",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "e37b7874cf51c342",
+      "title": "Inverse ETFs on the table as fund houses seek derivatives access",
+      "url": "https://www.livemint.com/market/inverse-etfs-in-india-futures-and-options-trading-sebi-mutual-fund-rules-11797494349671.html",
+      "published": 1797553245.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/inverse-etfs-in-india-futures-and-options-trading-sebi-mutual-fund-rules-11797494349671.html"
+        }
+      ],
+      "score": 4,
+      "summary": "The proposed product could give investors a way to benefit from falling markets without having to short-sell securities themselves.",
+      "category": "Regulation",
+      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "matched": [
+        "Regulation"
+      ],
+      "tier": "Watch",
       "related": [],
       "cluster_count": 1,
       "impact_assets": [
         "Equities"
       ],
-      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
       "impact_chain": null,
       "companies": []
     },
@@ -1187,6 +1353,66 @@
         "Equities"
       ],
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "aad61ecdfdb3e511",
+      "title": "Micron Q1 revenue went up 4x, yet the stock falls 9% in extended trade - Find out why",
+      "url": "https://www.cnbctv18.com/market/micron-q1-fiscal-2027-results-beat-guidance-demand-outlook-disappoints-share-price-falls-20056747.htm",
+      "published": 1797551588.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/micron-q1-fiscal-2027-results-beat-guidance-demand-outlook-disappoints-share-price-falls-20056747.htm"
+        }
+      ],
+      "score": 2,
+      "summary": "In its investor presentation, Micron added that it continues to monitor factors like export control licensing, data center regulations and financing, and consumer market weakness, factors which have impacted their demand outlook.",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
+      "matched": [
+        "Earnings"
+      ],
+      "tier": "More",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "d9267e0b73446090",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "published": 1797549666.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        }
+      ],
+      "score": 2,
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
+      "matched": [
+        "Earnings"
+      ],
+      "tier": "More",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
       "impact_chain": null,
       "companies": []
     },
@@ -1488,47 +1714,6 @@
       "companies": []
     },
     {
-      "id": "5c3df08541e1427c",
-      "title": "Unimech Aerospace share price jumps 10% as Nuvama initiates coverage with Buy, sees 24% upside |What lies ahead? Targets",
-      "url": "https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html",
-      "published": 1797503351.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/unimech-aerospace-share-price-nuvama-initiates-buy-rating-target-upside-consensus-buy-returns-in-2026-risk-factors-20056239.htm"
-        }
-      ],
-      "score": 6,
-      "summary": "Unimech Aerospace shares rose about 10% after Nuvama initiated coverage with a Buy rating and a ₹2,282 target, implying 24.4% upside. The brokerage cited long-term contracts, a growing order book and expansion into precision components.",
-      "category": "Company move",
-      "reason": "A named company or share-price move may affect that stock and its peers.",
-      "matched": [
-        "Company move"
-      ],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Unimech shares jump over 12% as Nuvama initiates coverage with Buy, sees 24% upside",
-          "url": "https://www.cnbctv18.com/market/unimech-aerospace-share-price-nuvama-initiates-buy-rating-target-upside-consensus-buy-returns-in-2026-risk-factors-20056239.htm",
-          "source": "CNBC-TV18",
-          "published": 1797490191.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
       "id": "4acbc12f58f78a50",
       "title": "WhatsApp Rolls Out SIM-Binding Check In India As Govt Mandate Nears: Report",
       "url": "https://www.ndtvprofit.com/technology/whatsapp-rolls-out-sim-binding-check-in-india-as-govt-mandate-nears-report-12480145#publisher=newsstand",
@@ -1760,162 +1945,38 @@
       "companies": []
     },
     {
-      "id": "9340b1d777f72249",
-      "title": "YouTube Premium Adds Exclusive Features: What Android, iPhone Users Get",
-      "url": "https://www.ndtvprofit.com/technology/youtube-premium-adds-exclusive-features-what-android-iphone-users-get-12479877#publisher=newsstand",
-      "published": 1797528072.0,
+      "id": "c973e521405b7a4b",
+      "title": "Trade Setup For Dec. 18: Nifty Bulls Eye 25,800 Breakout Amid Wall Street's Recovery. Check Key Levels",
+      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-18-nifty-bulls-eye-25-800-breakout-amid-wall-streets-recovery-check-key-levels-12479895#publisher=newsstand",
+      "published": 1797526592.0,
       "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/technology/youtube-premium-adds-exclusive-features-what-android-iphone-users-get-12479877#publisher=newsstand"
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-18-nifty-bulls-eye-25-800-breakout-amid-wall-streets-recovery-check-key-levels-12479895#publisher=newsstand"
         },
         {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/technology/youtube-premium-adds-exclusive-features-what-android-iphone-users-get-12479877#publisher=newsstand"
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-18-december-experts-eye-recovery-above-25-800-check-support-resistance-levels-11797517098932.html"
         }
       ],
-      "score": 2,
-      "summary": "YouTube Premium subscribers can access custom app icons, TV video queues, expanded Custom Feeds and new playback controls.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
+      "score": 5,
+      "summary": "Going ahead, the 64,000-64,100 zone is expected to act as a crucial resistance area for the Bank Nifty.",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
       ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "dba6e767eb33755a",
-      "title": "Scroll, Watch, Repeat: Why TikTok Has Been Fined $2 Billion By The EU",
-      "url": "https://www.ndtvprofit.com/technology/scroll-watch-repeat-why-tiktok-has-been-fined-2-billion-by-the-eu-12479904#publisher=newsstand",
-      "published": 1797527175.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
+      "tier": "Watch",
+      "related": [
         {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/technology/scroll-watch-repeat-why-tiktok-has-been-fined-2-billion-by-the-eu-12479904#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/technology/scroll-watch-repeat-why-tiktok-has-been-fined-2-billion-by-the-eu-12479904#publisher=newsstand"
+          "title": "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-18-december-experts-eye-recovery-above-25-800-check-support-resistance-levels-11797517098932.html",
+          "source": "Mint Markets",
+          "published": 1797517632.0
         }
       ],
-      "score": 2,
-      "summary": "According to the Commission, publicly available data shows users can easily watch more than 500 videos a day, while 15 per cent of minors spend over four hours daily on the app.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "74951031aefddfb3",
-      "title": "What Counts As 'Green' In India? Govt Releases Its First Climate Finance Rulebook",
-      "url": "https://www.ndtvprofit.com/economy/what-counts-as-green-in-india-govt-releases-its-first-climate-finance-rulebook-12479843#publisher=newsstand",
-      "published": 1797526626.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/economy/what-counts-as-green-in-india-govt-releases-its-first-climate-finance-rulebook-12479843#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/economy/what-counts-as-green-in-india-govt-releases-its-first-climate-finance-rulebook-12479843#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "Framework aims to guide green investments, boost climate finance and align funding with India's Net Zero target by 2070.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "88e23a0f22959a81",
-      "title": "Laid Off At Town Hall, Paid Rs 10 Lakh: What Swiggy Instamart Allegedly Offered One Ex-Manager",
-      "url": "https://www.ndtvprofit.com/business/laid-off-at-town-hall-paid-rs-10-lakh-what-swiggy-instamart-allegedly-offered-one-ex-manager-12479892#publisher=newsstand",
-      "published": 1797526549.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/business/laid-off-at-town-hall-paid-rs-10-lakh-what-swiggy-instamart-allegedly-offered-one-ex-manager-12479892#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/business/laid-off-at-town-hall-paid-rs-10-lakh-what-swiggy-instamart-allegedly-offered-one-ex-manager-12479892#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "A former Swiggy Instamart senior manager says he received nearly Rs 10 lakh in severance, including two months' salary, pending dues and job-hunt assistance, after being laid off.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Swiggy",
-          "symbol": "swiggy"
-        }
-      ]
-    },
-    {
-      "id": "7db7afc74971493c",
-      "title": "Taiwan's Economy Is Booming On AI, But 9 In 10 Workers Are Missing Out | The Reason Why",
-      "url": "https://www.ndtvprofit.com/economy/taiwans-economy-is-booming-on-ai-but-9-in-10-workers-are-missing-out-the-reason-why-12479833#publisher=newsstand",
-      "published": 1797525845.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/economy/taiwans-economy-is-booming-on-ai-but-9-in-10-workers-are-missing-out-the-reason-why-12479833#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/economy/taiwans-economy-is-booming-on-ai-but-9-in-10-workers-are-missing-out-the-reason-why-12479833#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "Taiwan's challenge is no longer just to sustain the AI boom. It must manage the next phase of the investment cycle, address rising energy and infrastructure costs, and ensure that the gains extend beyond a handful of technology companies and their workers.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
       "cluster_count": 2,
       "impact_assets": [
         "Equities"
@@ -2356,68 +2417,11 @@
       "companies": []
     },
     {
-      "id": "4adb958b4b21815d",
-      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
-      "published": 1797486317.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/currency/rupee-slips-against-dollar-key-factors-explained-crude-oil-20056106.htm"
-        }
-      ],
-      "score": 6,
-      "summary": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index held at 106.19. The currency had closed at 92.13 on Wednesday. Sensex and Nifty fell, despit",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Rupee slips 21 paise to 92.30 against dollar: Key factors explained",
-          "url": "https://www.cnbctv18.com/market/currency/rupee-slips-against-dollar-key-factors-explained-crude-oil-20056106.htm",
-          "source": "CNBC-TV18",
-          "published": 1797479004.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities",
-        "FX"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": {
-        "rule": "INR_WEAK",
-        "catalyst": "Rupee Depreciation (USD/INR Rise)",
-        "tailwinds": [
-          "TCS",
-          "Infosys",
-          "Sun Pharma",
-          "Cipla"
-        ],
-        "headwinds": [
-          "Voltas",
-          "Dixon Tech",
-          "InterGlobe Aviation"
-        ],
-        "rationale": "Exporters billed in USD gain translation windfalls, while electronics importers face input cost spikes."
-      },
-      "companies": []
-    },
-    {
       "id": "92aef45d914c8b0e",
       "title": "Micron stock surges on expanded Apple deal ahead of earnings",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
       "published": 1797483295.0,
-      "region": "India",
+      "region": "Global",
       "official": false,
       "sources": [
         {
@@ -2459,39 +2463,6 @@
       ]
     },
     {
-      "id": "8f0d041c15c619a5",
-      "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms",
-      "published": 1797474117.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms"
-        }
-      ],
-      "score": 6,
-      "summary": "The dollar strengthened as markets priced in a more hawkish Federal Reserve, leaving the euro and pound near recent lows. The yen slipped beyond 162 per dollar ahead of Friday’s Bank of Japan decision. The Fed’s rate increase and 2027 outlook fueled bets on another January hike, while softer European and UK data tempered expectations for rate incre",
-      "category": "Monetary policy",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [
-        "Monetary policy",
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Rates",
-        "Equities",
-        "FX"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
       "id": "1f7ccaf55dab4109",
       "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
       "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
@@ -2520,143 +2491,6 @@
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": []
-    },
-    {
-      "id": "1fc2405ef20b4675",
-      "title": "Rupee edges down, volatility expectations dampen",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms",
-      "published": 1797505859.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms"
-        }
-      ],
-      "score": 3,
-      "summary": "The rupee ended Thursday 0.2% lower at 92.2925 per dollar, weighed down by rising oil prices, a firm dollar and corporate demand. Although the dollar index slipped after approaching a 21-month peak, markets still anticipated Federal Reserve tightening next year. Brent climbed 2% to $87.8 a barrel amid tanker-fire concerns near the Strait of Hormuz,",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities",
-        "FX"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "242e725e1069f1be",
-      "title": "Vijay Mallya case: SC stays Diageo’s win in ₹2,700-crore UBL share dispute",
-      "url": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html",
-      "published": 1797504794.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html"
-        }
-      ],
-      "score": 3,
-      "summary": "The State Bank of India-led consortium of banks maintains that more than ₹8,000 crore in dues owed by the defunct Kingfisher Airlines remained outstanding.",
-      "category": "Company move",
-      "reason": "A large contract or order may affect the company and its sector; check execution and guidance.",
-      "matched": [
-        "Company move"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "acfc19c12937c6e2",
-      "title": "Sensex, Nifty close after sharp recovery from day's lows: Financials lead rebound, Midcaps outperform",
-      "url": "https://www.cnbctv18.com/market/sensex-nifty-close-after-sharp-recovery-from-days-lows-financials-lead-rebound-midcaps-outperform-20056433.htm",
-      "published": 1797502970.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/sensex-nifty-close-after-sharp-recovery-from-days-lows-financials-lead-rebound-midcaps-outperform-20056433.htm"
-        }
-      ],
-      "score": 3,
-      "summary": "The Sensex gained 49 points to close at 83,587, while the Nifty slipped 6 points to 25,660 after recovering sharply from the day's lows. Financials led the rebound, while IT stocks TCS and Infosys dragged the benchmark. Midcaps and banking stocks outperformed.",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "4fb7b944ebaaa04a",
-      "title": "Deep Industries secures ₹208 crore ONGC contract for gas services in Karaikal: All you need to know",
-      "url": "https://www.livemint.com/companies/news/deep-industries-secures-rs-208-crore-ongc-contract-for-gas-services-in-karaikal-all-you-need-to-know-11797489541096.html",
-      "published": 1797490262.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/deep-industries-secures-rs-208-crore-ongc-contract-for-gas-services-in-karaikal-all-you-need-to-know-11797489541096.html"
-        },
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html"
-        }
-      ],
-      "score": 5,
-      "summary": "Deep Industries has secured a three-year, ₹208 crore contract from ONGC to provide gas compression, dehydration and dew point depression services at various locations of its Cauvery Asset in Karaikal.",
-      "category": "Company move",
-      "reason": "A large contract or order may affect the company and its sector; check execution and guidance.",
-      "matched": [
-        "Company move"
-      ],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
-          "url": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
-          "source": "Mint Markets",
-          "published": 1797500527.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "ONGC",
-          "symbol": "ongc"
-        }
-      ]
     },
     {
       "id": "87dbf3794ce05904",
@@ -2736,29 +2570,30 @@
       "companies": []
     },
     {
-      "id": "0eff40a9ecf9195f",
-      "title": "India-EU trade deal can drive FDI, tech transfer but not near-term GDP: DBS' Taimur Baig",
-      "url": "https://www.cnbctv18.com/market/india-eu-trade-deal-drive-fdi-tech-transfer-not-near-term-gdp-dbs-taimur-baig-global-market-outlook-us-uk-deal-20056099.htm",
-      "published": 1797479283.0,
+      "id": "9340b1d777f72249",
+      "title": "YouTube Premium Adds Exclusive Features: What Android, iPhone Users Get",
+      "url": "https://www.ndtvprofit.com/technology/youtube-premium-adds-exclusive-features-what-android-iphone-users-get-12479877#publisher=newsstand",
+      "published": 1797528072.0,
       "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/india-eu-trade-deal-drive-fdi-tech-transfer-not-near-term-gdp-dbs-taimur-baig-global-market-outlook-us-uk-deal-20056099.htm"
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/technology/youtube-premium-adds-exclusive-features-what-android-iphone-users-get-12479877#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/technology/youtube-premium-adds-exclusive-features-what-android-iphone-users-get-12479877#publisher=newsstand"
         }
       ],
-      "score": 5,
-      "summary": "DBS Group Research says the India-EU trade partnership is more meaningful than the India-US deal, boosting FDI and tech transfer, though near-term growth forecasts remain unchanged.",
-      "category": "Economic data",
-      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
-      "matched": [
-        "Economic data",
-        "Regulation"
-      ],
-      "tier": "Watch",
+      "score": 2,
+      "summary": "YouTube Premium subscribers can access custom app icons, TV video queues, expanded Custom Feeds and new playback controls.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
       "related": [],
-      "cluster_count": 1,
+      "cluster_count": 2,
       "impact_assets": [
         "Equities"
       ],
@@ -2910,36 +2745,6 @@
       "companies": []
     },
     {
-      "id": "8f3adfa277557e42",
-      "title": "Brent crude may average $81/barrel in 2027 as low inventories offset supply surplus: Energy Aspects",
-      "url": "https://www.cnbctv18.com/market/brent-crude-oil-prices-average-81-per-barrel-in-2027-despite-west-asia-risks-geopolitical-tensions-opec-energy-aspects-strait-of-hormuz-alpha-article-20056319.htm",
-      "published": 1797497964.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/brent-crude-oil-prices-average-81-per-barrel-in-2027-despite-west-asia-risks-geopolitical-tensions-opec-energy-aspects-strait-of-hormuz-alpha-article-20056319.htm"
-        }
-      ],
-      "score": 4,
-      "summary": "Brent crude is expected to average $81 per barrel in 2027, with low global inventories and stock rebuilding likely to support prices despite an anticipated supply surplus, according to Energy Aspects' Nicholas Dyer.",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
       "id": "fb8a5d089e2d6719",
       "title": "Sebi issues warning to PNB's former CFO over trading norms violations",
       "url": "https://www.business-standard.com/markets/news/sebi-issues-warning-to-pnb-s-former-cfo-over-trading-norms-violations-126121700579_1.html",
@@ -3014,6 +2819,36 @@
       ],
       "score": 4,
       "summary": "DEE Development plans to set up a heavy and specialised spool fabrication facility at Anjar in Kachchh as part of preparations for the Vibrant Gujarat Global Summit 2027. The project is expected to generate employment for more than 250 people.",
+      "category": "Company move",
+      "reason": "A named company or share-price move may affect that stock and its peers.",
+      "matched": [
+        "Company move"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "a7bc7986853198fe",
+      "title": "Unimech shares jump over 12% as Nuvama initiates coverage with Buy, sees 24% upside",
+      "url": "https://www.cnbctv18.com/market/unimech-aerospace-share-price-nuvama-initiates-buy-rating-target-upside-consensus-buy-returns-in-2026-risk-factors-20056239.htm",
+      "published": 1797490191.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/unimech-aerospace-share-price-nuvama-initiates-buy-rating-target-upside-consensus-buy-returns-in-2026-risk-factors-20056239.htm"
+        }
+      ],
+      "score": 4,
+      "summary": "Nuvama values Unimech Aerospace and Manufacturing at 35 times its estimated FY29 enterprise value to EBITDA (EV/EBITDA), citing its shift from aerospace tooling towards precision components, parts and other high-growth segments. It has flagged customer concentration and working capital requirements as key risks.",
       "category": "Company move",
       "reason": "A named company or share-price move may affect that stock and its peers.",
       "matched": [
@@ -3161,6 +2996,52 @@
       "companies": []
     },
     {
+      "id": "4adb958b4b21815d",
+      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "published": 1797486317.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms"
+        }
+      ],
+      "score": 4,
+      "summary": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index held at 106.19. The currency had closed at 92.13 on Wednesday. Sensex and Nifty fell, despit",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities",
+        "FX"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": {
+        "rule": "INR_WEAK",
+        "catalyst": "Rupee Depreciation (USD/INR Rise)",
+        "tailwinds": [
+          "TCS",
+          "Infosys",
+          "Sun Pharma",
+          "Cipla"
+        ],
+        "headwinds": [
+          "Voltas",
+          "Dixon Tech",
+          "InterGlobe Aviation"
+        ],
+        "rationale": "Exporters billed in USD gain translation windfalls, while electronics importers face input cost spikes."
+      },
+      "companies": []
+    },
+    {
       "id": "d96d0c347cce7af8",
       "title": "India markets outlook 2027: Citi expects 16% Nifty earnings growth, flags global risks",
       "url": "https://www.cnbctv18.com/videos/market/citi-india-market-outlook-2027-nifty-target-30000-earnings-growth-20056179.htm",
@@ -3216,6 +3097,39 @@
       "cluster_count": 1,
       "impact_assets": [
         "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "8f0d041c15c619a5",
+      "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms",
+      "published": 1797474117.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms"
+        }
+      ],
+      "score": 6,
+      "summary": "The dollar strengthened as markets priced in a more hawkish Federal Reserve, leaving the euro and pound near recent lows. The yen slipped beyond 162 per dollar ahead of Friday’s Bank of Japan decision. The Fed’s rate increase and 2027 outlook fueled bets on another January hike, while softer European and UK data tempered expectations for rate incre",
+      "category": "Monetary policy",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [
+        "Monetary policy",
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Rates",
+        "Equities",
+        "FX"
       ],
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
@@ -3300,24 +3214,140 @@
       "companies": []
     },
     {
-      "id": "011e705426999179",
-      "title": "Zydus Life shares rally over 9% as Canada accepts Keytruda biosimilar filing, USFDA closes plant inspection",
-      "url": "https://www.cnbctv18.com/market/zydus-shares-rally-over-9-pc-as-canada-accepts-keytruda-biosimilar-filing-usfda-closes-plant-inspection-20056357.htm",
-      "published": 1797496471.0,
+      "id": "355a306fa07018c7",
+      "title": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms",
+      "published": 1797124884.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Economy",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms"
+        }
+      ],
+      "score": 6,
+      "summary": "India and Canada announced that negotiations on their trade pact had concluded on December 12, 2026. The pact is expected to be signed and implemented in 2027, after legal review of its negotiated text. Canada will remove tariffs on 97.77 per cent of tariff lines, covering nearly all trade value. The agreement includes services commitments, mobilit",
+      "category": "Regulation",
+      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "matched": [
+        "Regulation"
+      ],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "India-Canada trade deal: 70 billion Canadian dollars only our first benchmark, says Piyush Goyal",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms",
+          "source": "ET Economy",
+          "published": 1797125197.0
+        },
+        {
+          "title": "PM Modi calls India-Canada trade pact a ‘historic milestone’, eyes $50 billion trade by 2030",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/modi-calls-india-canada-trade-pact-a-historic-milestone-eyes-50-billion-trade-by-2030/videoshow/136692575.cms",
+          "source": "ET Economy",
+          "published": 1797125521.0
+        },
+        {
+          "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/70-billion-india-canada-trade-target-by-2030-says-pm-modi-during-toronto-address/articleshow/136671060.cms",
+          "source": "ET Economy",
+          "published": 1797043309.0
+        },
+        {
+          "title": "India's free trade pact with Canada: An explainer",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-free-trade-pact-with-canada-an-explainer/articleshow/136654622.cms",
+          "source": "ET Economy",
+          "published": 1796991222.0
+        }
+      ],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "1fc2405ef20b4675",
+      "title": "Rupee edges down, volatility expectations dampen",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms",
+      "published": 1797505859.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms"
+        }
+      ],
+      "score": 3,
+      "summary": "The rupee ended Thursday 0.2% lower at 92.2925 per dollar, weighed down by rising oil prices, a firm dollar and corporate demand. Although the dollar index slipped after approaching a 21-month peak, markets still anticipated Federal Reserve tightening next year. Brent climbed 2% to $87.8 a barrel amid tanker-fire concerns near the Strait of Hormuz,",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities",
+        "FX"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "242e725e1069f1be",
+      "title": "Vijay Mallya case: SC stays Diageo’s win in ₹2,700-crore UBL share dispute",
+      "url": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html",
+      "published": 1797504794.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html"
+        }
+      ],
+      "score": 3,
+      "summary": "The State Bank of India-led consortium of banks maintains that more than ₹8,000 crore in dues owed by the defunct Kingfisher Airlines remained outstanding.",
+      "category": "Company move",
+      "reason": "A large contract or order may affect the company and its sector; check execution and guidance.",
+      "matched": [
+        "Company move"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "acfc19c12937c6e2",
+      "title": "Sensex, Nifty close after sharp recovery from day's lows: Financials lead rebound, Midcaps outperform",
+      "url": "https://www.cnbctv18.com/market/sensex-nifty-close-after-sharp-recovery-from-days-lows-financials-lead-rebound-midcaps-outperform-20056433.htm",
+      "published": 1797502970.0,
       "region": "India",
       "official": false,
       "sources": [
         {
           "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/zydus-shares-rally-over-9-pc-as-canada-accepts-keytruda-biosimilar-filing-usfda-closes-plant-inspection-20056357.htm"
+          "url": "https://www.cnbctv18.com/market/sensex-nifty-close-after-sharp-recovery-from-days-lows-financials-lead-rebound-midcaps-outperform-20056433.htm"
         }
       ],
       "score": 3,
-      "summary": "Zydus Lifesciences shares jumped over 9% from the day’s low after Health Canada accepted its proposed Keytruda biosimilar for review and the USFDA closed its inspection of the company’s Moraiya manufacturing plant.",
-      "category": "Company move",
-      "reason": "A named company or share-price move may affect that stock and its peers.",
+      "summary": "The Sensex gained 49 points to close at 83,587, while the Nifty slipped 6 points to 25,660 after recovering sharply from the day's lows. Financials led the rebound, while IT stocks TCS and Infosys dragged the benchmark. Midcaps and banking stocks outperformed.",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
       "matched": [
-        "Company move"
+        "Market flows"
       ],
       "tier": "Watch",
       "related": [],
@@ -3397,6 +3427,41 @@
       "companies": []
     },
     {
+      "id": "4fb7b944ebaaa04a",
+      "title": "Deep Industries secures ₹208 crore ONGC contract for gas services in Karaikal: All you need to know",
+      "url": "https://www.livemint.com/companies/news/deep-industries-secures-rs-208-crore-ongc-contract-for-gas-services-in-karaikal-all-you-need-to-know-11797489541096.html",
+      "published": 1797490262.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/deep-industries-secures-rs-208-crore-ongc-contract-for-gas-services-in-karaikal-all-you-need-to-know-11797489541096.html"
+        }
+      ],
+      "score": 3,
+      "summary": "Deep Industries has secured a three-year, ₹208 crore contract from ONGC to provide gas compression, dehydration and dew point depression services at various locations of its Cauvery Asset in Karaikal.",
+      "category": "Company move",
+      "reason": "A large contract or order may affect the company and its sector; check execution and guidance.",
+      "matched": [
+        "Company move"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "ONGC",
+          "symbol": "ongc"
+        }
+      ]
+    },
+    {
       "id": "5e83d8527d83af69",
       "title": "Nifty 500: Honasa hits record high after block deal; Patanjali Foods slips despite buyback",
       "url": "https://www.cnbctv18.com/market/stocks/nifty-500-stocks-share-price-honasa-consumer-bls-international-cg-power-indigo-swiggy-patanjali-foods-20056112.htm",
@@ -3411,96 +3476,6 @@
       ],
       "score": 3,
       "summary": "Honasa Consumer jumps 7.6% to a record high after a ₹1,636 crore block deal, while BLS International and CG Power also advance. IndiGo falls 2.8% as Brent crude rises above $87 a barrel, while Patanjali Foods slips despite approving a ₹965 crore share buyback.",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "3e868485c9f56233",
-      "title": "Indian tech stocks' lead over Asian peers faces Accenture earnings test",
-      "url": "https://www.business-standard.com/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html",
-      "published": 1797476479.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html"
-        }
-      ],
-      "score": 3,
-      "summary": "The NSE Nifty IT Index has surged nearly 19% this quarter, defying a 28% slump in the MSCI AC Asia Pacific Information Technology Index",
-      "category": "Earnings",
-      "reason": "Compare results and guidance with expectations for the company and its sector.",
-      "matched": [
-        "Earnings"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "86a1e3a6a4b537bf",
-      "title": "India tech stocks’ lead over Asian peers faces Accenture earnings test",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
-      "published": 1797476163.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms"
-        }
-      ],
-      "score": 3,
-      "summary": "Indian equities outperformed Asian peers this quarter, as attention turns to Accenture’s earnings for clues on worldwide technology spending. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to post revenue growth, but bookings and forecast changes will matter. Exporters face risks from staff furloughs, curr",
-      "category": "Earnings",
-      "reason": "Compare results and guidance with expectations for the company and its sector.",
-      "matched": [
-        "Earnings"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "4a24290873f62310",
-      "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html",
-      "published": 1797474146.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-        }
-      ],
-      "score": 3,
-      "summary": "Sensex Today | Stock Market Highlights, Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.39 per cent and 0.92 per cent, respectively",
       "category": "Market flows",
       "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
       "matched": [
@@ -3609,57 +3584,62 @@
       "companies": []
     },
     {
-      "id": "355a306fa07018c7",
-      "title": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms",
-      "published": 1797124884.0,
-      "region": "India",
+      "id": "4d361a1635a7fe3c",
+      "title": "India-Canada FTA may offer limited export gains; textiles, auto components to benefit: GTRI",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-may-offer-limited-export-gains-textiles-auto-components-to-benefit-gtri/articleshow/136698657.cms",
+      "published": 1797157253.0,
+      "region": "Global",
       "official": false,
       "sources": [
         {
           "name": "ET Economy",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-may-offer-limited-export-gains-textiles-auto-components-to-benefit-gtri/articleshow/136698657.cms"
         }
       ],
       "score": 5,
-      "summary": "India and Canada announced that negotiations on their trade pact had concluded on December 12, 2026. The pact is expected to be signed and implemented in 2027, after legal review of its negotiated text. Canada will remove tariffs on 97.77 per cent of tariff lines, covering nearly all trade value. The agreement includes services commitments, mobilit",
-      "category": "Regulation",
-      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "summary": "GTRI says India’s pact with Canada may bring limited gains because tariffs there are low. Apparel could benefit most, as Canadian duties average 16.5 per cent on these product imports. Vehicles and auto components may gain, but chemicals, machinery, electronics and marine goods enter duty-free. Export growth depends on competitiveness, standards co",
+      "category": "Economic data",
+      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
       "matched": [
-        "Regulation"
+        "Economic data"
       ],
       "tier": "Watch",
-      "related": [
-        {
-          "title": "India-Canada trade deal: 70 billion Canadian dollars only our first benchmark, says Piyush Goyal",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms",
-          "source": "ET Economy",
-          "published": 1797125197.0
-        },
-        {
-          "title": "PM Modi calls India-Canada trade pact a ‘historic milestone’, eyes $50 billion trade by 2030",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/modi-calls-india-canada-trade-pact-a-historic-milestone-eyes-50-billion-trade-by-2030/videoshow/136692575.cms",
-          "source": "ET Economy",
-          "published": 1797125521.0
-        },
-        {
-          "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/70-billion-india-canada-trade-target-by-2030-says-pm-modi-during-toronto-address/articleshow/136671060.cms",
-          "source": "ET Economy",
-          "published": 1797043309.0
-        },
-        {
-          "title": "India's free trade pact with Canada: An explainer",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-free-trade-pact-with-canada-an-explainer/articleshow/136654622.cms",
-          "source": "ET Economy",
-          "published": 1796991222.0
-        }
-      ],
+      "related": [],
       "cluster_count": 1,
       "impact_assets": [
         "Equities"
       ],
-      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "157f9541acd5dc36",
+      "title": "India-Canada trade pact to boost potash imports, ensure reliable supply for agri: Piyush Goyal",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
+      "published": 1797127622.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Economy",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms"
+        }
+      ],
+      "score": 5,
+      "summary": "India’s CEPA with Canada is expected to improve potash access, energy cooperation, investment and services. Commerce Minister Piyush Goyal said Canadian supplies could diversify imports as India sources potash overseas. The agreement provides for potash research, information-sharing and technical exchanges, while encouraging Canada’s energy investm",
+      "category": "Economic data",
+      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
+      "matched": [
+        "Economic data"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": []
     },
@@ -3668,7 +3648,7 @@
       "title": "Why Bernstein remains bullish on Zydus Lifesciences after US FDA clearance",
       "url": "https://www.cnbctv18.com/videos/market/why-bernstein-remains-bullish-on-zydus-lifesciences-after-us-fda-clearance-20056443.htm",
       "published": 1797502393.0,
-      "region": "India",
+      "region": "Global",
       "official": false,
       "sources": [
         {
@@ -3823,36 +3803,6 @@
       ],
       "score": 4,
       "summary": "Indian benchmark indices showed little enthusiasm after Monday night's US deal announcement, with the Nifty 50 ending flat and the Sensex finishing 0.2 per cent lower in the next day's trade",
-      "category": "Regulation",
-      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
-      "matched": [
-        "Regulation"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "59648a798cf34be5",
-      "title": "Sebi bars market entities from associating with IPO grey market platforms",
-      "url": "https://www.business-standard.com/markets/ipo/sebi-bars-market-entities-from-associating-with-ipo-grey-market-platforms-126121601255_1.html",
-      "published": 1797430229.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/ipo/sebi-bars-market-entities-from-associating-with-ipo-grey-market-platforms-126121601255_1.html"
-        }
-      ],
-      "score": 4,
-      "summary": "The regulator advised entities against directly and indirectly associating with third-party platforms that publish grey market premiums",
       "category": "Regulation",
       "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
       "matched": [
@@ -4105,6 +4055,43 @@
       "companies": []
     },
     {
+      "id": "4be2a6b9d138aa50",
+      "title": "Explainer: India, Canada clinch trade deal after years of talks - What's in it for both sides?",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/explainer-india-canada-clinch-trade-deal-after-years-of-talks-whats-in-it-for-both-sides/articleshow/136732994.cms",
+      "published": 1797261042.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Economy",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/explainer-india-canada-clinch-trade-deal-after-years-of-talks-whats-in-it-for-both-sides/articleshow/136732994.cms"
+        }
+      ],
+      "score": 4,
+      "summary": "The deal comes as both nations seek to diversify trade and grow in markets besides the US where President Donald Trump's tariffs have made commerce less predictable.",
+      "category": "Regulation",
+      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "matched": [
+        "Regulation"
+      ],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "India-Canada CEPA: The deal is done. What's next?",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-the-deal-is-done-whats-next/videoshow/136726314.cms",
+          "source": "ET Economy",
+          "published": 1797247381.0
+        }
+      ],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
       "id": "5c1f1876b34c8d2c",
       "title": "Government to act on delayed sugar imports",
       "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/government-to-act-on-delayed-sugar-imports/articleshow/136709455.cms",
@@ -4119,66 +4106,6 @@
       ],
       "score": 4,
       "summary": "The government is concerned about the slow pace of imports as it seeks to boost domestic supplies and keep prices in check. In August, the government allowed the import of 1 million tonnes of raw sugar at zero duty under the TRQ regime.",
-      "category": "Economic data",
-      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
-      "matched": [
-        "Economic data"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "4d361a1635a7fe3c",
-      "title": "India-Canada FTA may offer limited export gains; textiles, auto components to benefit: GTRI",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-may-offer-limited-export-gains-textiles-auto-components-to-benefit-gtri/articleshow/136698657.cms",
-      "published": 1797157253.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Economy",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-may-offer-limited-export-gains-textiles-auto-components-to-benefit-gtri/articleshow/136698657.cms"
-        }
-      ],
-      "score": 4,
-      "summary": "GTRI says India’s pact with Canada may bring limited gains because tariffs there are low. Apparel could benefit most, as Canadian duties average 16.5 per cent on these product imports. Vehicles and auto components may gain, but chemicals, machinery, electronics and marine goods enter duty-free. Export growth depends on competitiveness, standards co",
-      "category": "Economic data",
-      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
-      "matched": [
-        "Economic data"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "157f9541acd5dc36",
-      "title": "India-Canada trade pact to boost potash imports, ensure reliable supply for agri: Piyush Goyal",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
-      "published": 1797127622.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Economy",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms"
-        }
-      ],
-      "score": 4,
-      "summary": "India’s CEPA with Canada is expected to improve potash access, energy cooperation, investment and services. Commerce Minister Piyush Goyal said Canadian supplies could diversify imports as India sources potash overseas. The agreement provides for potash research, information-sharing and technical exchanges, while encouraging Canada’s energy investm",
       "category": "Economic data",
       "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
       "matched": [
@@ -4225,6 +4152,96 @@
       "companies": []
     },
     {
+      "id": "3e868485c9f56233",
+      "title": "Indian tech stocks' lead over Asian peers faces Accenture earnings test",
+      "url": "https://www.business-standard.com/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html",
+      "published": 1797476479.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html"
+        }
+      ],
+      "score": 3,
+      "summary": "The NSE Nifty IT Index has surged nearly 19% this quarter, defying a 28% slump in the MSCI AC Asia Pacific Information Technology Index",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
+      "matched": [
+        "Earnings"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "86a1e3a6a4b537bf",
+      "title": "India tech stocks’ lead over Asian peers faces Accenture earnings test",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
+      "published": 1797476163.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms"
+        }
+      ],
+      "score": 3,
+      "summary": "Indian equities outperformed Asian peers this quarter, as attention turns to Accenture’s earnings for clues on worldwide technology spending. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to post revenue growth, but bookings and forecast changes will matter. Exporters face risks from staff furloughs, curr",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
+      "matched": [
+        "Earnings"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "4a24290873f62310",
+      "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html",
+      "published": 1797474146.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+        }
+      ],
+      "score": 3,
+      "summary": "Sensex Today | Stock Market Highlights, Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.39 per cent and 0.92 per cent, respectively",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
       "id": "01159c2752afe288",
       "title": "Nifty near key supports, breach may trigger price correction: Ajit Mishra",
       "url": "https://www.business-standard.com/markets/news/nifty-near-key-supports-breach-may-trigger-price-correction-ajit-mishra-126121700095_1.html",
@@ -4253,43 +4270,6 @@
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": []
-    },
-    {
-      "id": "4be2a6b9d138aa50",
-      "title": "Explainer: India, Canada clinch trade deal after years of talks - What's in it for both sides?",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/explainer-india-canada-clinch-trade-deal-after-years-of-talks-whats-in-it-for-both-sides/articleshow/136732994.cms",
-      "published": 1797261042.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Economy",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/explainer-india-canada-clinch-trade-deal-after-years-of-talks-whats-in-it-for-both-sides/articleshow/136732994.cms"
-        }
-      ],
-      "score": 3,
-      "summary": "The deal comes as both nations seek to diversify trade and grow in markets besides the US where President Donald Trump's tariffs have made commerce less predictable.",
-      "category": "Regulation",
-      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
-      "matched": [
-        "Regulation"
-      ],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "India-Canada CEPA: The deal is done. What's next?",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-the-deal-is-done-whats-next/videoshow/136726314.cms",
-          "source": "ET Economy",
-          "published": 1797247381.0
-        }
-      ],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-      "impact_chain": null,
-      "companies": []
     }
   ],
   "sources": [
@@ -4298,7 +4278,7 @@
       "url": "https://www.livemint.com/rss/markets",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:20.973831+00:00",
+      "checked": "2026-12-18T03:23:26.249300+00:00",
       "status": "ok",
       "count": 35
     },
@@ -4307,7 +4287,7 @@
       "url": "https://www.livemint.com/rss/companies",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:20.974317+00:00",
+      "checked": "2026-12-18T03:23:26.249542+00:00",
       "status": "ok",
       "count": 35
     },
@@ -4316,7 +4296,7 @@
       "url": "https://www.sebi.gov.in/sebirss.xml",
       "region": "India",
       "official": true,
-      "checked": "2026-12-18T02:17:20.974853+00:00",
+      "checked": "2026-12-18T03:23:26.249716+00:00",
       "status": "ok",
       "count": 26
     },
@@ -4325,7 +4305,7 @@
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
       "region": "Global",
       "official": true,
-      "checked": "2026-12-18T02:17:20.975118+00:00",
+      "checked": "2026-12-18T03:23:26.250022+00:00",
       "status": "ok",
       "count": 0
     },
@@ -4334,7 +4314,7 @@
       "url": "https://www.bls.gov/feed/bls_latest.rss",
       "region": "Global",
       "official": true,
-      "checked": "2026-12-18T02:17:20.975321+00:00",
+      "checked": "2026-12-18T03:23:26.250214+00:00",
       "status": "ok",
       "count": 1
     },
@@ -4343,7 +4323,7 @@
       "url": "https://www.investing.com/rss/news.rss",
       "region": "Global",
       "official": false,
-      "checked": "2026-12-18T02:17:21.200991+00:00",
+      "checked": "2026-12-18T03:23:26.456637+00:00",
       "status": "ok",
       "count": 10
     },
@@ -4352,7 +4332,7 @@
       "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "region": "Global",
       "official": false,
-      "checked": "2026-12-18T02:17:21.294010+00:00",
+      "checked": "2026-12-18T03:23:26.570944+00:00",
       "status": "ok",
       "count": 29
     },
@@ -4361,16 +4341,16 @@
       "url": "https://pulse.zerodha.com/feed.php",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:21.331071+00:00",
+      "checked": "2026-12-18T03:23:26.605340+00:00",
       "status": "ok",
-      "count": 22
+      "count": 23
     },
     {
       "name": "ET Markets",
       "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:21.385055+00:00",
+      "checked": "2026-12-18T03:23:26.612533+00:00",
       "status": "ok",
       "count": 50
     },
@@ -4379,7 +4359,7 @@
       "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:21.418143+00:00",
+      "checked": "2026-12-18T03:23:26.623571+00:00",
       "status": "ok",
       "count": 44
     },
@@ -4388,7 +4368,7 @@
       "url": "https://www.business-standard.com/rss/markets-106.rss",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:21.453467+00:00",
+      "checked": "2026-12-18T03:23:26.735207+00:00",
       "status": "ok",
       "count": 35
     },
@@ -4397,7 +4377,7 @@
       "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:21.479641+00:00",
+      "checked": "2026-12-18T03:23:26.747506+00:00",
       "status": "ok",
       "count": 80
     },
@@ -4406,7 +4386,7 @@
       "url": "https://feeds.feedburner.com/ndtvprofit-latest",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:21.493897+00:00",
+      "checked": "2026-12-18T03:23:26.831150+00:00",
       "status": "ok",
       "count": 17
     },
@@ -4415,22 +4395,22 @@
       "url": "https://economictimes.indiatimes.com/markets/stocks/recos/rssfeeds/2143429.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-18T02:17:21.579765+00:00",
+      "checked": "2026-12-18T03:23:26.938819+00:00",
       "status": "ok",
-      "count": 7
+      "count": 8
     }
   ],
   "refreshing": false,
   "calendar": {
-    "checked": 1797560274.96974,
+    "checked": 1797564243.9534843,
     "status": "ok"
   },
   "premarket": {
-    "updated": "2026-12-18T02:17:57.400333+00:00",
+    "updated": "2026-12-18T03:24:06.278535+00:00",
     "schema_version": 2,
     "is_live": false,
-    "quote_updated": "2026-12-18T02:17:57.399914+00:00",
-    "quote_date": "2026-12-16",
+    "quote_updated": "2026-12-18T03:24:06.278026+00:00",
+    "quote_date": "2026-12-17",
     "quote_source": "yfinance",
     "live_bias_label": "LATEST AVAILABLE QUOTE",
     "bias_label": "LATEST AVAILABLE QUOTE",
@@ -4446,7 +4426,7 @@
       "trend": "FII & DII Inflows",
       "source": "https://www.nseindia.com/api/fiidiiTradeReact",
       "verified": true,
-      "updated": "2026-12-17T23:00:13.927330+00:00"
+      "updated": "2026-12-18T03:24:08.316332+00:00"
     },
     "vix": {
       "price": "14.16",
@@ -4475,12 +4455,12 @@
       "key": "BRENT",
       "quote_date": "2026-12-17",
       "label": "Brent Crude",
-      "price": "87.57",
-      "price_raw": 87.57,
+      "price": "87.51",
+      "price_raw": 87.51,
       "prev_close": 86.4,
       "prev_close_fmt": "86.40",
-      "change": 1.17,
-      "change_pct": 1.35,
+      "change": 1.11,
+      "change_pct": 1.28,
       "direction": "up",
       "unit": "USD/bbl",
       "range_52w": {
@@ -4488,8 +4468,8 @@
         "high": 126.1,
         "low_fmt": "59.41",
         "high_fmt": "126.10",
-        "pos_pct": 42.2,
-        "pct_from_high": -30.56
+        "pos_pct": 42.1,
+        "pct_from_high": -30.6
       }
     },
     "usdinr": {
@@ -4515,35 +4495,35 @@
     },
     "pivots": {
       "nifty": {
-        "pivot": 25728,
-        "s1": 25576,
-        "r1": 25819,
-        "s2": 25485,
-        "r2": 25971,
-        "date": "2026-12-16"
+        "pivot": 25599,
+        "s1": 25518,
+        "r1": 25741,
+        "s2": 25375,
+        "r2": 25822,
+        "date": "2026-12-17"
       },
       "banknifty": {
-        "pivot": 63444,
-        "s1": 62878,
-        "r1": 63816,
-        "s2": 62505,
-        "r2": 64382,
-        "date": "2026-12-16"
+        "pivot": 63381,
+        "s1": 63059,
+        "r1": 63902,
+        "s2": 62538,
+        "r2": 64223,
+        "date": "2026-12-17"
       }
     },
     "posture": {
-      "dma50": 24383,
-      "dma50_fmt": "24,383",
-      "pct_dma50": 5.27,
+      "dma50": 24445,
+      "dma50_fmt": "24,445",
+      "pct_dma50": 4.97,
       "dma200": 24011,
       "dma200_fmt": "24,011",
-      "pct_dma200": 6.89,
+      "pct_dma200": 6.87,
       "high52": 26373,
       "high52_fmt": "26,373",
       "low52": 22180,
       "low52_fmt": "22,180",
-      "pct_from_high52": -2.68,
-      "pos_52w": 83.2,
+      "pct_from_high52": -2.7,
+      "pos_52w": 83.0,
       "regime": "STRUCTURAL UPTREND"
     },
     "sector_breadth": {
@@ -4584,7 +4564,7 @@
         "num": "02",
         "title": "Crude and input costs",
         "bias": "Context",
-        "desc": "Latest Brent quote: 87.57 USD/bbl (+1.35%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+        "desc": "Latest Brent quote: 87.51 USD/bbl (+1.28%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
       },
       {
         "num": "03",
@@ -4593,19 +4573,19 @@
         "desc": "Nifty is 2.7% below 52W high (26,373), trading 6.9% above 200-DMA (24,011). Sector participation: 2/5 sectors in green (Top: Bank +0.53%)."
       }
     ],
-    "trader_take": "Latest available Nifty quote: 25,660 (+0.04% versus previous close). Latest Nifty reading is below the 25,728 pivot. Next calculated resistance above this reading: 25,819. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
+    "trader_take": "Latest available Nifty quote: 25,660 (+0.04% versus previous close). Latest Nifty reading is above the 25,599 pivot. Next calculated resistance above this reading: 25,741. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
     "postmarket_pillars": {
       "commodities": {
         "brent": {
           "key": "BRENT",
           "quote_date": "2026-12-17",
           "label": "Brent Crude",
-          "price": "87.57",
-          "price_raw": 87.57,
+          "price": "87.51",
+          "price_raw": 87.51,
           "prev_close": 86.4,
           "prev_close_fmt": "86.40",
-          "change": 1.17,
-          "change_pct": 1.35,
+          "change": 1.11,
+          "change_pct": 1.28,
           "direction": "up",
           "unit": "USD/bbl",
           "range_52w": {
@@ -4613,20 +4593,20 @@
             "high": 126.1,
             "low_fmt": "59.41",
             "high_fmt": "126.10",
-            "pos_pct": 42.2,
-            "pct_from_high": -30.56
+            "pos_pct": 42.1,
+            "pct_from_high": -30.6
           }
         },
         "wti": {
           "key": "WTI",
           "quote_date": "2026-12-17",
           "label": "WTI Crude",
-          "price": "80.68",
-          "price_raw": 80.68,
+          "price": "80.66",
+          "price_raw": 80.66,
           "prev_close": 79.92,
           "prev_close_fmt": "79.92",
-          "change": 0.76,
-          "change_pct": 0.95,
+          "change": 0.74,
+          "change_pct": 0.93,
           "direction": "up",
           "unit": "USD/bbl",
           "range_52w": {
@@ -4635,7 +4615,7 @@
             "low_fmt": "55.76",
             "high_fmt": "119.48",
             "pos_pct": 39.1,
-            "pct_from_high": -32.47
+            "pct_from_high": -32.49
           }
         },
         "natgas": {
@@ -4643,11 +4623,11 @@
           "quote_date": "2026-12-17",
           "label": "Natural Gas",
           "price": "3.62",
-          "price_raw": 3.623,
+          "price_raw": 3.616,
           "prev_close": 3.933,
           "prev_close_fmt": "3.93",
-          "change": -0.31,
-          "change_pct": -7.88,
+          "change": -0.317,
+          "change_pct": -8.06,
           "direction": "down",
           "unit": "USD/MMBtu",
           "range_52w": {
@@ -4655,20 +4635,20 @@
             "high": 7.83,
             "low_fmt": "2.48",
             "high_fmt": "7.83",
-            "pos_pct": 21.3,
-            "pct_from_high": -53.71
+            "pos_pct": 21.2,
+            "pct_from_high": -53.8
           }
         },
         "gold": {
           "key": "GOLD",
           "quote_date": "2026-12-17",
           "label": "Gold",
-          "price": "3,724.40",
-          "price_raw": 3724.3999,
+          "price": "3,695.70",
+          "price_raw": 3695.7,
           "prev_close": 3695.3,
           "prev_close_fmt": "3,695.30",
-          "change": 29.0999,
-          "change_pct": 0.79,
+          "change": 0.3999,
+          "change_pct": 0.01,
           "direction": "up",
           "unit": "USD/oz",
           "range_52w": {
@@ -4676,29 +4656,29 @@
             "high": 5586.2,
             "low_fmt": "3,425.20",
             "high_fmt": "5,586.20",
-            "pos_pct": 13.8,
-            "pct_from_high": -33.33
+            "pos_pct": 12.5,
+            "pct_from_high": -33.84
           }
         },
         "silver": {
           "key": "SILVER",
           "quote_date": "2026-12-17",
           "label": "Silver",
-          "price": "43.42",
-          "price_raw": 43.425,
+          "price": "42.99",
+          "price_raw": 42.985,
           "prev_close": 43.045,
           "prev_close_fmt": "43.04",
-          "change": 0.38,
-          "change_pct": 0.88,
-          "direction": "up",
+          "change": -0.06,
+          "change_pct": -0.14,
+          "direction": "down",
           "unit": "USD/oz",
           "range_52w": {
             "low": 40.05,
             "high": 121.3,
             "low_fmt": "40.05",
             "high_fmt": "121.30",
-            "pos_pct": 4.2,
-            "pct_from_high": -64.2
+            "pos_pct": 3.6,
+            "pct_from_high": -64.56
           }
         },
         "catalyst": {
@@ -4710,22 +4690,27 @@
       },
       "earnings": [
         {
+          "title": "Micron beats earnings estimates, but shares slide 7%: Why stock is falling — 3 reasons investors are turning cautious",
+          "url": "https://www.livemint.com/market/stock-market-news/micron-beats-earnings-estimates-but-shares-slide-7-why-stock-is-falling-3-reasons-investors-are-turning-cautious-11797560333489.html",
+          "companies": [],
+          "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+          "source": ""
+        },
+        {
+          "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
+          "companies": [
+            {
+              "name": "Nvidia",
+              "symbol": "nvidia"
+            }
+          ],
+          "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+          "source": ""
+        },
+        {
           "title": "Micron Q1 revenue went up 4x, yet the stock falls 9% in extended trade - Find out why",
           "url": "https://www.cnbctv18.com/market/micron-q1-fiscal-2027-results-beat-guidance-demand-outlook-disappoints-share-price-falls-20056747.htm",
-          "companies": [],
-          "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-          "source": ""
-        },
-        {
-          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-          "companies": [],
-          "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-          "source": ""
-        },
-        {
-          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
           "companies": [],
           "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
           "source": ""
