@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-19T18:55:54.084535+00:00",
+  "updated": "2026-12-19T22:05:48.240711+00:00",
   "stories": [
+    {
+      "id": "2a24e9e77e4f8cee",
+      "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+      "published": 1797662536.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm"
+        }
+      ],
+      "score": 10,
+      "summary": "The Reserve Bank of India (RBI) has today approved Kotak Mahindra Bank’s proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank, according to regulatory filings.&nbsp;",
+      "category": "Monetary policy",
+      "reason": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
+      "matched": [
+        "Monetary policy"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+          "source": "Mint Markets",
+          "published": 1797616053.0
+        },
+        {
+          "title": "RBI allows Kotak Mahindra Bank to buy up to 9.99% stake in IndusInd Bank",
+          "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm",
+          "source": "CNBC-TV18",
+          "published": 1797606561.0
+        },
+        {
+          "title": "Why Kotak Mahindra AMC is bullish on Indian markets but cautious on insurance, solar stocks",
+          "url": "https://www.cnbctv18.com/market/kotak-mahindra-amc-market-outlook-insurance-solar-stocks-earnings-20057149.htm",
+          "source": "CNBC-TV18",
+          "published": 1797590141.0
+        }
+      ],
+      "cluster_count": 3,
+      "impact_assets": [
+        "Rates",
+        "Equities"
+      ],
+      "why_it_matters": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Kotak Bank",
+          "symbol": "kotak mahindra bank"
+        },
+        {
+          "name": "IndusInd Bank",
+          "symbol": "indusind bank"
+        }
+      ]
+    },
     {
       "id": "095d6cc78537990b",
       "title": "Gold, Silver Rates Highlights: Where Is Gold Costliest Today? Check City-Wise Price In Mumbai, Delhi NCR, Kochi, Hyderabad & More",
@@ -53,6 +120,58 @@
         }
       ],
       "cluster_count": 4,
+      "impact_assets": [
+        "Commodities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": {
+        "rule": "GOLD_RALLY",
+        "catalyst": "Gold / Bullion Surge",
+        "tailwinds": [
+          "Titan",
+          "Kalyan Jewellers",
+          "Senco Gold",
+          "Muthoot Finance"
+        ],
+        "headwinds": [],
+        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
+      },
+      "companies": []
+    },
+    {
+      "id": "dcd761f5a228ef92",
+      "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
+      "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html",
+      "published": 1797682683.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms"
+        }
+      ],
+      "score": 6,
+      "summary": "Gold’s 2026 rally turned into a sharp reversal, leaving prices nearly 6% lower for the year after a roughly 30% fall from their January peak.&nbsp;",
+      "category": "Energy & geopolitics",
+      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
+      "matched": [
+        "Energy & geopolitics"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+          "source": "ET Markets",
+          "published": 1797660847.0
+        }
+      ],
+      "cluster_count": 2,
       "impact_assets": [
         "Commodities"
       ],
@@ -135,34 +254,161 @@
       "companies": []
     },
     {
-      "id": "98efc9eab1dd7730",
-      "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
-      "url": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
-      "published": 1797696162.0,
-      "region": "Global",
+      "id": "36e87c8c29ef370d",
+      "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
+      "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html",
+      "published": 1797673094.0,
+      "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526"
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html"
+        },
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html"
+        },
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
         }
       ],
-      "score": 4,
-      "summary": "",
+      "score": 8,
+      "summary": "Indian Oil’s board is scheduled to consider an interim dividend for FY27 and announce a record date. The company paid ₹3.25 per share over the past year, representing a 2.24% annual yield at the cited share price.&nbsp;",
       "category": "Energy & geopolitics",
       "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
       "matched": [
         "Energy & geopolitics"
       ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Indian Oil refuels Air India’s London-bound flight using sustainable aviation fuel: Here’s how it's different from ATF",
+          "url": "https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html",
+          "source": "Mint Companies",
+          "published": 1797661818.0
+        },
+        {
+          "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+          "source": "CNBC World",
+          "published": 1797624415.0
+        },
+        {
+          "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+          "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
+          "source": "Mint Markets",
+          "published": 1797652995.0
+        }
+      ],
+      "cluster_count": 3,
       "impact_assets": [
+        "Rates",
         "Commodities"
       ],
       "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
       "impact_chain": null,
       "companies": []
+    },
+    {
+      "id": "963ea23b1e31c9d1",
+      "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
+      "published": 1797665218.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Economy",
+          "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/state-bank-of-india-sbi-share-price-fii-limit-increase-potential-inflows-target-upside-returns-2026-triggers-20056946.htm"
+        }
+      ],
+      "score": 8,
+      "summary": "SBI Research expects RBI to pause action until Union Budget 2027-28 while assessing rate hikes. It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. December's hike doubled October's increase to 50 basis points, while policy committee hawkishness barely changed. SBI forecasts 7.7 per cent real ",
+      "category": "Monetary policy",
+      "reason": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
+      "matched": [
+        "Monetary policy"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "SBI could receive inflows of up to $2 billion in case FII limit raised to 49%, IIFL projects",
+          "url": "https://www.cnbctv18.com/market/state-bank-of-india-sbi-share-price-fii-limit-increase-potential-inflows-target-upside-returns-2026-triggers-20056946.htm",
+          "source": "CNBC-TV18",
+          "published": 1797576695.0
+        },
+        {
+          "title": "PSU Bank Reforms - Here is how much foreign institutions own in SBI, PNB and peers",
+          "url": "https://www.cnbctv18.com/market/psu-bank-reforms-banking-corporate-governance-reforms-bill-fii-holding-increase-sbi-bob-pnb-boi-canara-union-share-price-20056932.htm",
+          "source": "CNBC-TV18",
+          "published": 1797573066.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Rates",
+        "Equities"
+      ],
+      "why_it_matters": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "SBI",
+          "symbol": "sbi"
+        }
+      ]
+    },
+    {
+      "id": "3f2fc216f659a486",
+      "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+      "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
+      "published": 1797691302.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
+        }
+      ],
+      "score": 4,
+      "summary": "Tech Mahindra overtook Wipro in market capitalisation, closing at ₹1.88 lakh crore against Wipro’s ₹1.85 lakh crore. Tech Mahindra shares have outperformed over the past year, while the companies reported contrasting latest quarterly profit results.",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
+      "matched": [
+        "Earnings"
+      ],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+          "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+          "source": "Mint Markets",
+          "published": 1797652149.0
+        }
+      ],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Tech Mahindra",
+          "symbol": "tech mahindra"
+        },
+        {
+          "name": "Wipro",
+          "symbol": "wipro"
+        }
+      ]
     },
     {
       "id": "df1b36fe6829fed0",
@@ -237,157 +483,6 @@
           "symbol": "nvidia"
         }
       ]
-    },
-    {
-      "id": "2a24e9e77e4f8cee",
-      "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
-      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
-      "published": 1797662536.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
-        },
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm"
-        }
-      ],
-      "score": 10,
-      "summary": "The Reserve Bank of India (RBI) has today approved Kotak Mahindra Bank’s proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank, according to regulatory filings.&nbsp;",
-      "category": "Monetary policy",
-      "reason": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
-      "matched": [
-        "Monetary policy"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
-          "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
-          "source": "Mint Markets",
-          "published": 1797616053.0
-        },
-        {
-          "title": "RBI allows Kotak Mahindra Bank to buy up to 9.99% stake in IndusInd Bank",
-          "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm",
-          "source": "CNBC-TV18",
-          "published": 1797606561.0
-        },
-        {
-          "title": "Why Kotak Mahindra AMC is bullish on Indian markets but cautious on insurance, solar stocks",
-          "url": "https://www.cnbctv18.com/market/kotak-mahindra-amc-market-outlook-insurance-solar-stocks-earnings-20057149.htm",
-          "source": "CNBC-TV18",
-          "published": 1797590141.0
-        }
-      ],
-      "cluster_count": 3,
-      "impact_assets": [
-        "Rates",
-        "Equities"
-      ],
-      "why_it_matters": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Kotak Bank",
-          "symbol": "kotak mahindra bank"
-        },
-        {
-          "name": "IndusInd Bank",
-          "symbol": "indusind bank"
-        }
-      ]
-    },
-    {
-      "id": "dcd761f5a228ef92",
-      "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
-      "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html",
-      "published": 1797682683.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms"
-        }
-      ],
-      "score": 6,
-      "summary": "Gold’s 2026 rally turned into a sharp reversal, leaving prices nearly 6% lower for the year after a roughly 30% fall from their January peak.&nbsp;",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
-          "source": "ET Markets",
-          "published": 1797660847.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": {
-        "rule": "GOLD_RALLY",
-        "catalyst": "Gold / Bullion Surge",
-        "tailwinds": [
-          "Titan",
-          "Kalyan Jewellers",
-          "Senco Gold",
-          "Muthoot Finance"
-        ],
-        "headwinds": [],
-        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
-      },
-      "companies": []
-    },
-    {
-      "id": "ee99706a9e725e5c",
-      "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html",
-      "published": 1797676593.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html"
-        }
-      ],
-      "score": 6,
-      "summary": "Jefferies strategist Christopher Wood warns investors not to count on a Federal Reserve rescue if markets fall in 2027. Fed Chair Kevin Warsh may keep rates higher to tackle persistent inflation, despite weakening stocks, employment concerns and pressure from rising US debt costs.",
-      "category": "Monetary policy",
-      "reason": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
-      "matched": [
-        "Monetary policy",
-        "Market flows"
-      ],
-      "tier": "Must know",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Rates",
-        "Equities"
-      ],
-      "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
-      "impact_chain": null,
-      "companies": []
     },
     {
       "id": "8783ea8f9d69f9c3",
@@ -646,105 +741,6 @@
       "companies": []
     },
     {
-      "id": "3f2fc216f659a486",
-      "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
-      "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
-      "published": 1797691302.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
-        }
-      ],
-      "score": 4,
-      "summary": "Tech Mahindra overtook Wipro in market capitalisation, closing at ₹1.88 lakh crore against Wipro’s ₹1.85 lakh crore. Tech Mahindra shares have outperformed over the past year, while the companies reported contrasting latest quarterly profit results.",
-      "category": "Earnings",
-      "reason": "Compare results and guidance with expectations for the company and its sector.",
-      "matched": [
-        "Earnings"
-      ],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
-          "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
-          "source": "Mint Markets",
-          "published": 1797652149.0
-        }
-      ],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Tech Mahindra",
-          "symbol": "tech mahindra"
-        },
-        {
-          "name": "Wipro",
-          "symbol": "wipro"
-        }
-      ]
-    },
-    {
-      "id": "963ea23b1e31c9d1",
-      "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
-      "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
-      "published": 1797665218.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Economy",
-          "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/state-bank-of-india-sbi-share-price-fii-limit-increase-potential-inflows-target-upside-returns-2026-triggers-20056946.htm"
-        }
-      ],
-      "score": 8,
-      "summary": "SBI Research expects RBI to pause action until Union Budget 2027-28 while assessing rate hikes. It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. December's hike doubled October's increase to 50 basis points, while policy committee hawkishness barely changed. SBI forecasts 7.7 per cent real ",
-      "category": "Monetary policy",
-      "reason": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
-      "matched": [
-        "Monetary policy"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "SBI could receive inflows of up to $2 billion in case FII limit raised to 49%, IIFL projects",
-          "url": "https://www.cnbctv18.com/market/state-bank-of-india-sbi-share-price-fii-limit-increase-potential-inflows-target-upside-returns-2026-triggers-20056946.htm",
-          "source": "CNBC-TV18",
-          "published": 1797576695.0
-        },
-        {
-          "title": "PSU Bank Reforms - Here is how much foreign institutions own in SBI, PNB and peers",
-          "url": "https://www.cnbctv18.com/market/psu-bank-reforms-banking-corporate-governance-reforms-bill-fii-holding-increase-sbi-bob-pnb-boi-canara-union-share-price-20056932.htm",
-          "source": "CNBC-TV18",
-          "published": 1797573066.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Rates",
-        "Equities"
-      ],
-      "why_it_matters": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "SBI",
-          "symbol": "sbi"
-        }
-      ]
-    },
-    {
       "id": "c45ad558439185e0",
       "title": "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
       "url": "https://www.livemint.com/market/stock-market-news/ashish-kacholia-kamath-brothers-radhika-merchant-get-stakes-in-paint-stock-shares-rally-173-in-year-do-you-own-it-11797694451079.html",
@@ -865,6 +861,224 @@
       "companies": []
     },
     {
+      "id": "ee99706a9e725e5c",
+      "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
+      "url": "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html",
+      "published": 1797676593.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html"
+        }
+      ],
+      "score": 6,
+      "summary": "Jefferies strategist Christopher Wood warns investors not to count on a Federal Reserve rescue if markets fall in 2027. Fed Chair Kevin Warsh may keep rates higher to tackle persistent inflation, despite weakening stocks, employment concerns and pressure from rising US debt costs.",
+      "category": "Monetary policy",
+      "reason": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+      "matched": [
+        "Monetary policy",
+        "Market flows"
+      ],
+      "tier": "Must know",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Rates",
+        "Equities"
+      ],
+      "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "00d5c1784f4bce6c",
+      "title": "Battery Smart files DRHP with SEBI for ₹1,650-crore IPO",
+      "url": "https://www.cnbctv18.com/market/battery-smart-files-drhp-with-sebi-for-%25e2%2582%25b91650-crore-ipo-20057469.htm",
+      "published": 1797667214.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/battery-smart-files-drhp-with-sebi-for-%25e2%2582%25b91650-crore-ipo-20057469.htm"
+        },
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece"
+        }
+      ],
+      "score": 6,
+      "summary": "The proposed IPO comprises a fresh issue of ₹1,500 crore and an Offer for Sale (OFS) of ₹150 crore",
+      "category": "Regulation",
+      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "matched": [
+        "Regulation"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Battery Smart files draft papers for ₹1,650-crore IPO",
+          "url": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece",
+          "source": "Zerodha Pulse",
+          "published": 1797698938.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "87e9d1b0d6add7f0",
+      "title": "'It Scared Me A Bit’: Trader Points Claude At 10 TB Of Indian Market Data, Reddit Isn’t Convinced",
+      "url": "https://www.ndtvprofit.com/markets/it-scared-me-a-bit-trader-points-claude-at-10-tb-of-indian-market-data-reddit-isn-t-convinced-12488143#publisher=newsstand",
+      "published": 1797695523.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/markets/it-scared-me-a-bit-trader-points-claude-at-10-tb-of-indian-market-data-reddit-isn-t-convinced-12488143#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/markets/it-scared-me-a-bit-trader-points-claude-at-10-tb-of-indian-market-data-reddit-isn-t-convinced-12488143#publisher=newsstand"
+        }
+      ],
+      "score": 2,
+      "summary": "A Reddit user says Claude analysed more than 10TB of Indian market data and identified unusual patterns. Other traders questioned whether those findings could deliver consistent returns.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "f25e96456437102c",
+      "title": "IndiGo shares fall 6% in two days on oil spike, Adani's airline foray buzz",
+      "url": "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html",
+      "published": 1797570897.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms"
+        },
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/people/who-is-rakesh-gangwal-meet-the-indigo-co-founder-reportedly-in-talks-with-adani-group-over-airline-venture-11797684786667.html"
+        },
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/business/indigo-moves-ahead-on-a-record-1-000-plus-engine-plan-with-cfm-will-get-its-own-mro-facility-12488262#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/business/indigo-moves-ahead-on-a-record-1-000-plus-engine-plan-with-cfm-will-get-its-own-mro-facility-12488262#publisher=newsstand"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/business/aviation/indigo-distances-itself-from-rakesh-gangwals-reported-airline-talks-with-adani-group-20057231.htm"
+        },
+        {
+          "name": "ET Recos",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms"
+        }
+      ],
+      "score": 10,
+      "summary": "India's Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for its planned entry into the airline industry.",
+      "category": "Energy & geopolitics",
+      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
+      "matched": [
+        "Energy & geopolitics"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "India bonds end week flat as oil spike spooks bulls",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
+          "source": "ET Markets",
+          "published": 1797598288.0
+        },
+        {
+          "title": "India bonds sink further on oil spike, supply glut",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+          "source": "ET Markets",
+          "published": 1797574348.0
+        },
+        {
+          "title": "Who is Rakesh Gangwal? Meet the IndiGo co-founder reportedly in talks with Adani Group over airline venture",
+          "url": "https://www.livemint.com/companies/people/who-is-rakesh-gangwal-meet-the-indigo-co-founder-reportedly-in-talks-with-adani-group-over-airline-venture-11797684786667.html",
+          "source": "Mint Companies",
+          "published": 1797687889.0
+        },
+        {
+          "title": "IndiGo Moves Ahead On A Record 1,000-Plus Engine Plan With CFM, Will Get Its Own MRO Facility",
+          "url": "https://www.ndtvprofit.com/business/indigo-moves-ahead-on-a-record-1-000-plus-engine-plan-with-cfm-will-get-its-own-mro-facility-12488262#publisher=newsstand",
+          "source": "Zerodha Pulse",
+          "published": 1797697292.0
+        },
+        {
+          "title": "IndiGo clarifies Rakesh Gangwal's reported talks with Adani Group are in personal capacity",
+          "url": "https://www.cnbctv18.com/business/aviation/indigo-distances-itself-from-rakesh-gangwals-reported-airline-talks-with-adani-group-20057231.htm",
+          "source": "CNBC-TV18",
+          "published": 1797600049.0
+        },
+        {
+          "title": "Buzzing Stocks On Friday: Black Box surges on order win, IndiGo falls; Check full list",
+          "url": "https://www.cnbctv18.com/market/stocks/nifty-500-stocks-share-price-black-box-fact-bse-indigo-premier-energies-godrej-consumer-products-20056847.htm",
+          "source": "CNBC-TV18",
+          "published": 1797568268.0
+        },
+        {
+          "title": "For Tata, a year to forget. Ambani and Adani emerge as winners",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms",
+          "source": "ET Recos",
+          "published": 1797561519.0
+        },
+        {
+          "title": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+          "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
+          "source": "Business Standard",
+          "published": 1797560896.0
+        }
+      ],
+      "cluster_count": 7,
+      "impact_assets": [
+        "Equities",
+        "Commodities"
+      ],
+      "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "IndiGo",
+          "symbol": "indigo"
+        },
+        {
+          "name": "Adani",
+          "symbol": "adani"
+        }
+      ]
+    },
+    {
       "id": "ef55b5e7f551044f",
       "title": "Patanjali Foods buyback shock: ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
       "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html",
@@ -906,38 +1120,6 @@
         }
       ],
       "cluster_count": 3,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "87e9d1b0d6add7f0",
-      "title": "'It Scared Me A Bit’: Trader Points Claude At 10 TB Of Indian Market Data, Reddit Isn’t Convinced",
-      "url": "https://www.ndtvprofit.com/markets/it-scared-me-a-bit-trader-points-claude-at-10-tb-of-indian-market-data-reddit-isn-t-convinced-12488143#publisher=newsstand",
-      "published": 1797695523.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/markets/it-scared-me-a-bit-trader-points-claude-at-10-tb-of-indian-market-data-reddit-isn-t-convinced-12488143#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/markets/it-scared-me-a-bit-trader-points-claude-at-10-tb-of-indian-market-data-reddit-isn-t-convinced-12488143#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "A Reddit user says Claude analysed more than 10TB of Indian market data and identified unusual patterns. Other traders questioned whether those findings could deliver consistent returns.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
       "impact_assets": [
         "Equities"
       ],
@@ -1006,45 +1188,106 @@
       "companies": []
     },
     {
-      "id": "00d5c1784f4bce6c",
-      "title": "Battery Smart files DRHP with SEBI for ₹1,650-crore IPO",
-      "url": "https://www.cnbctv18.com/market/battery-smart-files-drhp-with-sebi-for-%25e2%2582%25b91650-crore-ipo-20057469.htm",
-      "published": 1797667214.0,
+      "id": "9bed6fdf820ad9b0",
+      "title": "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms",
+      "published": 1797660997.0,
       "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/battery-smart-files-drhp-with-sebi-for-%25e2%2582%25b91650-crore-ipo-20057469.htm"
-        },
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece"
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms"
         }
       ],
-      "score": 6,
-      "summary": "The proposed IPO comprises a fresh issue of ₹1,500 crore and an Offer for Sale (OFS) of ₹150 crore",
-      "category": "Regulation",
-      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "score": 3,
+      "summary": "Twelve Nifty 500 stocks delivered double-digit weekly gains despite broader market declines, led by BLS International Services, Poly Medicure and Minda Corporation, which emerged as the standout performers.",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
       "matched": [
-        "Regulation"
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "a80b04d1639703e6",
+      "title": "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct",
+      "url": "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html",
+      "published": 1797571939.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/icici-securities-market-outlook-avoid-aviation-prefer-hotel-stocks-tier-2-liquor-players-radico-khaitan-interglobe-itc-chalet-lemon-tree-carlsberg-ipo-market-pankaj-pandey-alpha-article-20056862.htm"
+        }
+      ],
+      "score": 8,
+      "summary": "ICICI Direct expects Nifty earnings per share (EPS) to grow at a 15 per cent CAGR over FY 26-29, rising from ₹1,040 to ₹1,600",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
       ],
       "tier": "Must know",
       "related": [
         {
-          "title": "Battery Smart files draft papers for ₹1,650-crore IPO",
-          "url": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece",
-          "source": "Zerodha Pulse",
-          "published": 1797698938.0
+          "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
+          "source": "ET Markets",
+          "published": 1797655046.0
+        },
+        {
+          "title": "L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
+          "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
+          "source": "Mint Markets",
+          "published": 1797612955.0
+        },
+        {
+          "title": "Avoid aviation, prefer hotel stocks and tier-2 liquor players: ICICI Securities' Pankaj Pandey",
+          "url": "https://www.cnbctv18.com/market/icici-securities-market-outlook-avoid-aviation-prefer-hotel-stocks-tier-2-liquor-players-radico-khaitan-interglobe-itc-chalet-lemon-tree-carlsberg-ipo-market-pankaj-pandey-alpha-article-20056862.htm",
+          "source": "CNBC-TV18",
+          "published": 1797567765.0
+        },
+        {
+          "title": "Radico Khaitan, Allied Blenders among preferred alcohol bets: ICICI Securities",
+          "url": "https://www.cnbctv18.com/videos/market/pankaj-pandey-icici-securities-hotel-stocks-aviation-tier-2-liquor-market-analysts-20056858.htm",
+          "source": "CNBC-TV18",
+          "published": 1797565971.0
         }
       ],
-      "cluster_count": 2,
+      "cluster_count": 4,
       "impact_assets": [
         "Equities"
       ],
-      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
-      "companies": []
+      "companies": [
+        {
+          "name": "ICICI Bank",
+          "symbol": "icici"
+        }
+      ]
     },
     {
       "id": "a6a81cac7213d5f6",
@@ -1195,389 +1438,6 @@
       "companies": []
     },
     {
-      "id": "f25e96456437102c",
-      "title": "IndiGo shares fall 6% in two days on oil spike, Adani's airline foray buzz",
-      "url": "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html",
-      "published": 1797570897.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms"
-        },
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/people/who-is-rakesh-gangwal-meet-the-indigo-co-founder-reportedly-in-talks-with-adani-group-over-airline-venture-11797684786667.html"
-        },
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/business/indigo-moves-ahead-on-a-record-1-000-plus-engine-plan-with-cfm-will-get-its-own-mro-facility-12488262#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/business/indigo-moves-ahead-on-a-record-1-000-plus-engine-plan-with-cfm-will-get-its-own-mro-facility-12488262#publisher=newsstand"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/business/aviation/indigo-distances-itself-from-rakesh-gangwals-reported-airline-talks-with-adani-group-20057231.htm"
-        },
-        {
-          "name": "ET Recos",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms"
-        }
-      ],
-      "score": 10,
-      "summary": "India's Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for its planned entry into the airline industry.",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "India bonds end week flat as oil spike spooks bulls",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
-          "source": "ET Markets",
-          "published": 1797598288.0
-        },
-        {
-          "title": "India bonds sink further on oil spike, supply glut",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
-          "source": "ET Markets",
-          "published": 1797574348.0
-        },
-        {
-          "title": "Who is Rakesh Gangwal? Meet the IndiGo co-founder reportedly in talks with Adani Group over airline venture",
-          "url": "https://www.livemint.com/companies/people/who-is-rakesh-gangwal-meet-the-indigo-co-founder-reportedly-in-talks-with-adani-group-over-airline-venture-11797684786667.html",
-          "source": "Mint Companies",
-          "published": 1797687889.0
-        },
-        {
-          "title": "IndiGo Moves Ahead On A Record 1,000-Plus Engine Plan With CFM, Will Get Its Own MRO Facility",
-          "url": "https://www.ndtvprofit.com/business/indigo-moves-ahead-on-a-record-1-000-plus-engine-plan-with-cfm-will-get-its-own-mro-facility-12488262#publisher=newsstand",
-          "source": "Zerodha Pulse",
-          "published": 1797697292.0
-        },
-        {
-          "title": "IndiGo clarifies Rakesh Gangwal's reported talks with Adani Group are in personal capacity",
-          "url": "https://www.cnbctv18.com/business/aviation/indigo-distances-itself-from-rakesh-gangwals-reported-airline-talks-with-adani-group-20057231.htm",
-          "source": "CNBC-TV18",
-          "published": 1797600049.0
-        },
-        {
-          "title": "Buzzing Stocks On Friday: Black Box surges on order win, IndiGo falls; Check full list",
-          "url": "https://www.cnbctv18.com/market/stocks/nifty-500-stocks-share-price-black-box-fact-bse-indigo-premier-energies-godrej-consumer-products-20056847.htm",
-          "source": "CNBC-TV18",
-          "published": 1797568268.0
-        },
-        {
-          "title": "For Tata, a year to forget. Ambani and Adani emerge as winners",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms",
-          "source": "ET Recos",
-          "published": 1797561519.0
-        },
-        {
-          "title": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
-          "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
-          "source": "Business Standard",
-          "published": 1797560896.0
-        }
-      ],
-      "cluster_count": 7,
-      "impact_assets": [
-        "Equities",
-        "Commodities"
-      ],
-      "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "IndiGo",
-          "symbol": "indigo"
-        },
-        {
-          "name": "Adani",
-          "symbol": "adani"
-        }
-      ]
-    },
-    {
-      "id": "f185dbee167bc1de",
-      "title": "Indian Oil refuels Air India’s London-bound flight using sustainable aviation fuel: Here’s how it's different from ATF",
-      "url": "https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html",
-      "published": 1797661818.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html"
-        }
-      ],
-      "score": 4,
-      "summary": "Air India operated its first international commercial flight using India-made Sustainable Aviation Fuel (SAF), produced at Indian Oil's Panipat refinery. The development comes as India sets SAF blending targets and looks to expand domestic production.",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "df44c242deda071d",
-      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
-      "published": 1797653971.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms"
-        }
-      ],
-      "score": 4,
-      "summary": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dollar index climbed toward an eighth straight weekly gain, its longest streak since July 2023. The euro and sterling slipped after c",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
-          "source": "ET Markets",
-          "published": 1797559398.0
-        }
-      ],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities",
-        "FX"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "1ee17f23358c7839",
-      "title": "European shares gain as investors digest ECB rate decision",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
-      "published": 1797653923.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms"
-        }
-      ],
-      "score": 4,
-      "summary": "European shares ended higher on Friday, supported by gains in banking, telecom and technology stocks. The STOXX 600 closed at 643.73 as investors weighed the ECB’s quarter-point rate hike and its signal that another increase could come next year. Banks extended their rebound for a second session, while Societe Generale and Banco BPM each rose 2.3%.",
-      "category": "Monetary policy",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [
-        "Monetary policy"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Rates",
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "9bed6fdf820ad9b0",
-      "title": "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms",
-      "published": 1797660997.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms"
-        }
-      ],
-      "score": 3,
-      "summary": "Twelve Nifty 500 stocks delivered double-digit weekly gains despite broader market declines, led by BLS International Services, Poly Medicure and Minda Corporation, which emerged as the standout performers.",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "205c19386b83b166",
-      "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive?",
-      "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html",
-      "published": 1797604389.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/sensex-nifty-end-higher-as-psu-banks-rally-it-stocks-snap-six-day-losing-streak-20057132.htm"
-        }
-      ],
-      "score": 8,
-      "summary": "Indian equities ended the week lower after two weeks of gains, with the Nifty 50 down 0.75% and the Sensex off 1.12%. Global rate hikes, inflation worries, a stronger US dollar and geopolitical risks outweighed support from trade deals and lower crude prices.",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics",
-        "Market flows"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
-          "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html",
-          "source": "Mint Markets",
-          "published": 1797673094.0
-        },
-        {
-          "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch",
-          "url": "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html",
-          "source": "Mint Markets",
-          "published": 1797679394.0
-        },
-        {
-          "title": "Sensex, Nifty end higher as PSU banks rally; IT stocks snap six-day losing streak",
-          "url": "https://www.cnbctv18.com/market/sensex-nifty-end-higher-as-psu-banks-rally-it-stocks-snap-six-day-losing-streak-20057132.htm",
-          "source": "CNBC-TV18",
-          "published": 1797589561.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities",
-        "Commodities"
-      ],
-      "why_it_matters": "Rising crude can increase India’s import bill and input costs, while supporting upstream oil realizations.",
-      "impact_chain": {
-        "rule": "CRUDE_SURGE",
-        "catalyst": "Rising crude · potential sector effects",
-        "tailwinds": [
-          "ONGC",
-          "Oil India"
-        ],
-        "headwinds": [
-          "Asian Paints",
-          "IndiGo",
-          "BPCL",
-          "MRF"
-        ],
-        "rationale": "Crude >$100 boosts upstream realizations but inflates airline ATF and paint solvent raw material costs."
-      },
-      "companies": []
-    },
-    {
-      "id": "a80b04d1639703e6",
-      "title": "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct",
-      "url": "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html",
-      "published": 1797571939.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms"
-        },
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/icici-securities-market-outlook-avoid-aviation-prefer-hotel-stocks-tier-2-liquor-players-radico-khaitan-interglobe-itc-chalet-lemon-tree-carlsberg-ipo-market-pankaj-pandey-alpha-article-20056862.htm"
-        }
-      ],
-      "score": 8,
-      "summary": "ICICI Direct expects Nifty earnings per share (EPS) to grow at a 15 per cent CAGR over FY 26-29, rising from ₹1,040 to ₹1,600",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Must know",
-      "related": [
-        {
-          "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
-          "source": "ET Markets",
-          "published": 1797655046.0
-        },
-        {
-          "title": "L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
-          "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
-          "source": "Mint Markets",
-          "published": 1797612955.0
-        },
-        {
-          "title": "Avoid aviation, prefer hotel stocks and tier-2 liquor players: ICICI Securities' Pankaj Pandey",
-          "url": "https://www.cnbctv18.com/market/icici-securities-market-outlook-avoid-aviation-prefer-hotel-stocks-tier-2-liquor-players-radico-khaitan-interglobe-itc-chalet-lemon-tree-carlsberg-ipo-market-pankaj-pandey-alpha-article-20056862.htm",
-          "source": "CNBC-TV18",
-          "published": 1797567765.0
-        },
-        {
-          "title": "Radico Khaitan, Allied Blenders among preferred alcohol bets: ICICI Securities",
-          "url": "https://www.cnbctv18.com/videos/market/pankaj-pandey-icici-securities-hotel-stocks-aviation-tier-2-liquor-market-analysts-20056858.htm",
-          "source": "CNBC-TV18",
-          "published": 1797565971.0
-        }
-      ],
-      "cluster_count": 4,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "ICICI Bank",
-          "symbol": "icici"
-        }
-      ]
-    },
-    {
       "id": "15ea32695aa4ca47",
       "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
       "url": "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
@@ -1605,95 +1465,6 @@
         "Equities"
       ],
       "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "1f78d6cffcc2b912",
-      "title": "AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027",
-      "url": "https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html",
-      "published": 1797654836.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html"
-        },
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-        }
-      ],
-      "score": 2,
-      "summary": "Microsoft has moved its target for making products quantum-safe forward to the end of 2027, citing growing concerns that advances in AI and future computing could threaten encryption.&nbsp;",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [
-        {
-          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-          "source": "CNBC World",
-          "published": 1797623938.0
-        },
-        {
-          "title": "‘Most uncertain December of my career': Microsoft engineer shares concerns over team roles as colleagues accept VEO",
-          "url": "https://www.livemint.com/companies/people/most-uncertain-december-of-my-career-microsoft-engineer-shares-concerns-over-team-roles-as-colleagues-accept-veo-11797598206097.html",
-          "source": "Mint Companies",
-          "published": 1797600167.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Microsoft",
-          "symbol": "microsoft"
-        }
-      ]
-    },
-    {
-      "id": "de235a74b1357856",
-      "title": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft",
-      "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
-      "published": 1797650743.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html"
-        }
-      ],
-      "score": 2,
-      "summary": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a “fictitious company.”",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [
-        {
-          "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
-          "source": "Business Standard",
-          "published": 1797650357.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": []
     },
@@ -1842,6 +1613,75 @@
       "companies": []
     },
     {
+      "id": "df44c242deda071d",
+      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+      "published": 1797653971.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms"
+        }
+      ],
+      "score": 4,
+      "summary": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dollar index climbed toward an eighth straight weekly gain, its longest streak since July 2023. The euro and sterling slipped after c",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
+          "source": "ET Markets",
+          "published": 1797559398.0
+        }
+      ],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities",
+        "FX"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "1ee17f23358c7839",
+      "title": "European shares gain as investors digest ECB rate decision",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
+      "published": 1797653923.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms"
+        }
+      ],
+      "score": 4,
+      "summary": "European shares ended higher on Friday, supported by gains in banking, telecom and technology stocks. The STOXX 600 closed at 643.73 as investors weighed the ECB’s quarter-point rate hike and its signal that another increase could come next year. Banks extended their rebound for a second session, while Societe Generale and Banco BPM each rose 2.3%.",
+      "category": "Monetary policy",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [
+        "Monetary policy"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Rates",
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
       "id": "341a0572eee5c843",
       "title": "US imposes Iran-linked sanctions on two Indian companies, their three officials",
       "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
@@ -1869,80 +1709,6 @@
       ],
       "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
       "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "eea430cb4f10f0b7",
-      "title": "US stocks rise for third day but Micron stalls chip rally",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-      "published": 1797628661.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms"
-        }
-      ],
-      "score": 4,
-      "summary": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue estimates and reporting a steep fall in China sales.",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "c2432bc755bfe531",
-      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "published": 1797624415.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-        }
-      ],
-      "score": 4,
-      "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Rising crude can increase India’s import bill and input costs, while supporting upstream oil realizations.",
-      "impact_chain": {
-        "rule": "CRUDE_SURGE",
-        "catalyst": "Rising crude · potential sector effects",
-        "tailwinds": [
-          "ONGC",
-          "Oil India"
-        ],
-        "headwinds": [
-          "Asian Paints",
-          "IndiGo",
-          "BPCL",
-          "MRF"
-        ],
-        "rationale": "Crude >$100 boosts upstream realizations but inflates airline ATF and paint solvent raw material costs."
-      },
       "companies": []
     },
     {
@@ -2577,6 +2343,125 @@
       "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
       "matched": [
         "Economic data"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "1f78d6cffcc2b912",
+      "title": "AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027",
+      "url": "https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html",
+      "published": 1797654836.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html"
+        },
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+        }
+      ],
+      "score": 2,
+      "summary": "Microsoft has moved its target for making products quantum-safe forward to the end of 2027, citing growing concerns that advances in AI and future computing could threaten encryption.&nbsp;",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [
+        {
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+          "source": "CNBC World",
+          "published": 1797623938.0
+        },
+        {
+          "title": "‘Most uncertain December of my career': Microsoft engineer shares concerns over team roles as colleagues accept VEO",
+          "url": "https://www.livemint.com/companies/people/most-uncertain-december-of-my-career-microsoft-engineer-shares-concerns-over-team-roles-as-colleagues-accept-veo-11797598206097.html",
+          "source": "Mint Companies",
+          "published": 1797600167.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Microsoft",
+          "symbol": "microsoft"
+        }
+      ]
+    },
+    {
+      "id": "de235a74b1357856",
+      "title": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft",
+      "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+      "published": 1797650743.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html"
+        }
+      ],
+      "score": 2,
+      "summary": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a “fictitious company.”",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [
+        {
+          "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
+          "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
+          "source": "Business Standard",
+          "published": 1797650357.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "eea430cb4f10f0b7",
+      "title": "US stocks rise for third day but Micron stalls chip rally",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+      "published": 1797628661.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms"
+        }
+      ],
+      "score": 4,
+      "summary": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue estimates and reporting a steep fall in China sales.",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
       ],
       "tier": "Watch",
       "related": [],
@@ -3486,6 +3371,36 @@
       "companies": []
     },
     {
+      "id": "ca70dc6d5645e8b9",
+      "title": "Sensex, Nifty end higher as PSU banks rally; IT stocks snap six-day losing streak",
+      "url": "https://www.cnbctv18.com/market/sensex-nifty-end-higher-as-psu-banks-rally-it-stocks-snap-six-day-losing-streak-20057132.htm",
+      "published": 1797589561.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/sensex-nifty-end-higher-as-psu-banks-rally-it-stocks-snap-six-day-losing-streak-20057132.htm"
+        }
+      ],
+      "score": 3,
+      "summary": "The Sensex and Nifty gained 68 points each on Friday, with the Nifty reclaiming 25,700. PSU banks, pharma and IT stocks supported the rally, while BSE surged 9%, National Fertilizers gained nearly 8% and Black Box advanced 7%.",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
       "id": "aa138aa251cdedb6",
       "title": "After strong stock market debut, Atomberg bets on kitchen appliances and B2B growth",
       "url": "https://www.cnbctv18.com/market/stocks/attenberg-technologies-targets-ebitda-profitability-after-strong-market-debut-alpha-article-20056939.htm",
@@ -4166,7 +4081,7 @@
       "url": "https://www.livemint.com/rss/markets",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:52.799337+00:00",
+      "checked": "2026-12-19T22:05:46.954934+00:00",
       "status": "ok",
       "count": 35
     },
@@ -4175,7 +4090,7 @@
       "url": "https://www.livemint.com/rss/companies",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:52.799632+00:00",
+      "checked": "2026-12-19T22:05:46.955161+00:00",
       "status": "ok",
       "count": 34
     },
@@ -4184,7 +4099,7 @@
       "url": "https://www.sebi.gov.in/sebirss.xml",
       "region": "India",
       "official": true,
-      "checked": "2026-12-19T18:55:52.799776+00:00",
+      "checked": "2026-12-19T22:05:46.955348+00:00",
       "status": "ok",
       "count": 30
     },
@@ -4193,7 +4108,7 @@
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
       "region": "Global",
       "official": true,
-      "checked": "2026-12-19T18:55:52.800548+00:00",
+      "checked": "2026-12-19T22:05:46.955969+00:00",
       "status": "ok",
       "count": 0
     },
@@ -4202,7 +4117,7 @@
       "url": "https://www.bls.gov/feed/bls_latest.rss",
       "region": "Global",
       "official": true,
-      "checked": "2026-12-19T18:55:52.800728+00:00",
+      "checked": "2026-12-19T22:05:46.956137+00:00",
       "status": "ok",
       "count": 1
     },
@@ -4211,7 +4126,7 @@
       "url": "https://www.investing.com/rss/news.rss",
       "region": "Global",
       "official": false,
-      "checked": "2026-12-19T18:55:53.040377+00:00",
+      "checked": "2026-12-19T22:05:47.125047+00:00",
       "status": "ok",
       "count": 10
     },
@@ -4220,7 +4135,7 @@
       "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "region": "Global",
       "official": false,
-      "checked": "2026-12-19T18:55:53.042941+00:00",
+      "checked": "2026-12-19T22:05:47.153483+00:00",
       "status": "ok",
       "count": 30
     },
@@ -4229,7 +4144,7 @@
       "url": "https://pulse.zerodha.com/feed.php",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:53.063143+00:00",
+      "checked": "2026-12-19T22:05:47.162538+00:00",
       "status": "ok",
       "count": 17
     },
@@ -4238,7 +4153,7 @@
       "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:53.123981+00:00",
+      "checked": "2026-12-19T22:05:47.226931+00:00",
       "status": "ok",
       "count": 50
     },
@@ -4247,7 +4162,7 @@
       "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:53.126874+00:00",
+      "checked": "2026-12-19T22:05:47.302192+00:00",
       "status": "ok",
       "count": 50
     },
@@ -4256,7 +4171,7 @@
       "url": "https://www.business-standard.com/rss/markets-106.rss",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:53.179983+00:00",
+      "checked": "2026-12-19T22:05:47.332968+00:00",
       "status": "ok",
       "count": 35
     },
@@ -4265,7 +4180,7 @@
       "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:53.193987+00:00",
+      "checked": "2026-12-19T22:05:47.339097+00:00",
       "status": "ok",
       "count": 79
     },
@@ -4274,7 +4189,7 @@
       "url": "https://feeds.feedburner.com/ndtvprofit-latest",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:53.242077+00:00",
+      "checked": "2026-12-19T22:05:47.350307+00:00",
       "status": "ok",
       "count": 11
     },
@@ -4283,21 +4198,21 @@
       "url": "https://economictimes.indiatimes.com/markets/stocks/recos/rssfeeds/2143429.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-19T18:55:53.285294+00:00",
+      "checked": "2026-12-19T22:05:47.467295+00:00",
       "status": "ok",
       "count": 8
     }
   ],
   "refreshing": false,
   "calendar": {
-    "checked": 1797706591.4044695,
+    "checked": 1797717981.258183,
     "status": "ok"
   },
   "premarket": {
-    "updated": "2026-12-19T18:56:34.193568+00:00",
+    "updated": "2026-12-19T22:06:23.589283+00:00",
     "schema_version": 2,
     "is_live": false,
-    "quote_updated": "2026-12-19T18:56:34.192990+00:00",
+    "quote_updated": "2026-12-19T22:06:23.589033+00:00",
     "quote_date": "2026-12-18",
     "quote_source": "yfinance",
     "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -4314,7 +4229,7 @@
       "trend": "DII Selling / FII Absorbing",
       "source": "https://www.nseindia.com/api/fiidiiTradeReact",
       "verified": true,
-      "updated": "2026-12-19T18:56:36.821668+00:00"
+      "updated": "2026-12-19T22:06:25.009950+00:00"
     },
     "vix": {
       "price": "13.39",
@@ -4578,15 +4493,10 @@
       },
       "earnings": [
         {
-          "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
-          "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
-          "companies": [
-            {
-              "name": "Nvidia",
-              "symbol": "nvidia"
-            }
-          ],
-          "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+          "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
+          "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html",
+          "companies": [],
+          "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
           "source": ""
         },
         {
@@ -4606,10 +4516,15 @@
           "source": ""
         },
         {
-          "title": "Patanjali Foods buyback shock: ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
-          "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html",
-          "companies": [],
-          "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+          "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
+          "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
+          "companies": [
+            {
+              "name": "Nvidia",
+              "symbol": "nvidia"
+            }
+          ],
+          "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
           "source": ""
         }
       ],
