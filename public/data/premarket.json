@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T23:41:45.953902+00:00",
+  "updated": "2026-12-19T02:45:37.925764+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-18T23:41:45.953517+00:00",
-  "quote_date": "2026-12-17",
+  "quote_updated": "2026-12-19T02:45:37.925091+00:00",
+  "quote_date": "2026-12-18",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,12 +19,12 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-18T23:41:48.233052+00:00"
+    "updated": "2026-12-19T02:45:40.831361+00:00"
   },
   "vix": {
     "price": "13.39",
     "change": "-0.78",
-    "change_pct": "-5.49%",
+    "change_pct": "-5.50%",
     "regime": "Normal Volatility"
   },
   "overnight": {
@@ -67,7 +67,7 @@
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-18",
+    "quote_date": "2026-12-19",
     "label": "INR / USD",
     "price": "92.29",
     "price_raw": 92.295,
@@ -88,35 +88,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25599,
-      "s1": 25518,
-      "r1": 25741,
-      "s2": 25375,
-      "r2": 25822,
-      "date": "2026-12-17"
+      "pivot": 25697,
+      "s1": 25575,
+      "r1": 25851,
+      "s2": 25421,
+      "r2": 25973,
+      "date": "2026-12-18"
     },
     "banknifty": {
-      "pivot": 63381,
-      "s1": 63059,
-      "r1": 63902,
-      "s2": 62538,
-      "r2": 64223,
-      "date": "2026-12-17"
+      "pivot": 63725,
+      "s1": 63413,
+      "r1": 64221,
+      "s2": 62917,
+      "r2": 64533,
+      "date": "2026-12-18"
     }
   },
   "posture": {
-    "dma50": 24445,
-    "dma50_fmt": "24,445",
-    "pct_dma50": 4.97,
-    "dma200": 24011,
-    "dma200_fmt": "24,011",
-    "pct_dma200": 6.87,
+    "dma50": 24504,
+    "dma50_fmt": "24,504",
+    "pct_dma50": 5.0,
+    "dma200": 24013,
+    "dma200_fmt": "24,013",
+    "pct_dma200": 7.15,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -2.7,
-    "pos_52w": 83.0,
+    "pct_from_high52": -2.44,
+    "pos_52w": 84.6,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -163,10 +163,10 @@
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 2.7% below 52W high (26,373), trading 6.9% above 200-DMA (24,011). Sector participation: 4/5 sectors in green (Top: IT +1.05%)."
+      "desc": "Nifty is 2.4% below 52W high (26,373), trading 7.2% above 200-DMA (24,013). Sector participation: 4/5 sectors in green (Top: IT +1.05%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,729 (+0.26% versus previous close). Latest Nifty reading is above the 25,599 pivot. Next calculated resistance above this reading: 25,741. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.7% from 52W peak, +6.9% vs 200-DMA). Sector breadth: 4/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,729 (+0.26% versus previous close). Latest Nifty reading is above the 25,697 pivot. Next calculated resistance above this reading: 25,851. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-2.4% from 52W peak, +7.2% vs 200-DMA). Sector breadth: 4/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": {
@@ -275,9 +275,9 @@
         }
       },
       "catalyst": {
-        "title": "Gold, silver prices today: MCX gold falls ₹1,944, silver ₹3,125; is a strong dollar, Fed rate hike fears weighing?",
-        "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "Oil Steadies As Gulf Flows Remain Resilient Despite Attacks",
+        "url": "https://www.ndtvprofit.com/markets/oil-steadies-as-gulf-flows-remain-resilient-despite-attacks-12485465#publisher=newsstand",
+        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
     },
@@ -328,9 +328,9 @@
         }
       },
       "catalyst": {
-        "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-        "url": "https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5094619",
-        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
+        "title": "Gold, silver prices today: MCX gold falls ₹1,944, silver ₹3,125; is a strong dollar, Fed rate hike fears weighing?",
+        "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     }

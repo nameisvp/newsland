@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-18T23:41:45.953517+00:00",
+  "updated": "2026-12-19T02:45:37.925091+00:00",
   "tickers": [
     {
       "key": "SENSEX",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "label": "Sensex",
-      "price": "83,912",
-      "price_raw": 83912.12,
+      "price": "83,654",
+      "price_raw": 83654.3984,
       "prev_close": 83527.4062,
       "prev_close_fmt": "83,527",
-      "change": 384.7137,
-      "change_pct": 0.46,
+      "change": 126.9922,
+      "change_pct": 0.15,
       "direction": "up",
       "unit": "",
       "range_52w": {
@@ -18,19 +18,19 @@
         "high": 85883.5,
         "low_fmt": "71,293",
         "high_fmt": "85,884",
-        "pos_pct": 86.5,
-        "pct_from_high": -2.3
+        "pos_pct": 84.7,
+        "pct_from_high": -2.6
       }
     },
     {
       "key": "NIFTY",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "label": "Nifty 50",
       "price": "25,729",
-      "price_raw": 25728.55,
+      "price_raw": 25728.5508,
       "prev_close": 25662.5508,
       "prev_close_fmt": "25,663",
-      "change": 65.9992,
+      "change": 66.0,
       "change_pct": 0.26,
       "direction": "up",
       "unit": "",
@@ -45,14 +45,14 @@
     },
     {
       "key": "INDIAVIX",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "label": "India VIX",
       "price": "13.39",
-      "price_raw": 13.392,
+      "price_raw": 13.39,
       "prev_close": 14.17,
       "prev_close_fmt": "14.17",
-      "change": -0.778,
-      "change_pct": -5.49,
+      "change": -0.78,
+      "change_pct": -5.5,
       "direction": "down",
       "unit": "",
       "range_52w": {
@@ -171,7 +171,7 @@
     },
     {
       "key": "USDINR",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-19",
       "label": "INR / USD",
       "price": "92.29",
       "price_raw": 92.295,
