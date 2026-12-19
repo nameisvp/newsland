@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T14:46:06.954068+00:00",
+  "updated": "2026-12-19T18:56:34.193568+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-19T14:46:06.953479+00:00",
+  "quote_updated": "2026-12-19T18:56:34.192990+00:00",
   "quote_date": "2026-12-18",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-19T14:46:09.907476+00:00"
+    "updated": "2026-12-19T18:56:36.821668+00:00"
   },
   "vix": {
     "price": "13.39",
@@ -275,13 +275,25 @@
         }
       },
       "catalyst": {
-        "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
-        "url": "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
-        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+        "title": "Gold, Silver Rates Highlights: Where Is Gold Costliest Today? Check City-Wise Price In Mumbai, Delhi NCR, Kochi, Hyderabad & More",
+        "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-19-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12485692#publisher=newsstand",
+        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     },
     "earnings": [
+      {
+        "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
+        "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
+        "companies": [
+          {
+            "name": "Nvidia",
+            "symbol": "nvidia"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
       {
         "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
         "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
@@ -293,18 +305,6 @@
           {
             "name": "Wipro",
             "symbol": "wipro"
-          }
-        ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
-        "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
-        "companies": [
-          {
-            "name": "Nvidia",
-            "symbol": "nvidia"
           }
         ],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
