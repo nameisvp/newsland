@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T00:55:49.894942+00:00",
+  "updated": "2026-12-20T05:50:46.735366+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-20T00:55:49.894605+00:00",
+  "quote_updated": "2026-12-20T05:50:46.734920+00:00",
   "quote_date": "2026-12-18",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-20T00:55:51.786660+00:00"
+    "updated": "2026-12-20T05:50:49.703140+00:00"
   },
   "vix": {
     "price": "13.39",
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-18",
     "label": "Brent Crude",
-    "price": "90.02",
-    "price_raw": 90.02,
+    "price": "87.80",
+    "price_raw": 87.8,
     "prev_close": 87.45,
     "prev_close_fmt": "87.45",
-    "change": 2.57,
-    "change_pct": 2.94,
+    "change": 0.35,
+    "change_pct": 0.4,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,13 +61,13 @@
       "high": 126.1,
       "low_fmt": "59.45",
       "high_fmt": "126.10",
-      "pos_pct": 45.9,
-      "pct_from_high": -28.61
+      "pos_pct": 42.5,
+      "pct_from_high": -30.37
     }
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-19",
+    "quote_date": "2026-12-20",
     "label": "INR / USD",
     "price": "92.31",
     "price_raw": 92.31,
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 90.02 USD/bbl (+2.94%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 87.80 USD/bbl (+0.40%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,12 +173,12 @@
         "key": "BRENT",
         "quote_date": "2026-12-18",
         "label": "Brent Crude",
-        "price": "90.02",
-        "price_raw": 90.02,
+        "price": "87.80",
+        "price_raw": 87.8,
         "prev_close": 87.45,
         "prev_close_fmt": "87.45",
-        "change": 2.57,
-        "change_pct": 2.94,
+        "change": 0.35,
+        "change_pct": 0.4,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.45",
           "high_fmt": "126.10",
-          "pos_pct": 45.9,
-          "pct_from_high": -28.61
+          "pos_pct": 42.5,
+          "pct_from_high": -30.37
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-18",
         "label": "WTI Crude",
-        "price": "81.25",
-        "price_raw": 81.25,
+        "price": "80.69",
+        "price_raw": 80.69,
         "prev_close": 80.57,
         "prev_close_fmt": "80.57",
-        "change": 0.68,
-        "change_pct": 0.84,
+        "change": 0.12,
+        "change_pct": 0.15,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,8 +207,8 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 40.0,
-          "pct_from_high": -32.0
+          "pos_pct": 39.1,
+          "pct_from_high": -32.47
         }
       },
       "natgas": {
@@ -257,64 +257,60 @@
         "key": "SILVER",
         "quote_date": "2026-12-18",
         "label": "Silver",
-        "price": "42.75",
-        "price_raw": 42.746,
+        "price": "43.14",
+        "price_raw": 43.139,
         "prev_close": 42.885,
         "prev_close_fmt": "42.88",
-        "change": -0.139,
-        "change_pct": -0.32,
-        "direction": "down",
+        "change": 0.254,
+        "change_pct": 0.59,
+        "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
           "low": 40.05,
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 3.3,
-          "pct_from_high": -64.76
+          "pos_pct": 3.8,
+          "pct_from_high": -64.44
         }
       },
       "catalyst": {
-        "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "Gold, Silver Rates Today December 20 Live: Check 24k 22k 18k City wise Gold Rates In Mumbai, Delhi NCR And Others",
+        "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-20-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12489073#publisher=newsstand",
+        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     },
     "earnings": [
       {
+        "title": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini",
+        "url": "https://www.livemint.com/market/stock-market-news/alphabet-stock-to-rally-82-in-2027-how-googles-ai-chips-can-unlock-new-revenue-stream-beyond-search-cloud-and-gemini-11797738581543.html",
+        "companies": [
+          {
+            "name": "Google",
+            "symbol": "google"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+        "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
+        "companies": [
+          {
+            "name": "Sun Pharma",
+            "symbol": "sun pharma"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
         "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
         "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html",
         "companies": [],
         "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
-        "source": ""
-      },
-      {
-        "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
-        "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
-        "companies": [
-          {
-            "name": "Nvidia",
-            "symbol": "nvidia"
-          }
-        ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
-        "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
-        "companies": [
-          {
-            "name": "Tech Mahindra",
-            "symbol": "tech mahindra"
-          },
-          {
-            "name": "Wipro",
-            "symbol": "wipro"
-          }
-        ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       }
     ],
@@ -337,9 +333,9 @@
         }
       },
       "catalyst": {
-        "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
+        "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html",
+        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
     }
