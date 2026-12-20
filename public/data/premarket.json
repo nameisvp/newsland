@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T22:06:23.589283+00:00",
+  "updated": "2026-12-20T00:55:49.894942+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-19T22:06:23.589033+00:00",
+  "quote_updated": "2026-12-20T00:55:49.894605+00:00",
   "quote_date": "2026-12-18",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-19T22:06:25.009950+00:00"
+    "updated": "2026-12-20T00:55:51.786660+00:00"
   },
   "vix": {
     "price": "13.39",
@@ -275,9 +275,9 @@
         }
       },
       "catalyst": {
-        "title": "Gold, Silver Rates Highlights: Where Is Gold Costliest Today? Check City-Wise Price In Mumbai, Delhi NCR, Kochi, Hyderabad & More",
-        "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-19-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12485692#publisher=newsstand",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     },
@@ -287,6 +287,18 @@
         "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html",
         "companies": [],
         "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+        "source": ""
+      },
+      {
+        "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
+        "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
+        "companies": [
+          {
+            "name": "Nvidia",
+            "symbol": "nvidia"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
@@ -300,18 +312,6 @@
           {
             "name": "Wipro",
             "symbol": "wipro"
-          }
-        ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
-        "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
-        "companies": [
-          {
-            "name": "Nvidia",
-            "symbol": "nvidia"
           }
         ],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
