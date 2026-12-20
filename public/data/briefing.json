@@ -1,116 +1,286 @@
 {
-  "updated": "2026-12-20T16:11:52.431064+00:00",
+  "updated": "2026-12-20T20:04:46.400553+00:00",
   "stories": [
     {
-      "id": "53b98376c3a3cafe",
-      "title": "Trade Setup For Dec 21: Nifty Stuck In Tight Tug-Of-War Range; Can Bulls Hit 26,100?",
-      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-21-nifty-stuck-in-tight-tug-of-war-range-can-bulls-hit-26-100-12491168#publisher=newsstand",
-      "published": 1797779745.0,
-      "region": "India",
+      "id": "9ffed2451df94f53",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "published": 1797793603.0,
+      "region": "Global",
       "official": false,
       "sources": [
         {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-21-nifty-stuck-in-tight-tug-of-war-range-can-bulls-hit-26-100-12491168#publisher=newsstand"
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
         },
         {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-21-nifty-stuck-in-tight-tug-of-war-range-can-bulls-hit-26-100-12491168#publisher=newsstand"
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
         },
         {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/nvidia-consulted-trump-administration-officials-before-reinstating-jensen-huang-as-ceo-what-board-told-congress-11797736786311.html"
+        },
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html"
         }
       ],
-      "score": 9,
-      "summary": "Technical experts expect the overall range bound action remains intact for the market around 26100-25500 levels.",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
+      "score": 10,
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "category": "Economic data",
+      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
       "matched": [
-        "Energy & geopolitics",
-        "Market flows"
+        "Economic data"
       ],
       "tier": "Must know",
       "related": [
         {
-          "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
-          "source": "ET Markets",
-          "published": 1797673667.0
+          "title": "Nvidia to help develop research centre with Israel’s Sheba medical center",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
+          "source": "Investing.com",
+          "published": 1797791785.0
+        },
+        {
+          "title": "Nvidia consulted Trump administration officials before reinstating Jensen Huang as CEO: What board told Congress",
+          "url": "https://www.livemint.com/companies/news/nvidia-consulted-trump-administration-officials-before-reinstating-jensen-huang-as-ceo-what-board-told-congress-11797736786311.html",
+          "source": "Mint Companies",
+          "published": 1797737633.0
+        },
+        {
+          "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
+          "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html",
+          "source": "Mint Markets",
+          "published": 1797736955.0
+        },
+        {
+          "title": "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
+          "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
+          "source": "Mint Markets",
+          "published": 1797733995.0
         }
       ],
-      "cluster_count": 3,
+      "cluster_count": 4,
       "impact_assets": [
-        "Equities",
-        "Commodities"
+        "Equities"
       ],
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": {
+        "rule": "AI_TECH_BOOM",
+        "catalyst": "AI Capex & Semiconductor Demand",
+        "tailwinds": [
+          "TCS",
+          "Infosys",
+          "Tata Elxsi",
+          "Persistent Systems"
+        ],
+        "headwinds": [],
+        "rationale": "Surging enterprise enterprise AI capex accelerates application engineering and data modernization deals."
+      },
+      "companies": [
+        {
+          "name": "Nvidia",
+          "symbol": "nvidia"
+        }
+      ]
+    },
+    {
+      "id": "734f23f01c340a07",
+      "title": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
+      "url": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html",
+      "published": 1797791095.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html"
+        }
+      ],
+      "score": 5,
+      "summary": "The market regulator is considering a series of reforms covering foreign portfolio investors, SME listings, utilisation of IPO proceeds and governance standards for market infrastructure institutions.&nbsp;",
+      "category": "Regulation",
+      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "matched": [
+        "Regulation",
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "FX"
+      ],
+      "why_it_matters": "Measures institutional risk appetite and liquidity; sustained foreign outflows cap benchmark equity upside.",
       "impact_chain": null,
       "companies": []
     },
     {
-      "id": "5985c3cd9a412946",
-      "title": "Buy, Sell Or Hold: SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF And Bharat Dynamics — Ask Profit",
-      "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-sail-suzlon-hdfc-life-tech-mahindra-mrf-and-bharat-dynamics-ask-profit-12484807#publisher=newsstand",
-      "published": 1797777001.0,
-      "region": "India",
+      "id": "80e1365b8c6ea4cb",
+      "title": "Satya Nadella sold $285 million in Microsoft shares before Washington's 7% tax kicked in: What's their value today?",
+      "url": "https://www.livemint.com/market/stock-market-news/satya-nadella-sold-285-mn-in-microsoft-shares-before-7-per-cent-capital-gains-tax-kicked-in-whats-their-value-today-11797786813648.html",
+      "published": 1797788976.0,
+      "region": "Global",
       "official": false,
       "sources": [
         {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-sail-suzlon-hdfc-life-tech-mahindra-mrf-and-bharat-dynamics-ask-profit-12484807#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-sail-suzlon-hdfc-life-tech-mahindra-mrf-and-bharat-dynamics-ask-profit-12484807#publisher=newsstand"
-        },
-        {
           "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
+          "url": "https://www.livemint.com/market/stock-market-news/satya-nadella-sold-285-mn-in-microsoft-shares-before-7-per-cent-capital-gains-tax-kicked-in-whats-their-value-today-11797786813648.html"
+        },
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html"
+        },
+        {
+          "name": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
         }
       ],
-      "score": 8,
-      "summary": "Market experts shared their insights on fundamentals and technical levels for key stocks like SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF.",
-      "category": "Earnings",
-      "reason": "Compare results and guidance with expectations for the company and its sector.",
-      "matched": [
-        "Earnings"
-      ],
-      "tier": "Must know",
+      "score": 4,
+      "summary": "Microsoft CEO sold 838,584 shares in November 2021, weeks before Washington introduced its 7% capital gains tax. The same transaction could attract a tax bill of up to $28 million under the state's current tax structure",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "Watch",
       "related": [
         {
-          "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
-          "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
-          "source": "Mint Markets",
-          "published": 1797691302.0
+          "title": "AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich",
+          "url": "https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html",
+          "source": "Mint Companies",
+          "published": 1797774313.0
         },
         {
-          "title": "Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global",
-          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
-          "source": "Mint Markets",
-          "published": 1797740343.0
+          "title": "Microsoft moves up its data-protection deadline to 2027, second time this year, citing 'existential' risk",
+          "url": "https://www.livemint.com/companies/news/microsoft-moves-up-its-data-protection-deadline-to-2027-second-time-this-year-citing-existential-risk-11797763785164.html",
+          "source": "Mint Companies",
+          "published": 1797765916.0
+        },
+        {
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+          "source": "CNBC World",
+          "published": 1797623938.0
         }
       ],
       "cluster_count": 3,
       "impact_assets": [
         "Equities"
       ],
-      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": [
         {
-          "name": "Tech Mahindra",
-          "symbol": "tech mahindra"
-        },
-        {
-          "name": "HDFC Bank",
-          "symbol": "hdfc"
-        },
-        {
-          "name": "MRF",
-          "symbol": "mrf"
+          "name": "Microsoft",
+          "symbol": "microsoft"
         }
       ]
+    },
+    {
+      "id": "461890a168ec64a2",
+      "title": "Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report",
+      "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html",
+      "published": 1797788694.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html"
+        }
+      ],
+      "score": 4,
+      "summary": "Lockheed Martin plans to establish C-130J Super Hercules production in India if it wins a ₹1 lakh crore Indian Air Force tender for 60 medium transport aircraft. The company is competing with Embraer, alongside Indian partners Tata Advanced Systems and Mahindra, respectively.",
+      "category": "Economic data",
+      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
+      "matched": [
+        "Economic data"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "8f1333b4950bf963",
+      "title": "PSU Disinvestment Hits 8-Year High At Rs 60,262 Crore; IDBI Bank Sale Emerges Marquee Deal",
+      "url": "https://www.ndtvprofit.com/business/psu-disinvestment-hits-8-year-high-at-rs-60-262-crore-idbi-bank-sale-emerges-marquee-deal-12491536#publisher=newsstand",
+      "published": 1797788235.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/business/psu-disinvestment-hits-8-year-high-at-rs-60-262-crore-idbi-bank-sale-emerges-marquee-deal-12491536#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/business/psu-disinvestment-hits-8-year-high-at-rs-60-262-crore-idbi-bank-sale-emerges-marquee-deal-12491536#publisher=newsstand"
+        },
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html"
+        }
+      ],
+      "score": 4,
+      "summary": "Amid growing expenditure pressures, the government has intensified its push to bolster non-debt capital receipts.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal",
+          "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
+          "source": "Mint Companies",
+          "published": 1797777565.0
+        }
+      ],
+      "cluster_count": 3,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "09ccbacf5a45b434",
+      "title": "India's Global Trade Push: PM Modi Says New Trade Deals Open 50% Of World's Economy To India",
+      "url": "https://www.ndtvprofit.com/india/indias-global-trade-push-pm-modi-says-new-trade-deals-open-50-of-worlds-economy-to-india-12491290#publisher=newsstand",
+      "published": 1797782565.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/india/indias-global-trade-push-pm-modi-says-new-trade-deals-open-50-of-worlds-economy-to-india-12491290#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/india/indias-global-trade-push-pm-modi-says-new-trade-deals-open-50-of-worlds-economy-to-india-12491290#publisher=newsstand"
+        }
+      ],
+      "score": 6,
+      "summary": "Speaking at the BJP's National Executive meeting, the Prime Minister used the platform both to highlight the scale of the recent agreements and to take a sharp swipe at the Congress over what he described as its \"sin\" of holding back India's growth during its decades in power.",
+      "category": "Regulation",
+      "reason": "Check who is covered, whether it is proposed or final, and its effective date.",
+      "matched": [
+        "Regulation"
+      ],
+      "tier": "Must know",
+      "related": [],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+      "impact_chain": null,
+      "companies": []
     },
     {
       "id": "828e0aa6b7084d94",
@@ -159,15 +329,11 @@
           "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
         },
         {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-        },
-        {
           "name": "ET Markets",
           "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms"
         }
       ],
-      "score": 10,
+      "score": 9,
       "summary": "Stock markets' movement in a holiday-shortened week ahead would depend largely on crude oil prices, trading activity of foreign investors, and the US GDP data and inflation readings, analysts said. \"Markets will enter the holiday-shortened week, with investors tracking crude oil prices following the recent surge, FII flow trends and global market m",
       "category": "Economic data",
       "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
@@ -185,19 +351,13 @@
           "published": 1797752317.0
         },
         {
-          "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-          "source": "CNBC World",
-          "published": 1797624415.0
-        },
-        {
           "title": "India bonds end week flat as oil spike spooks bulls",
           "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
           "source": "ET Markets",
           "published": 1797598288.0
         }
       ],
-      "cluster_count": 4,
+      "cluster_count": 3,
       "impact_assets": [
         "Commodities",
         "FX"
@@ -207,225 +367,24 @@
       "companies": []
     },
     {
-      "id": "b29f810f4daf7efd",
-      "title": "40 Lakh New Jobs, $150B In Exports: What India's 3-Deal Week Means For Exporters",
-      "url": "https://www.ndtvprofit.com/business/40-lakh-new-jobs-150b-in-exports-what-india-s-3-deal-week-means-for-exporters-12490648#publisher=newsstand",
-      "published": 1797773705.0,
+      "id": "c0b52471befa07b7",
+      "title": "Flydubai Hero Captain Smit Machchhar Visits Abu Dhabi Temple After Recovery, Seeks Prayers For Fellow Pilots",
+      "url": "https://www.ndtvprofit.com/world/flydubai-hero-captain-smit-machchhar-visits-abu-dhabi-temple-after-recovery-seeks-prayers-for-fellow-pilots-12491587#publisher=newsstand",
+      "published": 1797789388.0,
       "region": "India",
       "official": false,
       "sources": [
         {
           "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/business/40-lakh-new-jobs-150b-in-exports-what-india-s-3-deal-week-means-for-exporters-12490648#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/world/flydubai-hero-captain-smit-machchhar-visits-abu-dhabi-temple-after-recovery-seeks-prayers-for-fellow-pilots-12491587#publisher=newsstand"
         },
         {
           "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/business/40-lakh-new-jobs-150b-in-exports-what-india-s-3-deal-week-means-for-exporters-12490648#publisher=newsstand"
-        }
-      ],
-      "score": 6,
-      "summary": "India’s trade agreements with the EU, US and Canada could unlock over $150 billion in exports and generate 40 lakh jobs, with MSMEs expected to be major beneficiaries.",
-      "category": "Economic data",
-      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
-      "matched": [
-        "Economic data"
-      ],
-      "tier": "Must know",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "8cad24a51378b3d1",
-      "title": "Equity SIPs Hold Firm As Mutual Funds Eye Rs 100 Lakh Crore In 2027: Can SIPs Power MFs To Hit The Milestone?",
-      "url": "https://www.ndtvprofit.com/business/equity-sips-hold-firm-as-mutual-funds-eye-rs-100-lakh-crore-in-2027-can-sips-power-mfs-to-hit-the-milestone-12490873#publisher=newsstand",
-      "published": 1797779157.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/business/equity-sips-hold-firm-as-mutual-funds-eye-rs-100-lakh-crore-in-2027-can-sips-power-mfs-to-hit-the-milestone-12490873#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/business/equity-sips-hold-firm-as-mutual-funds-eye-rs-100-lakh-crore-in-2027-can-sips-power-mfs-to-hit-the-milestone-12490873#publisher=newsstand"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html"
-        }
-      ],
-      "score": 4,
-      "summary": "Sustained SIP inflows and retail participation could drive mutual fund assets beyond Rs 100 lakh crore, despite slower industry growth and market volatility.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Mutual funds add ₹8.65 trn in 2026, eye ₹100 trn in assets next year",
-          "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html",
-          "source": "Business Standard",
-          "published": 1797761331.0
-        }
-      ],
-      "cluster_count": 3,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "44d8980388314cde",
-      "title": "AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich",
-      "url": "https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html",
-      "published": 1797774313.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html"
-        },
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html"
-        },
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-        }
-      ],
-      "score": 4,
-      "summary": "Microsoft AI chief Mustafa Suleyman warns AI could displace millions of workers and calls for higher taxes to fund wealth redistribution.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Microsoft moves up its data-protection deadline to 2027, second time this year, citing 'existential' risk",
-          "url": "https://www.livemint.com/companies/news/microsoft-moves-up-its-data-protection-deadline-to-2027-second-time-this-year-citing-existential-risk-11797763785164.html",
-          "source": "Mint Companies",
-          "published": 1797765916.0
-        },
-        {
-          "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
-          "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html",
-          "source": "Mint Markets",
-          "published": 1797736955.0
-        },
-        {
-          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-          "source": "CNBC World",
-          "published": 1797623938.0
-        }
-      ],
-      "cluster_count": 3,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Microsoft",
-          "symbol": "microsoft"
-        }
-      ]
-    },
-    {
-      "id": "b78a42ac003c8397",
-      "title": "Kota: 19-Year-Old Student From MP Dies By Suicide At Hostel, Leaves Chilling Note",
-      "url": "https://www.ndtvprofit.com/india/kota-19-year-old-student-from-mp-dies-by-suicide-at-hostel-leaves-chilling-note-12491126#publisher=newsstand",
-      "published": 1797780075.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/india/kota-19-year-old-student-from-mp-dies-by-suicide-at-hostel-leaves-chilling-note-12491126#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/india/kota-19-year-old-student-from-mp-dies-by-suicide-at-hostel-leaves-chilling-note-12491126#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/world/flydubai-hero-captain-smit-machchhar-visits-abu-dhabi-temple-after-recovery-seeks-prayers-for-fellow-pilots-12491587#publisher=newsstand"
         }
       ],
       "score": 2,
-      "summary": "The deceased, identified as Suresh Meda from Jhabua district in Madhya Pradesh, was studying biology at a private institute in Kota.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "c96e6573b0d8e534",
-      "title": "18-Year Old Assam Boy With No Electricity At Home Cracks NEET: Now Eyes A Medical Seat",
-      "url": "https://www.ndtvprofit.com/india/18-year-old-assam-boy-with-no-electricity-at-home-cracks-neet-now-eyes-a-medical-seat-12491134#publisher=newsstand",
-      "published": 1797779789.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/india/18-year-old-assam-boy-with-no-electricity-at-home-cracks-neet-now-eyes-a-medical-seat-12491134#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/india/18-year-old-assam-boy-with-no-electricity-at-home-cracks-neet-now-eyes-a-medical-seat-12491134#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "Growing up without electricity or reliable internet access did not stop 18-year-old Bishu Limbu from pursuing his dream of becoming a doctor. The Assam student scored 610 out of 720 in NEET UG 2026 and secured an All India Rank of 7,320.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "8633fe55692815a0",
-      "title": "Left School At 13, Graduated At 99: US World War II Veteran Finally Earns His Bachelor’s Degree: Watch Video",
-      "url": "https://www.ndtvprofit.com/education/left-school-at-13-graduated-at-99-us-world-war-ii-veteran-finally-earns-his-bachelor-s-degree-watch-video-12490853#publisher=newsstand",
-      "published": 1797778506.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/education/left-school-at-13-graduated-at-99-us-world-war-ii-veteran-finally-earns-his-bachelor-s-degree-watch-video-12490853#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/education/left-school-at-13-graduated-at-99-us-world-war-ii-veteran-finally-earns-his-bachelor-s-degree-watch-video-12490853#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "Out of nearly 6,000 graduates this semester, Cerni stood out by finally achieving his dream at 99.",
+      "summary": "Flydubai pilot Captain Smit Machchhar made his first public visit after recovering from a serious cockpit incident, visiting the BAPS Hindu Mandir in Abu Dhabi on December 20. During the visit, he offered prayers and sought blessings for his fellow pilots.",
       "category": "Other news",
       "reason": "Key market catalyst driving market liquidity and session volatility.",
       "matched": [],
@@ -441,9 +400,9 @@
     },
     {
       "id": "cefb0c7b3d6938bc",
-      "title": "Gold, Silver Rates Today December 20 Live: Where Are Precious Metals Cheapest Today? Check City Wise Rates In Delhi, Kochi, Hyderabad, Chennai",
+      "title": "Gold, Silver Rates Today December 20 Highlights: Where Are Precious Metals Cheapest Today? Check City Wise Rates In Delhi, Kochi, Hyderabad, Chennai",
       "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-20-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12489073#publisher=newsstand",
-      "published": 1797778491.0,
+      "published": 1797788455.0,
       "region": "India",
       "official": false,
       "sources": [
@@ -472,24 +431,24 @@
       "companies": []
     },
     {
-      "id": "7520d37225f8713e",
-      "title": "Soaring Maize Prices, Lower Procurement Rates Push India's Grain-Based Ethanol Plants To The Brink",
-      "url": "https://www.ndtvprofit.com/economy/soaring-maize-prices-lower-procurement-rates-push-indias-grain-based-ethanol-plants-to-the-brink-12491062#publisher=newsstand",
-      "published": 1797777948.0,
-      "region": "India",
+      "id": "2043eb2de4d7fc1a",
+      "title": "Ex-xAI Engineer Sues Musk’s Firm And SpaceX, Claims Grok Safety Warnings Got Him Fired",
+      "url": "https://www.ndtvprofit.com/technology/ex-xai-engineer-sues-musk-s-firm-and-spacex-claims-grok-safety-warnings-got-him-fired-12491500#publisher=newsstand",
+      "published": 1797788446.0,
+      "region": "Global",
       "official": false,
       "sources": [
         {
           "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/economy/soaring-maize-prices-lower-procurement-rates-push-indias-grain-based-ethanol-plants-to-the-brink-12491062#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/technology/ex-xai-engineer-sues-musk-s-firm-and-spacex-claims-grok-safety-warnings-got-him-fired-12491500#publisher=newsstand"
         },
         {
           "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/economy/soaring-maize-prices-lower-procurement-rates-push-indias-grain-based-ethanol-plants-to-the-brink-12491062#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/technology/ex-xai-engineer-sues-musk-s-firm-and-spacex-claims-grok-safety-warnings-got-him-fired-12491500#publisher=newsstand"
         }
       ],
       "score": 2,
-      "summary": "In key markets such as Tamil Nadu, landed maize prices have jumped from roughly Rs 24 per kg to over Rs 30 per kg within weeks.",
+      "summary": "A former xAI engineer has accused Elon Musk's artificial intelligence company of firing him after he repeatedly raised concerns about safety risks linked to its chatbot Grok. The lawsuit alleges that his warnings were ignored by senior executives.",
       "category": "Other news",
       "reason": "Key market catalyst driving market liquidity and session volatility.",
       "matched": [],
@@ -504,24 +463,24 @@
       "companies": []
     },
     {
-      "id": "6c30507968a58b84",
-      "title": "Laid Off at 50, Pune Techie Struggles To Break The News To Family; Shares Heartening Post",
-      "url": "https://www.ndtvprofit.com/education/laid-off-at-50-pune-techie-struggles-to-break-the-news-to-family-shares-heartening-post-12491048#publisher=newsstand",
-      "published": 1797777750.0,
+      "id": "57a5a2110b8acdd8",
+      "title": "AI Leading To Cyberattacks? Satya Nadella Backs Dimon's 'Arsonist' Warning, Flags 3-Point Plan To Undo Risk",
+      "url": "https://www.ndtvprofit.com/world/is-ai-leading-to-cyberattacks-satya-nadella-backs-jamie-dimon-s-arsonist-warning-flags-3-point-plan-to-undo-risk-12491535#publisher=newsstand",
+      "published": 1797788331.0,
       "region": "India",
       "official": false,
       "sources": [
         {
           "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/education/laid-off-at-50-pune-techie-struggles-to-break-the-news-to-family-shares-heartening-post-12491048#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/world/is-ai-leading-to-cyberattacks-satya-nadella-backs-jamie-dimon-s-arsonist-warning-flags-3-point-plan-to-undo-risk-12491535#publisher=newsstand"
         },
         {
           "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/education/laid-off-at-50-pune-techie-struggles-to-break-the-news-to-family-shares-heartening-post-12491048#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/world/is-ai-leading-to-cyberattacks-satya-nadella-backs-jamie-dimon-s-arsonist-warning-flags-3-point-plan-to-undo-risk-12491535#publisher=newsstand"
         }
       ],
       "score": 2,
-      "summary": "After having spent years providing for his family, the Pune man thought entering the job market when many plan retirement was heartbreaking.",
+      "summary": "Microsoft chief calls for early access to advanced AI tools for defenders, lower cybersecurity costs and stronger digital infrastructure as AI raises the threat of sophisticated cyberattacks.",
       "category": "Other news",
       "reason": "Key market catalyst driving market liquidity and session volatility.",
       "matched": [],
@@ -536,24 +495,24 @@
       "companies": []
     },
     {
-      "id": "61f37e84e07bd6a0",
-      "title": "Exercise Daily? Still Not Enough To Protect Your Heart: Here Are 5 Risks To Watch",
-      "url": "https://www.ndtvprofit.com/science/exercise-daily-still-not-enough-to-protect-your-heart-here-are-5-risks-to-watch-12490769#publisher=newsstand",
-      "published": 1797777749.0,
+      "id": "c85f582f7bb4cc10",
+      "title": "Parliament’s Winter Session To Begin From Dec 21: GST Overhaul To New Bills - What’s On Agenda?",
+      "url": "https://www.ndtvprofit.com/india/parliament-s-winter-session-to-begin-from-dec-21-gst-overhaul-to-new-bills-what-s-on-agenda-12491498#publisher=newsstand",
+      "published": 1797787970.0,
       "region": "India",
       "official": false,
       "sources": [
         {
           "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/science/exercise-daily-still-not-enough-to-protect-your-heart-here-are-5-risks-to-watch-12490769#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/india/parliament-s-winter-session-to-begin-from-dec-21-gst-overhaul-to-new-bills-what-s-on-agenda-12491498#publisher=newsstand"
         },
         {
           "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/science/exercise-daily-still-not-enough-to-protect-your-heart-here-are-5-risks-to-watch-12490769#publisher=newsstand"
+          "url": "https://www.ndtvprofit.com/india/parliament-s-winter-session-to-begin-from-dec-21-gst-overhaul-to-new-bills-what-s-on-agenda-12491498#publisher=newsstand"
         }
       ],
       "score": 2,
-      "summary": "Regular exercise can improve cardiovascular health, but it does not guarantee protection against heart disease. Experts highlight factors such as genetics, family history, diabetes, smoking and unhealthy lifestyle habits that can increase heart risks.",
+      "summary": "This legislative push arrives as the government works to roll out broader reforms spanning taxation, business regulation, and the financial sector.",
       "category": "Other news",
       "reason": "Key market catalyst driving market liquidity and session volatility.",
       "matched": [],
@@ -568,80 +527,45 @@
       "companies": []
     },
     {
-      "id": "ac240bec72b0ad5e",
-      "title": "Bank of Maharashtra Rs 92.5 Crore Cyber Heist: Is Your Account Safe? What Customers Should Know",
-      "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028#publisher=newsstand",
-      "published": 1797777312.0,
+      "id": "bd908bc175d30058",
+      "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+      "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+      "published": 1797783795.0,
       "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028#publisher=newsstand"
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html"
         }
       ],
-      "score": 2,
-      "summary": "So far, it is not revealed that ordinary depositors' accounts or personal banking credentials were compromised in the incident.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
+      "score": 4,
+      "summary": "General Motors' defence arm lands a Raytheon deal to make Tomahawk missile components under a $22.9 billion US production contract.",
+      "category": "Energy & geopolitics",
+      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
+      "matched": [
+        "Energy & geopolitics"
+      ],
+      "tier": "Watch",
       "related": [],
-      "cluster_count": 2,
+      "cluster_count": 1,
       "impact_assets": [
-        "Equities"
+        "Commodities"
       ],
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
+      "impact_chain": {
+        "rule": "DEFENCE_ORDERS",
+        "catalyst": "Defence Capex & Orders",
+        "tailwinds": [
+          "HAL",
+          "BEL",
+          "Mazagon Dock",
+          "Solar Industries"
+        ],
+        "headwinds": [],
+        "rationale": "Long-term indigenization contracts expand order backlogs and revenue visibility for domestic defence PSUs."
+      },
       "companies": []
-    },
-    {
-      "id": "25224e3b1bbb43ba",
-      "title": "Vedanta Group chairman announces ₹1 trillion investment plan for Bihar",
-      "url": "https://www.business-standard.com/companies/news/vedanta-chairman-announces-1-trn-bihar-investment-plan-backs-ipl-team-126122000522_1.html",
-      "published": 1797773083.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.business-standard.com/companies/news/vedanta-chairman-announces-1-trn-bihar-investment-plan-backs-ipl-team-126122000522_1.html"
-        },
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-in-focus-on-mon-dec-21-ahead-of-board-meet-for-share-buyback-ftse-inclusion-buy-or-sell-11797760775218.html"
-        }
-      ],
-      "score": 2,
-      "summary": "Vedanta plans to invest up to ₹1 lakh crore in a Bihar manufacturing facility and explore critical mineral reserves, while also backing a proposed IPL team for the state.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [
-        {
-          "title": "Vedanta Aluminium shares in focus on Mon, Dec 21 ahead of board meet for share buyback, FTSE inclusion; Buy or sell?",
-          "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-in-focus-on-mon-dec-21-ahead-of-board-meet-for-share-buyback-ftse-inclusion-buy-or-sell-11797760775218.html",
-          "source": "Mint Markets",
-          "published": 1797763200.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Vedanta",
-          "symbol": "vedanta"
-        }
-      ]
     },
     {
       "id": "06cf6ca29423a1d5",
@@ -671,12 +595,6 @@
       "matched": [],
       "tier": "Watch",
       "related": [
-        {
-          "title": "Patanjali Foods buyback shock: ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
-          "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html",
-          "source": "Mint Markets",
-          "published": 1797678875.0
-        },
         {
           "title": "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
           "url": "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html",
@@ -713,24 +631,162 @@
         {
           "name": "Mint Markets",
           "url": "https://www.livemint.com/market/stock-market-news/nifty-stuck-in-700-point-range-for-17-sessions-breakout-or-breakdown-next-sudeep-shah-decodes-chart-levels-to-watch-11797684736967.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
         }
       ],
-      "score": 5,
+      "score": 7,
       "summary": "The Nifty50 ended the week with a modest loss of 0.75%, despite Friday's recovery. Analysts expect the index to remain range-bound between 25,500 and 26,100, with a decisive breakout above resistance potentially opening the door to further upside.",
       "category": "Market flows",
       "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
       "matched": [
         "Market flows"
       ],
-      "tier": "Watch",
+      "tier": "Must know",
       "related": [
         {
           "title": "Nifty stuck in 700-point range for 17 sessions: Breakout or breakdown next? Sudeep Shah decodes chart, levels to watch",
           "url": "https://www.livemint.com/market/stock-market-news/nifty-stuck-in-700-point-range-for-17-sessions-breakout-or-breakdown-next-sudeep-shah-decodes-chart-levels-to-watch-11797684736967.html",
           "source": "Mint Markets",
           "published": 1797685587.0
+        },
+        {
+          "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
+          "source": "ET Markets",
+          "published": 1797673667.0
         }
       ],
+      "cluster_count": 3,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "4294736c44accae3",
+      "title": "North India Freezes: Gulmarg Hits -5.8°C, Delhi At 7.4°C; What IMD Forecasts For Next Four Days",
+      "url": "https://www.ndtvprofit.com/india/north-india-freezes-gulmarg-hits-5-8-c-delhi-at-7-4-c-what-imd-forecasts-for-next-four-days-12491379#publisher=newsstand",
+      "published": 1797786034.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/india/north-india-freezes-gulmarg-hits-5-8-c-delhi-at-7-4-c-what-imd-forecasts-for-next-four-days-12491379#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/india/north-india-freezes-gulmarg-hits-5-8-c-delhi-at-7-4-c-what-imd-forecasts-for-next-four-days-12491379#publisher=newsstand"
+        }
+      ],
+      "score": 2,
+      "summary": "A strong western disturbance is set to bring widespread wet weather to Kashmir on Monday, according to the Meteorological Department",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "b95d77944a67fec3",
+      "title": "Gold Slips Nearly 2% Ahead Of Christmas Week: Is The Dip A Buying Chance Or A Warning?",
+      "url": "https://www.ndtvprofit.com/markets/gold-slips-nearly-2-ahead-of-christmas-week-is-the-dip-a-buying-chance-or-a-warning-12491378#publisher=newsstand",
+      "published": 1797785556.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/markets/gold-slips-nearly-2-ahead-of-christmas-week-is-the-dip-a-buying-chance-or-a-warning-12491378#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/markets/gold-slips-nearly-2-ahead-of-christmas-week-is-the-dip-a-buying-chance-or-a-warning-12491378#publisher=newsstand"
+        }
+      ],
+      "score": 2,
+      "summary": "Gold faces holiday-season volatility as dollar movements, US economic data, West Asia tensions and central bank rate decisions shape bullion's outlook ahead of Christmas.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Commodities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "7d8cd746da94ad05",
+      "title": "Russian Strikes Kill 4 In Zaporizhzhia; Ukraine Hits Kerch Bridge For Second Time In Three Days",
+      "url": "https://www.ndtvprofit.com/world/russian-strikes-kill-4-in-zaporizhzhia-ukraine-hits-kerch-bridge-for-second-time-in-three-days-12491386#publisher=newsstand",
+      "published": 1797784963.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/world/russian-strikes-kill-4-in-zaporizhzhia-ukraine-hits-kerch-bridge-for-second-time-in-three-days-12491386#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/world/russian-strikes-kill-4-in-zaporizhzhia-ukraine-hits-kerch-bridge-for-second-time-in-three-days-12491386#publisher=newsstand"
+        }
+      ],
+      "score": 2,
+      "summary": "According to Ukrainian President Volodymyr Zelenskyy, Russian forces hit seven regions across Ukraine, targeting residential buildings, railway infrastructure in Nikopol, mobile communications in the Rivne region, and the energy grid.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
+      "id": "fecaf8ff0aec9015",
+      "title": "Heading To Shimla? Ice Skating Opens At Asia’s Largest Natural Rink: Check Timings, Season Fees",
+      "url": "https://www.ndtvprofit.com/india/heading-to-shimla-ice-skating-opens-at-asia-s-largest-natural-rink-check-timings-season-fees-12491253#publisher=newsstand",
+      "published": 1797783682.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/india/heading-to-shimla-ice-skating-opens-at-asia-s-largest-natural-rink-check-timings-season-fees-12491253#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/india/heading-to-shimla-ice-skating-opens-at-asia-s-largest-natural-rink-check-timings-season-fees-12491253#publisher=newsstand"
+        }
+      ],
+      "score": 2,
+      "summary": "Shimla's historic natural ice skating rink has opened for the winter season, welcoming around 40 to 45 participants on its first day. Visitors can enjoy morning skating sessions, with full-season subscription fees starting at Rs 1,800 for children.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [],
       "cluster_count": 2,
       "impact_assets": [
         "Equities"
@@ -754,100 +810,6 @@
       ],
       "score": 3,
       "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-      "category": "Market flows",
-      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
-      "matched": [
-        "Market flows"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "70d512fc68b2918f",
-      "title": "'Don’t Pay Gangsters, We Will’: Amritpal Singh’s Party Pitches 'Ransom Cover’ To Punjab Traders",
-      "url": "https://www.ndtvprofit.com/india/don-t-pay-gangsters-we-will-amritpal-singh-s-party-pitches-ransom-cover-to-punjab-traders-12490600#publisher=newsstand",
-      "published": 1797772223.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/india/don-t-pay-gangsters-we-will-amritpal-singh-s-party-pitches-ransom-cover-to-punjab-traders-12490600#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/india/don-t-pay-gangsters-we-will-amritpal-singh-s-party-pitches-ransom-cover-to-punjab-traders-12490600#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "While campaigning in Gurdaspur, Ajaypal—a representative of the political party headed by imprisoned MP and hardline Sikh leader Amritpal Singh—engaged with local merchants to hear their concerns.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "27ac58b145c7d815",
-      "title": "Vivo V80 FE vs Vivo V80 vs Vivo V70 FE: Price, Camera, Display, Battery - All Specs Compared",
-      "url": "https://www.ndtvprofit.com/technology/vivo-v80-fe-vs-vivo-v80-vs-vivo-v70-fe-price-camera-display-battery-all-specs-compared-12490488#publisher=newsstand",
-      "published": 1797771747.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Zerodha Pulse",
-          "url": "https://www.ndtvprofit.com/technology/vivo-v80-fe-vs-vivo-v80-vs-vivo-v70-fe-price-camera-display-battery-all-specs-compared-12490488#publisher=newsstand"
-        },
-        {
-          "name": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/technology/vivo-v80-fe-vs-vivo-v80-vs-vivo-v70-fe-price-camera-display-battery-all-specs-compared-12490488#publisher=newsstand"
-        }
-      ],
-      "score": 2,
-      "summary": "Vivo has launched the V80 FE in India, expanding its smartphone lineup alongside the Vivo V80 and V70 FE. While the new model brings ZEISS-backed cameras and an upgraded processor, the standard V80 offers a dedicated telephoto camera and a faster display.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "2b72ac7b6d9eb485",
-      "title": "MSCI India index vs MSCI EM index: Can Indian equities outperform emerging markets in 2027? Experts weigh in",
-      "url": "https://www.livemint.com/market/stock-market-news/msci-india-index-vs-msci-em-index-can-indian-equities-outperform-emerging-markets-in-2027-experts-weigh-in-11797753311255.html",
-      "published": 1797753711.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/msci-india-index-vs-msci-em-index-can-indian-equities-outperform-emerging-markets-in-2027-experts-weigh-in-11797753311255.html"
-        }
-      ],
-      "score": 3,
-      "summary": "Stock market experts said that the strong semiconductor-led rallies in Taiwan and South Korea attracted foreign capital, while India's limited AI exposure restricted inflows.&nbsp;",
       "category": "Market flows",
       "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
       "matched": [
@@ -930,56 +892,6 @@
       ],
       "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
       "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "6aee49b0d06cbea1",
-      "title": "Silver price forecast, 2027: Crash or comeback? Experts see neither as prediction but hint at consolidation - here’s why",
-      "url": "https://www.livemint.com/market/stock-market-news/silver-price-forecast-2027-crash-or-comeback-experts-see-neither-hint-at-consolidation-as-solar-demand-weakens-11797754917244.html",
-      "published": 1797758738.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/silver-price-forecast-2027-crash-or-comeback-experts-see-neither-hint-at-consolidation-as-solar-demand-weakens-11797754917244.html"
-        },
-        {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/market/buy-gold-silver-on-dips-brent-crude-prices-2027-near-75-85-per-barrel-motilal-oswal-navneet-damani-copper-iea-us-dollar-wti-geopolitical-tensions-correction-alpha-article-20057039.htm"
-        }
-      ],
-      "score": 2,
-      "summary": "After surging to ₹4.26 lakh per kg in January 2026, silver plunged nearly 64.5% to around ₹1.51 lakh. Experts expect prices to consolidate in the first half of 2027, with PL Capital forecasting a range of ₹1.46 lakh to ₹1.90 lakh per kg.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [
-        {
-          "title": "Motilal Oswal's commodity bets for 2027: Buy gold, silver and copper on dips",
-          "url": "https://www.cnbctv18.com/market/buy-gold-silver-on-dips-brent-crude-prices-2027-near-75-85-per-barrel-motilal-oswal-navneet-damani-copper-iea-us-dollar-wti-geopolitical-tensions-correction-alpha-article-20057039.htm",
-          "source": "CNBC-TV18",
-          "published": 1797588419.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": {
-        "rule": "GOLD_RALLY",
-        "catalyst": "Gold / Bullion Surge",
-        "tailwinds": [
-          "Titan",
-          "Kalyan Jewellers",
-          "Senco Gold",
-          "Muthoot Finance"
-        ],
-        "headwinds": [],
-        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
-      },
       "companies": []
     },
     {
@@ -1187,58 +1099,34 @@
       "companies": []
     },
     {
-      "id": "a3ea02fad05222ee",
-      "title": "Nvidia consulted Trump administration officials before reinstating Jensen Huang as CEO: What board told Congress",
-      "url": "https://www.livemint.com/companies/news/nvidia-consulted-trump-administration-officials-before-reinstating-jensen-huang-as-ceo-what-board-told-congress-11797736786311.html",
-      "published": 1797737633.0,
-      "region": "Global",
+      "id": "2b72ac7b6d9eb485",
+      "title": "MSCI India index vs MSCI EM index: Can Indian equities outperform emerging markets in 2027? Experts weigh in",
+      "url": "https://www.livemint.com/market/stock-market-news/msci-india-index-vs-msci-em-index-can-indian-equities-outperform-emerging-markets-in-2027-experts-weigh-in-11797753311255.html",
+      "published": 1797753711.0,
+      "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/nvidia-consulted-trump-administration-officials-before-reinstating-jensen-huang-as-ceo-what-board-told-congress-11797736786311.html"
-        },
-        {
           "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html"
-        },
-        {
-          "name": "CNBC World",
-          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+          "url": "https://www.livemint.com/market/stock-market-news/msci-india-index-vs-msci-em-index-can-indian-equities-outperform-emerging-markets-in-2027-experts-weigh-in-11797753311255.html"
         }
       ],
-      "score": 4,
-      "summary": "Nvidia's board consulted senior Trump administration officials, including Treasury Secretary Scott Bessent, before reinstating Jensen Huang as CEO, citing national security concerns. Its letter to Congress leaves questions about Trump's involvement unanswered.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
+      "score": 3,
+      "summary": "Stock market experts said that the strong semiconductor-led rallies in Taiwan and South Korea attracted foreign capital, while India's limited AI exposure restricted inflows.&nbsp;",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
       "tier": "Watch",
-      "related": [
-        {
-          "title": "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
-          "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
-          "source": "Mint Markets",
-          "published": 1797733995.0
-        },
-        {
-          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-          "source": "CNBC World",
-          "published": 1797601753.0
-        }
-      ],
-      "cluster_count": 3,
+      "related": [],
+      "cluster_count": 1,
       "impact_assets": [
         "Equities"
       ],
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
-      "companies": [
-        {
-          "name": "Nvidia",
-          "symbol": "nvidia"
-        }
-      ]
+      "companies": []
     },
     {
       "id": "d03d69f44f7c70b2",
@@ -1276,61 +1164,176 @@
       ]
     },
     {
-      "id": "2a24e9e77e4f8cee",
-      "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
-      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
-      "published": 1797662536.0,
+      "id": "3f2fc216f659a486",
+      "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+      "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
+      "published": 1797691302.0,
       "region": "India",
       "official": false,
       "sources": [
         {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
         },
         {
-          "name": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm"
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-wipro-irctc-interglobe-aviation-indusind-bank-marico-more-12491583#publisher=newsstand"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-wipro-irctc-interglobe-aviation-indusind-bank-marico-more-12491583#publisher=newsstand"
         }
       ],
       "score": 8,
-      "summary": "The Reserve Bank of India (RBI) has today approved Kotak Mahindra Bank’s proposal to acquire up to 9.99% of the paid-up share capital or voting rights in IndusInd Bank, according to regulatory filings.&nbsp;",
-      "category": "Monetary policy",
-      "reason": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
+      "summary": "Tech Mahindra overtook Wipro in market capitalisation, closing at ₹1.88 lakh crore against Wipro’s ₹1.85 lakh crore. Tech Mahindra shares have outperformed over the past year, while the companies reported contrasting latest quarterly profit results.",
+      "category": "Earnings",
+      "reason": "Compare results and guidance with expectations for the company and its sector.",
       "matched": [
-        "Monetary policy"
+        "Earnings"
       ],
       "tier": "Must know",
       "related": [
         {
-          "title": "RBI allows Kotak Mahindra Bank to buy up to 9.99% stake in IndusInd Bank",
-          "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm",
-          "source": "CNBC-TV18",
-          "published": 1797606561.0
+          "title": "Stocks To Watch Today: Wipro, IRCTC, InterGlobe Aviation, IndusInd Bank, Marico & More",
+          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-wipro-irctc-interglobe-aviation-indusind-bank-marico-more-12491583#publisher=newsstand",
+          "source": "Zerodha Pulse",
+          "published": 1797791401.0
+        }
+      ],
+      "cluster_count": 3,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Tech Mahindra",
+          "symbol": "tech mahindra"
         },
         {
-          "title": "Why Kotak Mahindra AMC is bullish on Indian markets but cautious on insurance, solar stocks",
-          "url": "https://www.cnbctv18.com/market/kotak-mahindra-amc-market-outlook-insurance-solar-stocks-earnings-20057149.htm",
+          "name": "Wipro",
+          "symbol": "wipro"
+        }
+      ]
+    },
+    {
+      "id": "dcd761f5a228ef92",
+      "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
+      "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html",
+      "published": 1797682683.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html"
+        },
+        {
+          "name": "Zerodha Pulse",
+          "url": "https://www.ndtvprofit.com/markets/mutual-fund-growth-nearly-halves-to-11-gold-funds-draw-rs-58-500-crore-how-india-invested-in-2026-12490964#publisher=newsstand"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms"
+        }
+      ],
+      "score": 8,
+      "summary": "Gold’s 2026 rally turned into a sharp reversal, leaving prices nearly 6% lower for the year after a roughly 30% fall from their January peak.&nbsp;",
+      "category": "Energy & geopolitics",
+      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
+      "matched": [
+        "Energy & geopolitics"
+      ],
+      "tier": "Must know",
+      "related": [
+        {
+          "title": "Mutual Fund Growth Nearly Halves To 11%, Gold Funds Draw Rs 58,500 Crore: How India Invested In 2026",
+          "url": "https://www.ndtvprofit.com/markets/mutual-fund-growth-nearly-halves-to-11-gold-funds-draw-rs-58-500-crore-how-india-invested-in-2026-12490964#publisher=newsstand",
+          "source": "Zerodha Pulse",
+          "published": 1797781495.0
+        },
+        {
+          "title": "Not India! These countries are the world's biggest gold buyers per person: Singapore, Iran, Switzerland top the list",
+          "url": "https://www.livemint.com/market/commodities/not-india-these-countries-are-the-worlds-biggest-gold-buyers-per-person-singapore-iran-switzerland-top-the-list-11797759713393.html",
+          "source": "Mint Markets",
+          "published": 1797764302.0
+        },
+        {
+          "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+          "source": "ET Markets",
+          "published": 1797660847.0
+        }
+      ],
+      "cluster_count": 3,
+      "impact_assets": [
+        "Commodities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": {
+        "rule": "GOLD_RALLY",
+        "catalyst": "Gold / Bullion Surge",
+        "tailwinds": [
+          "Titan",
+          "Kalyan Jewellers",
+          "Senco Gold",
+          "Muthoot Finance"
+        ],
+        "headwinds": [],
+        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
+      },
+      "companies": []
+    },
+    {
+      "id": "6aee49b0d06cbea1",
+      "title": "Silver price forecast, 2027: Crash or comeback? Experts see neither as prediction but hint at consolidation - here’s why",
+      "url": "https://www.livemint.com/market/stock-market-news/silver-price-forecast-2027-crash-or-comeback-experts-see-neither-hint-at-consolidation-as-solar-demand-weakens-11797754917244.html",
+      "published": 1797758738.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/silver-price-forecast-2027-crash-or-comeback-experts-see-neither-hint-at-consolidation-as-solar-demand-weakens-11797754917244.html"
+        },
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/buy-gold-silver-on-dips-brent-crude-prices-2027-near-75-85-per-barrel-motilal-oswal-navneet-damani-copper-iea-us-dollar-wti-geopolitical-tensions-correction-alpha-article-20057039.htm"
+        }
+      ],
+      "score": 2,
+      "summary": "After surging to ₹4.26 lakh per kg in January 2026, silver plunged nearly 64.5% to around ₹1.51 lakh. Experts expect prices to consolidate in the first half of 2027, with PL Capital forecasting a range of ₹1.46 lakh to ₹1.90 lakh per kg.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [
+        {
+          "title": "Motilal Oswal's commodity bets for 2027: Buy gold, silver and copper on dips",
+          "url": "https://www.cnbctv18.com/market/buy-gold-silver-on-dips-brent-crude-prices-2027-near-75-85-per-barrel-motilal-oswal-navneet-damani-copper-iea-us-dollar-wti-geopolitical-tensions-correction-alpha-article-20057039.htm",
           "source": "CNBC-TV18",
-          "published": 1797590141.0
+          "published": 1797588419.0
         }
       ],
       "cluster_count": 2,
       "impact_assets": [
-        "Rates",
-        "Equities"
+        "Commodities"
       ],
-      "why_it_matters": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
-      "impact_chain": null,
-      "companies": [
-        {
-          "name": "Kotak Bank",
-          "symbol": "kotak mahindra bank"
-        },
-        {
-          "name": "IndusInd Bank",
-          "symbol": "indusind bank"
-        }
-      ]
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": {
+        "rule": "GOLD_RALLY",
+        "catalyst": "Gold / Bullion Surge",
+        "tailwinds": [
+          "Titan",
+          "Kalyan Jewellers",
+          "Senco Gold",
+          "Muthoot Finance"
+        ],
+        "headwinds": [],
+        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
+      },
+      "companies": []
     },
     {
       "id": "e26d658298a0afea",
@@ -1371,45 +1374,6 @@
         "headwinds": [],
         "rationale": "Surging enterprise enterprise AI capex accelerates application engineering and data modernization deals."
       },
-      "companies": []
-    },
-    {
-      "id": "910a79b2210f4906",
-      "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
-      "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html",
-      "published": 1797730507.0,
-      "region": "Global",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms"
-        }
-      ],
-      "score": 2,
-      "summary": "Cow Group reportedly sought an equity investment of ₹3,000 crore from the Union government, over and above its proposed €3 billion ($3.20 billion or ₹29,565.52 crore) acquisition and revival plan for financially distressed airline SpiceJet.",
-      "category": "Other news",
-      "reason": "Key market catalyst driving market liquidity and session volatility.",
-      "matched": [],
-      "tier": "More",
-      "related": [
-        {
-          "title": "BSE overhauls transaction and MPS charges from January 2027. All you need to know",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
-          "source": "ET Markets",
-          "published": 1797583814.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
       "companies": []
     },
     {
@@ -1493,7 +1457,7 @@
         "Economic data",
         "Regulation"
       ],
-      "tier": "Must know",
+      "tier": "Watch",
       "related": [
         {
           "title": "Trade deals could lift India’s apparel exports 12-15% annually: Gokaldas Exports MD",
@@ -1555,64 +1519,6 @@
       ],
       "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
       "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "dcd761f5a228ef92",
-      "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
-      "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html",
-      "published": 1797682683.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Markets",
-          "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html"
-        },
-        {
-          "name": "ET Markets",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms"
-        }
-      ],
-      "score": 6,
-      "summary": "Gold’s 2026 rally turned into a sharp reversal, leaving prices nearly 6% lower for the year after a roughly 30% fall from their January peak.&nbsp;",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Watch",
-      "related": [
-        {
-          "title": "Not India! These countries are the world's biggest gold buyers per person: Singapore, Iran, Switzerland top the list",
-          "url": "https://www.livemint.com/market/commodities/not-india-these-countries-are-the-worlds-biggest-gold-buyers-per-person-singapore-iran-switzerland-top-the-list-11797759713393.html",
-          "source": "Mint Markets",
-          "published": 1797764302.0
-        },
-        {
-          "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
-          "source": "ET Markets",
-          "published": 1797660847.0
-        }
-      ],
-      "cluster_count": 2,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": {
-        "rule": "GOLD_RALLY",
-        "catalyst": "Gold / Bullion Surge",
-        "tailwinds": [
-          "Titan",
-          "Kalyan Jewellers",
-          "Senco Gold",
-          "Muthoot Finance"
-        ],
-        "headwinds": [],
-        "rationale": "Elevated bullion expands inventory valuation spreads and increases collateral value for gold loan lenders."
-      },
       "companies": []
     },
     {
@@ -1891,6 +1797,53 @@
       "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
       "impact_chain": null,
       "companies": []
+    },
+    {
+      "id": "87f85fda4d7df20f",
+      "title": "RBI allows Kotak Mahindra Bank to buy up to 9.99% stake in IndusInd Bank",
+      "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm",
+      "published": 1797606561.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/business/companies/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-pc-stake-in-indusind-bank-20057283.htm"
+        }
+      ],
+      "score": 5,
+      "summary": "The central bank has given Kotak Mahindra Bank one year to complete the acquisition, subject to a 9.99% cap on its total shareholding or voting rights in IndusInd Bank.",
+      "category": "Monetary policy",
+      "reason": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
+      "matched": [
+        "Monetary policy"
+      ],
+      "tier": "Watch",
+      "related": [
+        {
+          "title": "Why Kotak Mahindra AMC is bullish on Indian markets but cautious on insurance, solar stocks",
+          "url": "https://www.cnbctv18.com/market/kotak-mahindra-amc-market-outlook-insurance-solar-stocks-earnings-20057149.htm",
+          "source": "CNBC-TV18",
+          "published": 1797590141.0
+        }
+      ],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Rates",
+        "Equities"
+      ],
+      "why_it_matters": "Directly shifts commercial bank cost of funds, repo borrowing rates, and rate-sensitive equity multiples (banks, real estate, auto).",
+      "impact_chain": null,
+      "companies": [
+        {
+          "name": "Kotak Bank",
+          "symbol": "kotak mahindra bank"
+        },
+        {
+          "name": "IndusInd Bank",
+          "symbol": "indusind bank"
+        }
+      ]
     },
     {
       "id": "42a555c90e3be1ee",
@@ -2180,6 +2133,45 @@
       "companies": []
     },
     {
+      "id": "910a79b2210f4906",
+      "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
+      "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html",
+      "published": 1797730507.0,
+      "region": "Global",
+      "official": false,
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html"
+        },
+        {
+          "name": "ET Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms"
+        }
+      ],
+      "score": 2,
+      "summary": "Cow Group reportedly sought an equity investment of ₹3,000 crore from the Union government, over and above its proposed €3 billion ($3.20 billion or ₹29,565.52 crore) acquisition and revival plan for financially distressed airline SpiceJet.",
+      "category": "Other news",
+      "reason": "Key market catalyst driving market liquidity and session volatility.",
+      "matched": [],
+      "tier": "More",
+      "related": [
+        {
+          "title": "BSE overhauls transaction and MPS charges from January 2027. All you need to know",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
+          "source": "ET Markets",
+          "published": 1797583814.0
+        }
+      ],
+      "cluster_count": 2,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
       "id": "00d5c1784f4bce6c",
       "title": "Battery Smart files DRHP with SEBI for ₹1,650-crore IPO",
       "url": "https://www.cnbctv18.com/market/battery-smart-files-drhp-with-sebi-for-%25e2%2582%25b91650-crore-ipo-20057469.htm",
@@ -2206,36 +2198,6 @@
         "Equities"
       ],
       "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
-      "id": "f185dbee167bc1de",
-      "title": "Indian Oil refuels Air India’s London-bound flight using sustainable aviation fuel: Here’s how it's different from ATF",
-      "url": "https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html",
-      "published": 1797661818.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html"
-        }
-      ],
-      "score": 4,
-      "summary": "Air India operated its first international commercial flight using India-made Sustainable Aviation Fuel (SAF), produced at Indian Oil's Panipat refinery. The development comes as India sets SAF blending targets and looks to expand domestic production.",
-      "category": "Energy & geopolitics",
-      "reason": "Energy costs and disruption can affect Indian inflation, import costs and exposed sectors.",
-      "matched": [
-        "Energy & geopolitics"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Commodities"
-      ],
-      "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
       "impact_chain": null,
       "companies": []
     },
@@ -3195,36 +3157,6 @@
       "companies": []
     },
     {
-      "id": "5c1f1876b34c8d2c",
-      "title": "Government to act on delayed sugar imports",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/government-to-act-on-delayed-sugar-imports/articleshow/136709455.cms",
-      "published": 1797190841.0,
-      "region": "India",
-      "official": false,
-      "sources": [
-        {
-          "name": "ET Economy",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/government-to-act-on-delayed-sugar-imports/articleshow/136709455.cms"
-        }
-      ],
-      "score": 4,
-      "summary": "The government is concerned about the slow pace of imports as it seeks to boost domestic supplies and keep prices in check. In August, the government allowed the import of 1 million tonnes of raw sugar at zero duty under the TRQ regime.",
-      "category": "Economic data",
-      "reason": "Compare the release with expectations; the surprise can affect rates and risk appetite.",
-      "matched": [
-        "Economic data"
-      ],
-      "tier": "Watch",
-      "related": [],
-      "cluster_count": 1,
-      "impact_assets": [
-        "Equities"
-      ],
-      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-      "impact_chain": null,
-      "companies": []
-    },
-    {
       "id": "c45ad558439185e0",
       "title": "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
       "url": "https://www.livemint.com/market/stock-market-news/ashish-kacholia-kamath-brothers-radhika-merchant-get-stakes-in-paint-stock-shares-rally-173-in-year-do-you-own-it-11797694451079.html",
@@ -3769,6 +3701,36 @@
       "companies": []
     },
     {
+      "id": "1b9dc65acdaef9df",
+      "title": "Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
+      "published": 1797560340.0,
+      "region": "India",
+      "official": false,
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+        }
+      ],
+      "score": 3,
+      "summary": "Sensex Today | Stock Market Highlights, Friday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.57 per cent and 0.83 per cent, respectively",
+      "category": "Market flows",
+      "reason": "Flows, currency and yields provide context for Indian equity risk appetite.",
+      "matched": [
+        "Market flows"
+      ],
+      "tier": "Watch",
+      "related": [],
+      "cluster_count": 1,
+      "impact_assets": [
+        "Equities"
+      ],
+      "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+      "impact_chain": null,
+      "companies": []
+    },
+    {
       "id": "a16146e78375e5ba",
       "title": "Stock Market Highlights: Sensex tumbles 700 pts from 3.30 level; Nifty slips over 250 pts",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-pv-adani-enterprises-share-price-18-december-2026/liveblog/136837045.cms",
@@ -4101,7 +4063,7 @@
       "url": "https://www.livemint.com/rss/markets",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.042303+00:00",
+      "checked": "2026-12-20T20:04:45.087253+00:00",
       "status": "ok",
       "count": 35
     },
@@ -4110,7 +4072,7 @@
       "url": "https://www.livemint.com/rss/companies",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.042578+00:00",
+      "checked": "2026-12-20T20:04:45.087523+00:00",
       "status": "ok",
       "count": 34
     },
@@ -4119,7 +4081,7 @@
       "url": "https://www.sebi.gov.in/sebirss.xml",
       "region": "India",
       "official": true,
-      "checked": "2026-12-20T16:11:51.042789+00:00",
+      "checked": "2026-12-20T20:04:45.087757+00:00",
       "status": "ok",
       "count": 30
     },
@@ -4128,7 +4090,7 @@
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
       "region": "Global",
       "official": true,
-      "checked": "2026-12-20T16:11:51.042913+00:00",
+      "checked": "2026-12-20T20:04:45.088401+00:00",
       "status": "ok",
       "count": 0
     },
@@ -4137,7 +4099,7 @@
       "url": "https://www.bls.gov/feed/bls_latest.rss",
       "region": "Global",
       "official": true,
-      "checked": "2026-12-20T16:11:51.043109+00:00",
+      "checked": "2026-12-20T20:04:45.088540+00:00",
       "status": "ok",
       "count": 1
     },
@@ -4146,7 +4108,7 @@
       "url": "https://www.investing.com/rss/news.rss",
       "region": "Global",
       "official": false,
-      "checked": "2026-12-20T16:11:51.223505+00:00",
+      "checked": "2026-12-20T20:04:45.266478+00:00",
       "status": "ok",
       "count": 10
     },
@@ -4155,7 +4117,7 @@
       "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "region": "Global",
       "official": false,
-      "checked": "2026-12-20T16:11:51.301138+00:00",
+      "checked": "2026-12-20T20:04:45.288307+00:00",
       "status": "ok",
       "count": 30
     },
@@ -4164,16 +4126,16 @@
       "url": "https://pulse.zerodha.com/feed.php",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.302949+00:00",
+      "checked": "2026-12-20T20:04:45.290023+00:00",
       "status": "ok",
-      "count": 17
+      "count": 18
     },
     {
       "name": "ET Markets",
       "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.324241+00:00",
+      "checked": "2026-12-20T20:04:45.301675+00:00",
       "status": "ok",
       "count": 50
     },
@@ -4182,16 +4144,16 @@
       "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.341022+00:00",
+      "checked": "2026-12-20T20:04:45.369034+00:00",
       "status": "ok",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Business Standard",
       "url": "https://www.business-standard.com/rss/markets-106.rss",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.426932+00:00",
+      "checked": "2026-12-20T20:04:45.401367+00:00",
       "status": "ok",
       "count": 35
     },
@@ -4200,7 +4162,7 @@
       "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.437635+00:00",
+      "checked": "2026-12-20T20:04:45.426150+00:00",
       "status": "ok",
       "count": 79
     },
@@ -4209,7 +4171,7 @@
       "url": "https://feeds.feedburner.com/ndtvprofit-latest",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.548233+00:00",
+      "checked": "2026-12-20T20:04:45.497459+00:00",
       "status": "ok",
       "count": 14
     },
@@ -4218,21 +4180,21 @@
       "url": "https://economictimes.indiatimes.com/markets/stocks/recos/rssfeeds/2143429.cms",
       "region": "India",
       "official": false,
-      "checked": "2026-12-20T16:11:51.555598+00:00",
+      "checked": "2026-12-20T20:04:45.506158+00:00",
       "status": "ok",
       "count": 8
     }
   ],
   "refreshing": false,
   "calendar": {
-    "checked": 1797783140.4872293,
+    "checked": 1797797113.9023006,
     "status": "ok"
   },
   "premarket": {
-    "updated": "2026-12-20T16:12:22.752072+00:00",
+    "updated": "2026-12-20T20:05:16.249137+00:00",
     "schema_version": 2,
     "is_live": false,
-    "quote_updated": "2026-12-20T16:12:22.751691+00:00",
+    "quote_updated": "2026-12-20T20:05:16.248703+00:00",
     "quote_date": "2026-12-18",
     "quote_source": "yfinance",
     "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -4249,7 +4211,7 @@
       "trend": "DII Selling / FII Absorbing",
       "source": "https://www.nseindia.com/api/fiidiiTradeReact",
       "verified": true,
-      "updated": "2026-12-20T16:12:24.708742+00:00"
+      "updated": "2026-12-20T20:05:18.050456+00:00"
     },
     "vix": {
       "price": "13.39",
@@ -4299,12 +4261,12 @@
       "key": "USDINR",
       "quote_date": "2026-12-20",
       "label": "INR / USD",
-      "price": "92.31",
-      "price_raw": 92.31,
+      "price": "92.29",
+      "price_raw": 92.295,
       "prev_close": 92.283,
       "prev_close_fmt": "92.28",
-      "change": 0.027,
-      "change_pct": 0.03,
+      "change": 0.012,
+      "change_pct": 0.01,
       "direction": "up",
       "unit": "",
       "range_52w": {
@@ -4312,8 +4274,8 @@
         "high": 97.05,
         "low_fmt": "85.86",
         "high_fmt": "97.05",
-        "pos_pct": 57.6,
-        "pct_from_high": -4.89
+        "pos_pct": 57.5,
+        "pct_from_high": -4.9
       }
     },
     "pivots": {
@@ -4532,9 +4494,18 @@
           "source": ""
         },
         {
-          "title": "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
-          "url": "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
-          "companies": [],
+          "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+          "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
+          "companies": [
+            {
+              "name": "Tech Mahindra",
+              "symbol": "tech mahindra"
+            },
+            {
+              "name": "Wipro",
+              "symbol": "wipro"
+            }
+          ],
           "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
           "source": ""
         }

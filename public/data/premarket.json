@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T16:12:22.752072+00:00",
+  "updated": "2026-12-20T20:05:16.249137+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-20T16:12:22.751691+00:00",
+  "quote_updated": "2026-12-20T20:05:16.248703+00:00",
   "quote_date": "2026-12-18",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-20T16:12:24.708742+00:00"
+    "updated": "2026-12-20T20:05:18.050456+00:00"
   },
   "vix": {
     "price": "13.39",
@@ -69,12 +69,12 @@
     "key": "USDINR",
     "quote_date": "2026-12-20",
     "label": "INR / USD",
-    "price": "92.31",
-    "price_raw": 92.31,
+    "price": "92.29",
+    "price_raw": 92.295,
     "prev_close": 92.283,
     "prev_close_fmt": "92.28",
-    "change": 0.027,
-    "change_pct": 0.03,
+    "change": 0.012,
+    "change_pct": 0.01,
     "direction": "up",
     "unit": "",
     "range_52w": {
@@ -82,8 +82,8 @@
       "high": 97.05,
       "low_fmt": "85.86",
       "high_fmt": "97.05",
-      "pos_pct": 57.6,
-      "pct_from_high": -4.89
+      "pos_pct": 57.5,
+      "pct_from_high": -4.9
     }
   },
   "pivots": {
@@ -302,9 +302,18 @@
         "source": ""
       },
       {
-        "title": "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
-        "url": "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
-        "companies": [],
+        "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+        "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
+        "companies": [
+          {
+            "name": "Tech Mahindra",
+            "symbol": "tech mahindra"
+          },
+          {
+            "name": "Wipro",
+            "symbol": "wipro"
+          }
+        ],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       }
