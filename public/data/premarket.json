@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T20:05:16.249137+00:00",
+  "updated": "2026-12-20T23:31:29.755209+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-20T20:05:16.248703+00:00",
+  "quote_updated": "2026-12-20T23:31:29.754672+00:00",
   "quote_date": "2026-12-18",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-20T20:05:18.050456+00:00"
+    "updated": "2026-12-20T23:31:32.465142+00:00"
   },
   "vix": {
     "price": "13.39",
@@ -46,14 +46,14 @@
   },
   "brent": {
     "key": "BRENT",
-    "quote_date": "2026-12-18",
+    "quote_date": "2026-12-20",
     "label": "Brent Crude",
-    "price": "87.80",
-    "price_raw": 87.8,
-    "prev_close": 87.45,
-    "prev_close_fmt": "87.45",
-    "change": 0.35,
-    "change_pct": 0.4,
+    "price": "88.17",
+    "price_raw": 88.17,
+    "prev_close": 87.8,
+    "prev_close_fmt": "87.80",
+    "change": 0.37,
+    "change_pct": 0.42,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.45",
       "high_fmt": "126.10",
-      "pos_pct": 42.5,
-      "pct_from_high": -30.37
+      "pos_pct": 43.1,
+      "pct_from_high": -30.08
     }
   },
   "usdinr": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 87.80 USD/bbl (+0.40%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 88.17 USD/bbl (+0.42%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -171,14 +171,14 @@
     "commodities": {
       "brent": {
         "key": "BRENT",
-        "quote_date": "2026-12-18",
+        "quote_date": "2026-12-20",
         "label": "Brent Crude",
-        "price": "87.80",
-        "price_raw": 87.8,
-        "prev_close": 87.45,
-        "prev_close_fmt": "87.45",
-        "change": 0.35,
-        "change_pct": 0.4,
+        "price": "88.17",
+        "price_raw": 88.17,
+        "prev_close": 87.8,
+        "prev_close_fmt": "87.80",
+        "change": 0.37,
+        "change_pct": 0.42,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.45",
           "high_fmt": "126.10",
-          "pos_pct": 42.5,
-          "pct_from_high": -30.37
+          "pos_pct": 43.1,
+          "pct_from_high": -30.08
         }
       },
       "wti": {
         "key": "WTI",
-        "quote_date": "2026-12-18",
+        "quote_date": "2026-12-20",
         "label": "WTI Crude",
-        "price": "80.69",
-        "price_raw": 80.69,
-        "prev_close": 80.57,
-        "prev_close_fmt": "80.57",
-        "change": 0.12,
-        "change_pct": 0.15,
+        "price": "81.07",
+        "price_raw": 81.07,
+        "prev_close": 80.69,
+        "prev_close_fmt": "80.69",
+        "change": 0.38,
+        "change_pct": 0.47,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,20 +207,20 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 39.1,
-          "pct_from_high": -32.47
+          "pos_pct": 39.7,
+          "pct_from_high": -32.15
         }
       },
       "natgas": {
         "key": "NATGAS",
-        "quote_date": "2026-12-18",
+        "quote_date": "2026-12-20",
         "label": "Natural Gas",
-        "price": "3.57",
-        "price_raw": 3.571,
-        "prev_close": 3.612,
-        "prev_close_fmt": "3.61",
-        "change": -0.041,
-        "change_pct": -1.14,
+        "price": "3.52",
+        "price_raw": 3.516,
+        "prev_close": 3.571,
+        "prev_close_fmt": "3.57",
+        "change": -0.055,
+        "change_pct": -1.54,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,41 +228,41 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 20.4,
-          "pct_from_high": -54.38
+          "pos_pct": 19.3,
+          "pct_from_high": -55.08
         }
       },
       "gold": {
         "key": "GOLD",
-        "quote_date": "2026-12-18",
+        "quote_date": "2026-12-20",
         "label": "Gold",
-        "price": "3,677.90",
-        "price_raw": 3677.8999,
-        "prev_close": 3690.8,
-        "prev_close_fmt": "3,690.80",
-        "change": -12.9001,
-        "change_pct": -0.35,
-        "direction": "down",
+        "price": "3,683.40",
+        "price_raw": 3683.3999,
+        "prev_close": 3677.8999,
+        "prev_close_fmt": "3,677.90",
+        "change": 5.5,
+        "change_pct": 0.15,
+        "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
           "low": 3425.2,
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 11.7,
-          "pct_from_high": -34.16
+          "pos_pct": 11.9,
+          "pct_from_high": -34.06
         }
       },
       "silver": {
         "key": "SILVER",
-        "quote_date": "2026-12-18",
+        "quote_date": "2026-12-20",
         "label": "Silver",
-        "price": "43.14",
-        "price_raw": 43.139,
-        "prev_close": 42.885,
-        "prev_close_fmt": "42.88",
-        "change": 0.254,
-        "change_pct": 0.59,
+        "price": "43.46",
+        "price_raw": 43.46,
+        "prev_close": 43.139,
+        "prev_close_fmt": "43.14",
+        "change": 0.321,
+        "change_pct": 0.74,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,8 +270,8 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 3.8,
-          "pct_from_high": -64.44
+          "pos_pct": 4.2,
+          "pct_from_high": -64.17
         }
       },
       "catalyst": {
@@ -290,18 +290,6 @@
         "source": ""
       },
       {
-        "title": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini",
-        "url": "https://www.livemint.com/market/stock-market-news/alphabet-stock-to-rally-82-in-2027-how-googles-ai-chips-can-unlock-new-revenue-stream-beyond-search-cloud-and-gemini-11797738581543.html",
-        "companies": [
-          {
-            "name": "Google",
-            "symbol": "google"
-          }
-        ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
         "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
         "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
         "companies": [
@@ -312,6 +300,18 @@
           {
             "name": "Wipro",
             "symbol": "wipro"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini",
+        "url": "https://www.livemint.com/market/stock-market-news/alphabet-stock-to-rally-82-in-2027-how-googles-ai-chips-can-unlock-new-revenue-stream-beyond-search-cloud-and-gemini-11797738581543.html",
+        "companies": [
+          {
+            "name": "Google",
+            "symbol": "google"
           }
         ],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
@@ -337,9 +337,9 @@
         }
       },
       "catalyst": {
-        "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week",
-        "url": "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html",
-        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
+        "title": "ANALYSIS-Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+        "url": "https://www.livemint.com/companies/analysisnike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-11797807710363.html",
+        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     }
