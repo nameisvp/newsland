@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T23:31:29.755209+00:00",
+  "updated": "2026-12-21T02:33:10.473011+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-20T23:31:29.754672+00:00",
+  "quote_updated": "2026-12-21T02:33:10.472478+00:00",
   "quote_date": "2026-12-18",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-20T23:31:32.465142+00:00"
+    "updated": "2026-12-21T02:33:12.399992+00:00"
   },
   "vix": {
     "price": "13.39",
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-20",
     "label": "Brent Crude",
-    "price": "88.17",
-    "price_raw": 88.17,
+    "price": "88.44",
+    "price_raw": 88.44,
     "prev_close": 87.8,
     "prev_close_fmt": "87.80",
-    "change": 0.37,
-    "change_pct": 0.42,
+    "change": 0.64,
+    "change_pct": 0.73,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,20 +61,20 @@
       "high": 126.1,
       "low_fmt": "59.45",
       "high_fmt": "126.10",
-      "pos_pct": 43.1,
-      "pct_from_high": -30.08
+      "pos_pct": 43.5,
+      "pct_from_high": -29.87
     }
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-20",
+    "quote_date": "2026-12-21",
     "label": "INR / USD",
     "price": "92.29",
     "price_raw": 92.295,
-    "prev_close": 92.283,
-    "prev_close_fmt": "92.28",
-    "change": 0.012,
-    "change_pct": 0.01,
+    "prev_close": 92.295,
+    "prev_close_fmt": "92.29",
+    "change": 0.0,
+    "change_pct": 0.0,
     "direction": "up",
     "unit": "",
     "range_52w": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 88.17 USD/bbl (+0.42%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 88.44 USD/bbl (+0.73%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,12 +173,12 @@
         "key": "BRENT",
         "quote_date": "2026-12-20",
         "label": "Brent Crude",
-        "price": "88.17",
-        "price_raw": 88.17,
+        "price": "88.44",
+        "price_raw": 88.44,
         "prev_close": 87.8,
         "prev_close_fmt": "87.80",
-        "change": 0.37,
-        "change_pct": 0.42,
+        "change": 0.64,
+        "change_pct": 0.73,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.45",
           "high_fmt": "126.10",
-          "pos_pct": 43.1,
-          "pct_from_high": -30.08
+          "pos_pct": 43.5,
+          "pct_from_high": -29.87
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-20",
         "label": "WTI Crude",
-        "price": "81.07",
-        "price_raw": 81.07,
+        "price": "81.42",
+        "price_raw": 81.42,
         "prev_close": 80.69,
         "prev_close_fmt": "80.69",
-        "change": 0.38,
-        "change_pct": 0.47,
+        "change": 0.73,
+        "change_pct": 0.9,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,20 +207,20 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 39.7,
-          "pct_from_high": -32.15
+          "pos_pct": 40.3,
+          "pct_from_high": -31.85
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-20",
         "label": "Natural Gas",
-        "price": "3.52",
-        "price_raw": 3.516,
+        "price": "3.51",
+        "price_raw": 3.51,
         "prev_close": 3.571,
         "prev_close_fmt": "3.57",
-        "change": -0.055,
-        "change_pct": -1.54,
+        "change": -0.061,
+        "change_pct": -1.71,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,41 +228,41 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 19.3,
-          "pct_from_high": -55.08
+          "pos_pct": 19.2,
+          "pct_from_high": -55.16
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-20",
         "label": "Gold",
-        "price": "3,683.40",
-        "price_raw": 3683.3999,
+        "price": "3,677.60",
+        "price_raw": 3677.6001,
         "prev_close": 3677.8999,
         "prev_close_fmt": "3,677.90",
-        "change": 5.5,
-        "change_pct": 0.15,
-        "direction": "up",
+        "change": -0.2998,
+        "change_pct": -0.01,
+        "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
           "low": 3425.2,
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 11.9,
-          "pct_from_high": -34.06
+          "pos_pct": 11.7,
+          "pct_from_high": -34.17
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-20",
         "label": "Silver",
-        "price": "43.46",
-        "price_raw": 43.46,
+        "price": "43.37",
+        "price_raw": 43.37,
         "prev_close": 43.139,
         "prev_close_fmt": "43.14",
-        "change": 0.321,
-        "change_pct": 0.74,
+        "change": 0.231,
+        "change_pct": 0.54,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,38 +270,29 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 4.2,
-          "pct_from_high": -64.17
+          "pos_pct": 4.1,
+          "pct_from_high": -64.25
         }
       },
       "catalyst": {
-        "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week",
-        "url": "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html",
-        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
+        "title": "Gold rises as markets await US inflation data for Fed rate clues",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "Patanjali Foods shares in focus after buyback setback - Why ₹965-crore share repurchase hit roadblock? What's next?",
-        "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-after-buyback-setback-why-rs-965-crore-share-repurchase-hit-roadblock-whats-next-11797767557758.html",
+        "title": "Patanjali Foods Buyback: Board To Review Rs 965 Crore Share Repurchase Terms On Jan. 4",
+        "url": "https://www.ndtvprofit.com/markets/patanjali-foods-buyback-board-to-review-rs-965-crore-share-repurchase-terms-on-jan-4-12492035#publisher=newsstand",
         "companies": [],
         "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       },
       {
-        "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
-        "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
-        "companies": [
-          {
-            "name": "Tech Mahindra",
-            "symbol": "tech mahindra"
-          },
-          {
-            "name": "Wipro",
-            "symbol": "wipro"
-          }
-        ],
+        "title": "Dr. Reddy's Laboratories earnings at risk after USFDA CRL delays Abtacept launch, analysts warn",
+        "url": "https://www.cnbctv18.com/market/dr-reddys-laboratories-share-price-usfda-crl-abtacept-delay-earnings-risk-estimates-cut-eps-impact-20057811.htm",
+        "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
@@ -337,9 +328,9 @@
         }
       },
       "catalyst": {
-        "title": "ANALYSIS-Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-        "url": "https://www.livemint.com/companies/analysisnike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-11797807710363.html",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Gold rises as markets await US inflation data for Fed rate clues",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     }
