@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-21T09:33:50.529426+00:00",
+  "updated": "2026-12-21T19:24:25.857213+00:00",
   "calls": [
+    {
+      "id": "59b5703b2f03c5c1",
+      "title": "Two big foreign funds sell Adani Enterprises shares worth ₹6,703 crore",
+      "summary": "Goldman Sachs GQG funds offloaded 2.27% of Adani Enterprises for ₹6,703 crore on Monday, contributing to heavy foreign investor outflows. The sale sent the stock down 5% at close, while futures activity signaled bearish",
+      "url": "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html",
+      "published": 1797866797.0,
+      "published_str": "21 Dec, 08:56 PM",
+      "source": "Mint Companies",
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html"
+        }
+      ],
+      "brokerage": "Goldman Sachs",
+      "brokerages": [
+        "Goldman Sachs"
+      ],
+      "action": "SELL",
+      "action_label": "Sell ▼",
+      "sentiment": "bearish",
+      "target": null,
+      "stock": "Adani Enterprises",
+      "symbol": "ADANIENT.NS",
+      "market": "India"
+    },
+    {
+      "id": "12e3e33193fe58b2",
+      "title": "Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?",
+      "summary": "Motilal Oswal initiated coverage of Azad Engineering with a Buy rating and a ₹3,600 target price, implying 38% upside. It cited the company’s strong order book, capacity expansion, and growth opportunities in aerospace a",
+      "url": "https://www.livemint.com/market/stock-market-news/motilal-oswal-initiates-buy-on-this-multibagger-stock-after-74-rally-in-2026-sees-another-25-upside-time-to-buy-11797848131460.html",
+      "published": 1797849409.0,
+      "published_str": "21 Dec, 04:06 PM",
+      "source": "Mint Markets",
+      "sources": [
+        {
+          "name": "Mint Markets",
+          "url": "https://www.livemint.com/market/stock-market-news/motilal-oswal-initiates-buy-on-this-multibagger-stock-after-74-rally-in-2026-sees-another-25-upside-time-to-buy-11797848131460.html"
+        }
+      ],
+      "brokerage": "Motilal Oswal",
+      "brokerages": [
+        "Motilal Oswal"
+      ],
+      "action": "BUY",
+      "action_label": "Buy ▲",
+      "sentiment": "bullish",
+      "target": "25% Upside",
+      "stock": "Multi / Sector",
+      "symbol": null,
+      "market": "India"
+    },
     {
       "id": "6c180cf18e687cda",
       "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
@@ -9359,11 +9411,11 @@
     }
   ],
   "stats": {
-    "total": 349,
-    "bullish": 264,
-    "bearish": 38,
+    "total": 351,
+    "bullish": 265,
+    "bearish": 39,
     "neutral": 47,
-    "india": 333,
+    "india": 335,
     "us": 16,
     "top_brokerages": [
       {
@@ -9372,19 +9424,19 @@
       },
       {
         "name": "Motilal Oswal",
-        "count": 41
+        "count": 42
       },
       {
         "name": "Jefferies",
         "count": 32
       },
       {
-        "name": "ICICI Securities",
+        "name": "Goldman Sachs",
         "count": 22
       },
       {
-        "name": "Goldman Sachs",
-        "count": 21
+        "name": "ICICI Securities",
+        "count": 22
       },
       {
         "name": "Morgan Stanley",
