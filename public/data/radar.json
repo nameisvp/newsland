@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-21T19:24:25.857213+00:00",
+  "updated": "2026-12-22T01:47:41.129812+00:00",
   "calls": [
+    {
+      "id": "14ae0dd4498ca7c6",
+      "title": "Dow Jones rallies 2,000 points in four-day rally; Morgan Stanley says 'very bullish' on US stocks",
+      "summary": "Morgan Stanley has a target of 8,750 on the S&P 500 for the end of 2027, which implies a 20% upside from current levels, and is well above the average target projection of 8,250.",
+      "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-us-market-rally-tech-stocks-alphabet-meta-nvidia-anthropic-morgan-stanley-target-bullish-20058506.htm",
+      "published": 1797895808.0,
+      "published_str": "22 Dec, 05:00 AM",
+      "source": "CNBC-TV18",
+      "sources": [
+        {
+          "name": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-us-market-rally-tech-stocks-alphabet-meta-nvidia-anthropic-morgan-stanley-target-bullish-20058506.htm"
+        }
+      ],
+      "brokerage": "Morgan Stanley",
+      "brokerages": [
+        "Morgan Stanley"
+      ],
+      "action": "BUY",
+      "action_label": "Buy ▲",
+      "sentiment": "bullish",
+      "target": "20% Upside",
+      "stock": "Multi / Sector",
+      "symbol": null,
+      "market": "US"
+    },
+    {
+      "id": "2a9e3d01d2a4f53b",
+      "title": "Six Stocks To Buy Today, Dec 22: Titan, BEL, Azad Engineering, And More",
+      "summary": "Six Stocks To Buy Today, Dec 22: Titan Company, Avanti Feeds, Bharat Electronic Ltd., KFin Technologies Ltd, Engineers India, and Azad Engineers feature on the buy list for Tuesday.",
+      "url": "https://www.ndtvprofit.com/markets/six-stocks-to-buy-today-dec-22-titan-bel-azad-engineering-and-more-12496368#publisher=newsstand",
+      "published": 1797895806.0,
+      "published_str": "22 Dec, 05:00 AM",
+      "source": "NDTV Profit",
+      "sources": [
+        {
+          "name": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/markets/six-stocks-to-buy-today-dec-22-titan-bel-azad-engineering-and-more-12496368#publisher=newsstand"
+        }
+      ],
+      "brokerage": "Street Consensus",
+      "brokerages": [
+        "Street Consensus"
+      ],
+      "action": "BUY",
+      "action_label": "Buy ▲",
+      "sentiment": "bullish",
+      "target": null,
+      "stock": "Titan Company",
+      "symbol": "TITAN.NS",
+      "market": "India"
+    },
     {
       "id": "59b5703b2f03c5c1",
       "title": "Two big foreign funds sell Adani Enterprises shares worth ₹6,703 crore",
@@ -9411,16 +9463,16 @@
     }
   ],
   "stats": {
-    "total": 351,
-    "bullish": 265,
+    "total": 353,
+    "bullish": 267,
     "bearish": 39,
     "neutral": 47,
-    "india": 335,
-    "us": 16,
+    "india": 336,
+    "us": 17,
     "top_brokerages": [
       {
         "name": "Street Consensus",
-        "count": 84
+        "count": 85
       },
       {
         "name": "Motilal Oswal",
@@ -9440,7 +9492,7 @@
       },
       {
         "name": "Morgan Stanley",
-        "count": 18
+        "count": 19
       },
       {
         "name": "Nomura",
