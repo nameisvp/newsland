@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T21:06:46.794811+00:00",
+  "updated": "2026-12-23T01:23:26.923685+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-22T21:06:46.794374+00:00",
+  "quote_updated": "2026-12-23T01:23:26.923228+00:00",
   "quote_date": "2026-12-21",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -10,7 +10,7 @@
   "live_nifty_price": "25,465",
   "live_pts": -88,
   "live_pct": -0.35,
-  "nifty_prev_close": "25,554",
+  "nifty_prev_close": "25,553",
   "fii_dii": {
     "date": "22 Dec 2026 (Prev Close)",
     "fii_net_cr": -2534.31,
@@ -19,7 +19,7 @@
     "trend": "FII Selling / DII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-22T21:06:50.428860+00:00"
+    "updated": "2026-12-23T01:23:30.236899+00:00"
   },
   "vix": {
     "price": "13.38",
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-22",
     "label": "Brent Crude",
-    "price": "91.41",
-    "price_raw": 91.41,
+    "price": "91.12",
+    "price_raw": 91.12,
     "prev_close": 88.4,
     "prev_close_fmt": "88.40",
-    "change": 3.01,
-    "change_pct": 3.4,
+    "change": 2.72,
+    "change_pct": 3.08,
     "direction": "up",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.45",
       "high_fmt": "126.10",
-      "pos_pct": 48.0,
-      "pct_from_high": -27.51
+      "pos_pct": 47.5,
+      "pct_from_high": -27.74
     }
   },
   "usdinr": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 91.41 USD/bbl (+3.40%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 91.12 USD/bbl (+3.08%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,12 +173,12 @@
         "key": "BRENT",
         "quote_date": "2026-12-22",
         "label": "Brent Crude",
-        "price": "91.41",
-        "price_raw": 91.41,
+        "price": "91.12",
+        "price_raw": 91.12,
         "prev_close": 88.4,
         "prev_close_fmt": "88.40",
-        "change": 3.01,
-        "change_pct": 3.4,
+        "change": 2.72,
+        "change_pct": 3.08,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.45",
           "high_fmt": "126.10",
-          "pos_pct": 48.0,
-          "pct_from_high": -27.51
+          "pos_pct": 47.5,
+          "pct_from_high": -27.74
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-22",
         "label": "WTI Crude",
-        "price": "84.48",
-        "price_raw": 84.48,
+        "price": "84.21",
+        "price_raw": 84.21,
         "prev_close": 81.49,
         "prev_close_fmt": "81.49",
-        "change": 2.99,
-        "change_pct": 3.67,
+        "change": 2.72,
+        "change_pct": 3.34,
         "direction": "up",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,62 +207,62 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 45.1,
-          "pct_from_high": -29.29
+          "pos_pct": 44.6,
+          "pct_from_high": -29.52
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-22",
         "label": "Natural Gas",
-        "price": "3.57",
-        "price_raw": 3.569,
+        "price": "3.48",
+        "price_raw": 3.485,
         "prev_close": 3.499,
         "prev_close_fmt": "3.50",
-        "change": 0.07,
-        "change_pct": 2.0,
-        "direction": "up",
+        "change": -0.014,
+        "change_pct": -0.4,
+        "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
           "low": 2.48,
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 20.3,
-          "pct_from_high": -54.4
+          "pos_pct": 18.7,
+          "pct_from_high": -55.47
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-22",
         "label": "Gold",
-        "price": "3,615.70",
-        "price_raw": 3615.7,
+        "price": "3,612.60",
+        "price_raw": 3612.6001,
         "prev_close": 3613.0,
         "prev_close_fmt": "3,613.00",
-        "change": 2.7,
-        "change_pct": 0.07,
-        "direction": "up",
+        "change": -0.3999,
+        "change_pct": -0.01,
+        "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
           "low": 3425.2,
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 8.8,
-          "pct_from_high": -35.27
+          "pos_pct": 8.7,
+          "pct_from_high": -35.33
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-22",
         "label": "Silver",
-        "price": "41.60",
-        "price_raw": 41.605,
+        "price": "41.62",
+        "price_raw": 41.625,
         "prev_close": 41.74,
         "prev_close_fmt": "41.74",
-        "change": -0.135,
-        "change_pct": -0.32,
+        "change": -0.115,
+        "change_pct": -0.28,
         "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
@@ -271,12 +271,12 @@
           "low_fmt": "40.05",
           "high_fmt": "121.30",
           "pos_pct": 1.9,
-          "pct_from_high": -65.7
+          "pct_from_high": -65.68
         }
       },
       "catalyst": {
-        "title": "Crude oil imports fall 6.2%, but import bill surges 54%",
-        "url": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece",
+        "title": "Brent near $94; Oil holds firm as West Asia shipping attacks raise supply fears",
+        "url": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-west-asia-us-iran-war-strait-of-hormuz-trump-shipping-attacks-supply-concerns-20059202.htm",
         "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
@@ -295,13 +295,6 @@
         "source": ""
       },
       {
-        "title": "Can Fin Homes Dividend 2026: Canara Bank-backed company declares ₹8.50 interim payout; check record date",
-        "url": "https://www.cnbctv18.com/market/stocks/can-fin-homes-canara-bank-dividend-2026-rs-850-record-date-20059118.htm",
-        "companies": [],
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
-        "source": ""
-      },
-      {
         "title": "Wait for IIFL Finance Q3 results; HAL, CDMO stocks remain preferred bets: Mayuresh Joshi",
         "url": "https://www.cnbctv18.com/market/iifl-finance-q3-hal-cdmo-pharma-preferred-bets-mayuresh-joshi-marketsmith-india-cybersecurity-radico-khaitan-gold-financing-alcobev-stocks-market-analysts-alpha-article-20058576.htm",
         "companies": [
@@ -312,6 +305,18 @@
           {
             "name": "HAL",
             "symbol": "hal"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major",
+        "url": "https://www.livemint.com/market/hcl-tech-q3-results-dividend-2026-announcement-news-check-earnings-schedule-share-price-history-yield-for-it-major-11797925723015.html",
+        "companies": [
+          {
+            "name": "HCL Tech",
+            "symbol": "hcl tech"
           }
         ],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
@@ -337,8 +342,8 @@
         }
       },
       "catalyst": {
-        "title": "US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs",
-        "url": "https://www.cnbctv18.com/market/us-stock-market-today-nasdaq-falls-as-amd-nvidia-micron-slide-on-china-export-curbs-20059129.htm",
+        "title": "Asian Markets Today: Kospi Jumps Nearly 2%, Nikkei Slips; Wall Street's Tech Sell-Off Keeps Investors Cautious",
+        "url": "https://www.ndtvprofit.com/markets/asian-markets-today-kospi-jumps-nearly-2-percent-nikkei-slips-wall-streets-tech-sell-off-keeps-investors-cautious-wall-street-nasdaq-chip-stocks-us-in-12501661#publisher=newsstand",
         "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
