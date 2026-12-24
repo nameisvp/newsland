@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T20:52:42.120004+00:00",
+  "updated": "2026-12-24T00:59:03.907483+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-23T20:52:42.119579+00:00",
-  "quote_date": "2026-12-21",
+  "quote_updated": "2026-12-24T00:59:03.906520+00:00",
+  "quote_date": "2026-12-22",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-23T20:52:45.427057+00:00"
+    "updated": "2026-12-24T00:59:07.300456+00:00"
   },
   "vix": {
     "price": "13.07",
@@ -29,18 +29,18 @@
   },
   "overnight": {
     "SP500": {
-      "val": "7,373",
-      "pct": 0.32,
+      "val": "7,378",
+      "pct": 0.82,
       "date": "2026-12-23"
     },
     "NASDAQ": {
-      "val": "24,996",
-      "pct": -0.09,
+      "val": "25,029",
+      "pct": 1.14,
       "date": "2026-12-23"
     },
     "US10Y": {
       "val": "5.03%",
-      "pct": 0.36,
+      "pct": 0.34,
       "date": "2026-12-23"
     }
   },
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-23",
     "label": "Brent Crude",
-    "price": "88.57",
-    "price_raw": 88.57,
+    "price": "88.30",
+    "price_raw": 88.3,
     "prev_close": 90.66,
     "prev_close_fmt": "90.66",
-    "change": -2.09,
-    "change_pct": -2.31,
+    "change": -2.36,
+    "change_pct": -2.6,
     "direction": "down",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.45",
       "high_fmt": "126.10",
-      "pos_pct": 43.7,
-      "pct_from_high": -29.76
+      "pos_pct": 43.3,
+      "pct_from_high": -29.98
     }
   },
   "usdinr": {
@@ -88,35 +88,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25619,
-      "s1": 25477,
-      "r1": 25705,
-      "s2": 25391,
-      "r2": 25847,
-      "date": "2026-12-21"
+      "pivot": 25441,
+      "s1": 25272,
+      "r1": 25634,
+      "s2": 25079,
+      "r2": 25803,
+      "date": "2026-12-22"
     },
     "banknifty": {
-      "pivot": 63234,
-      "s1": 62549,
-      "r1": 63591,
-      "s2": 62192,
-      "r2": 64276,
-      "date": "2026-12-21"
+      "pivot": 62538,
+      "s1": 62023,
+      "r1": 63254,
+      "s2": 61308,
+      "r2": 63769,
+      "date": "2026-12-22"
     }
   },
   "posture": {
-    "dma50": 24563,
-    "dma50_fmt": "24,563",
-    "pct_dma50": 4.07,
+    "dma50": 24628,
+    "dma50_fmt": "24,628",
+    "pct_dma50": 3.4,
     "dma200": 24013,
     "dma200_fmt": "24,013",
-    "pct_dma200": 6.45,
+    "pct_dma200": 6.05,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -3.07,
-    "pos_52w": 80.7,
+    "pct_from_high52": -3.44,
+    "pos_52w": 78.3,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -157,28 +157,28 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 88.57 USD/bbl (-2.31%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 88.30 USD/bbl (-2.60%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 3.1% below 52W high (26,373), trading 6.5% above 200-DMA (24,013). Sector participation: 4/5 sectors in green (Top: Auto +0.95%)."
+      "desc": "Nifty is 3.4% below 52W high (26,373), trading 6.0% above 200-DMA (24,013). Sector participation: 4/5 sectors in green (Top: Auto +0.95%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,526 (+0.31% versus previous close). Latest Nifty reading is below the 25,619 pivot. Next calculated resistance above this reading: 25,705. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-3.1% from 52W peak, +6.5% vs 200-DMA). Sector breadth: 4/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,526 (+0.31% versus previous close). Latest Nifty reading is above the 25,441 pivot. Next calculated resistance above this reading: 25,634. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-3.4% from 52W peak, +6.0% vs 200-DMA). Sector breadth: 4/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": {
         "key": "BRENT",
         "quote_date": "2026-12-23",
         "label": "Brent Crude",
-        "price": "88.57",
-        "price_raw": 88.57,
+        "price": "88.30",
+        "price_raw": 88.3,
         "prev_close": 90.66,
         "prev_close_fmt": "90.66",
-        "change": -2.09,
-        "change_pct": -2.31,
+        "change": -2.36,
+        "change_pct": -2.6,
         "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.45",
           "high_fmt": "126.10",
-          "pos_pct": 43.7,
-          "pct_from_high": -29.76
+          "pos_pct": 43.3,
+          "pct_from_high": -29.98
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-23",
         "label": "WTI Crude",
-        "price": "81.46",
-        "price_raw": 81.46,
+        "price": "81.19",
+        "price_raw": 81.19,
         "prev_close": 83.81,
         "prev_close_fmt": "83.81",
-        "change": -2.35,
-        "change_pct": -2.8,
+        "change": -2.62,
+        "change_pct": -3.13,
         "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,20 +207,20 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 40.3,
-          "pct_from_high": -31.82
+          "pos_pct": 39.9,
+          "pct_from_high": -32.05
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-23",
         "label": "Natural Gas",
-        "price": "3.19",
-        "price_raw": 3.19,
+        "price": "3.18",
+        "price_raw": 3.179,
         "prev_close": 3.546,
         "prev_close_fmt": "3.55",
-        "change": -0.356,
-        "change_pct": -10.04,
+        "change": -0.367,
+        "change_pct": -10.35,
         "direction": "down",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,20 +228,20 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 13.2,
-          "pct_from_high": -59.24
+          "pos_pct": 13.0,
+          "pct_from_high": -59.38
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-23",
         "label": "Gold",
-        "price": "3,631.60",
-        "price_raw": 3631.6001,
+        "price": "3,628.90",
+        "price_raw": 3628.8999,
         "prev_close": 3597.8,
         "prev_close_fmt": "3,597.80",
-        "change": 33.8,
-        "change_pct": 0.94,
+        "change": 31.0999,
+        "change_pct": 0.86,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -249,20 +249,20 @@
           "high": 5586.2,
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
-          "pos_pct": 9.6,
-          "pct_from_high": -34.99
+          "pos_pct": 9.4,
+          "pct_from_high": -35.04
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-23",
         "label": "Silver",
-        "price": "42.06",
-        "price_raw": 42.06,
+        "price": "42.11",
+        "price_raw": 42.11,
         "prev_close": 41.115,
         "prev_close_fmt": "41.12",
-        "change": 0.945,
-        "change_pct": 2.3,
+        "change": 0.995,
+        "change_pct": 2.42,
         "direction": "up",
         "unit": "USD/oz",
         "range_52w": {
@@ -271,17 +271,24 @@
           "low_fmt": "40.05",
           "high_fmt": "121.30",
           "pos_pct": 2.5,
-          "pct_from_high": -65.33
+          "pct_from_high": -65.28
         }
       },
       "catalyst": {
-        "title": "ONGC announces two new oil, gas discoveries in Assam and Tripura",
-        "url": "https://www.thehindu.com/business/ongc-announces-two-new-oil-gas-discoveries-in-assam-and-tripura/article71850157.ece",
-        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+        "title": "Investing in gold, silver ETFs? SEBI approves new rues for physical storage",
+        "url": "https://www.cnbctv18.com/personal-finance/investing-in-gold-silver-etfs-sebi-approves-new-rues-for-physical-storage-20059429.htm",
+        "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
         "source": ""
       }
     },
     "earnings": [
+      {
+        "title": "Encompass Design India PAT jumps 83% to ₹9.3 crore in H1 FY27 as consumer brands drive earnings",
+        "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
       {
         "title": "TCS to announce Q3 results on January 12, 2027; board to consider third interim dividend",
         "url": "https://www.cnbctv18.com/market/stocks/tcs-to-announce-q3-results-on-january-12-2027-board-to-consider-third-interim-dividend-20059705.htm",
@@ -291,13 +298,6 @@
             "symbol": "tcs"
           }
         ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Encompass Design India PAT jumps 83% to ₹9.3 crore in H1 FY27 as consumer brands drive earnings",
-        "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
-        "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
@@ -317,25 +317,25 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,373",
-          "pct": 0.32,
+          "val": "7,378",
+          "pct": 0.82,
           "date": "2026-12-23"
         },
         "NASDAQ": {
-          "val": "24,996",
-          "pct": -0.09,
+          "val": "25,029",
+          "pct": 1.14,
           "date": "2026-12-23"
         },
         "US10Y": {
           "val": "5.03%",
-          "pct": 0.36,
+          "pct": 0.34,
           "date": "2026-12-23"
         }
       },
       "catalyst": {
-        "title": "US Treasury yields advance as inflation data keeps hike bets intact",
-        "url": "https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html",
-        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
+        "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+        "url": "https://www.livemint.com/market/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts-11798058818579.html",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     }
