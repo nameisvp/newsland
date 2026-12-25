@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T20:39:08.806521+00:00",
+  "updated": "2026-12-25T00:55:48.477642+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-24T20:39:08.806028+00:00",
+  "quote_updated": "2026-12-25T00:55:48.477136+00:00",
   "quote_date": "2026-12-23",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII Selling / DII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-24T20:39:11.766126+00:00"
+    "updated": "2026-12-25T00:55:50.470568+00:00"
   },
   "vix": {
     "price": "12.65",
@@ -67,15 +67,15 @@
   },
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-24",
+    "quote_date": "2026-12-25",
     "label": "INR / USD",
     "price": "92.83",
     "price_raw": 92.827,
-    "prev_close": 92.835,
+    "prev_close": 92.827,
     "prev_close_fmt": "92.83",
-    "change": -0.008,
-    "change_pct": -0.01,
-    "direction": "down",
+    "change": 0.0,
+    "change_pct": 0.0,
+    "direction": "up",
     "unit": "",
     "range_52w": {
       "low": 85.86,
@@ -275,18 +275,18 @@
         }
       },
       "catalyst": {
-        "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-        "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+        "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
         "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China",
-        "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
+        "title": "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
+        "url": "https://www.livemint.com/market/stock-market-news/indian-oil-corporation-dividend-2026-psu-stock-announces-interim-payout-heres-amount-record-date-history-returns-11798093424539.html",
         "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       },
       {
@@ -297,10 +297,10 @@
         "source": ""
       },
       {
-        "title": "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
-        "url": "https://www.livemint.com/market/stock-market-news/indian-oil-corporation-dividend-2026-psu-stock-announces-interim-payout-heres-amount-record-date-history-returns-11798093424539.html",
+        "title": "A 10 percentage point tax cut could unlock Rs 60,000 crore in government revenue",
+        "url": "https://economictimes.indiatimes.com/news/economy/finance/a-10-percentage-point-tax-cut-could-unlock-rs-60000-crore-in-government-revenue/articleshow/137011236.cms",
         "companies": [],
-        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       }
     ],
@@ -323,9 +323,9 @@
         }
       },
       "catalyst": {
-        "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-        "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+        "url": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
         "source": ""
       }
     }

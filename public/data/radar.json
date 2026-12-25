@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-24T20:39:11.928972+00:00",
+  "updated": "2026-12-25T00:55:50.626830+00:00",
   "calls": [
+    {
+      "id": "34218c5a3b447b3e",
+      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
+      "published": 1798150537.0,
+      "published_str": "25 Dec, 03:45 AM",
+      "source": "Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042"
+        }
+      ],
+      "brokerage": "Citi",
+      "brokerages": [
+        "Citi"
+      ],
+      "action": "TARGET_RAISE",
+      "action_label": "Target Raised ▲",
+      "sentiment": "bullish",
+      "target": "$48",
+      "stock": "Multi / Sector",
+      "symbol": null,
+      "market": "US"
+    },
     {
       "id": "eef62896fab1b6b1",
       "title": "500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
@@ -9746,12 +9772,12 @@
     }
   ],
   "stats": {
-    "total": 363,
-    "bullish": 282,
+    "total": 364,
+    "bullish": 283,
     "bearish": 36,
     "neutral": 45,
     "india": 351,
-    "us": 12,
+    "us": 13,
     "top_brokerages": [
       {
         "name": "Street Consensus",
@@ -9790,7 +9816,7 @@
         "count": 13
       },
       {
-        "name": "Anand Rathi",
+        "name": "Citi",
         "count": 12
       }
     ]
