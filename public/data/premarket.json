@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26T06:32:37.583409+00:00",
+  "updated": "2026-12-26T13:39:05.843142+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-26T06:32:37.583085+00:00",
+  "quote_updated": "2026-12-26T13:39:05.842608+00:00",
   "quote_date": "2026-12-24",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "FII Selling / DII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-26T06:32:39.571849+00:00"
+    "updated": "2026-12-26T13:39:08.164255+00:00"
   },
   "vix": {
     "price": "12.66",
@@ -275,24 +275,50 @@
         }
       },
       "catalyst": {
-        "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
-        "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
+        "url": "https://www.livemint.com/companies/news/indian-oil-companies-face-rising-debt-risks-in-fy27-as-crude-costs-lpg-losses-and-capex-pile-up-11798266552377.html",
+        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
-        "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
-        "companies": [],
-        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+        "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
+        "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html",
+        "companies": [
+          {
+            "name": "Wipro",
+            "symbol": "wipro"
+          }
+        ],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "Indo-Finnish firm takes on Instagram with 70% creator revenue share, privacy-focused, and ₹150 crore data centre plans",
-        "url": "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html",
-        "companies": [],
+        "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+        "url": "https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html",
+        "companies": [
+          {
+            "name": "Coal India",
+            "symbol": "coal india"
+          },
+          {
+            "name": "ONGC",
+            "symbol": "ongc"
+          },
+          {
+            "name": "NTPC",
+            "symbol": "ntpc"
+          },
+          {
+            "name": "TCS",
+            "symbol": "tcs"
+          },
+          {
+            "name": "ITC",
+            "symbol": "itc"
+          }
+        ],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
@@ -323,9 +349,9 @@
         }
       },
       "catalyst": {
-        "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
-        "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "India’s Wheat Sowing Slumps To Lowest Since 2017, Raising Food Inflation Fears",
+        "url": "https://www.ndtvprofit.com/economy/india-s-wheat-sowing-slumps-to-lowest-since-2017-raising-food-inflation-fears-12514990#publisher=newsstand",
+        "why_it_matters": "Key determinant of central bank interest rate paths; elevated prints restrict policy easing and compress real yields.",
         "source": ""
       }
     }
