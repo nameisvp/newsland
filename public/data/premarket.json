@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T19:15:52.230942+00:00",
+  "updated": "2026-12-30T00:46:22.968024+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-29T19:15:52.222828+00:00",
+  "quote_updated": "2026-12-30T00:46:22.967478+00:00",
   "quote_date": "2026-12-28",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "DII Selling / FII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-29T19:15:55.183556+00:00"
+    "updated": "2026-12-30T00:46:24.740106+00:00"
   },
   "vix": {
     "price": "13.10",
@@ -29,13 +29,13 @@
   },
   "overnight": {
     "SP500": {
-      "val": "7,384",
-      "pct": -0.48,
+      "val": "7,393",
+      "pct": -0.34,
       "date": "2026-12-29"
     },
     "NASDAQ": {
-      "val": "24,906",
-      "pct": -0.74,
+      "val": "24,936",
+      "pct": -0.61,
       "date": "2026-12-29"
     },
     "US10Y": {
@@ -48,12 +48,12 @@
     "key": "BRENT",
     "quote_date": "2026-12-29",
     "label": "Brent Crude",
-    "price": "87.10",
-    "price_raw": 87.1,
+    "price": "86.93",
+    "price_raw": 86.93,
     "prev_close": 89.0,
     "prev_close_fmt": "89.00",
-    "change": -1.9,
-    "change_pct": -2.13,
+    "change": -2.07,
+    "change_pct": -2.33,
     "direction": "down",
     "unit": "USD/bbl",
     "range_52w": {
@@ -61,8 +61,8 @@
       "high": 126.1,
       "low_fmt": "59.45",
       "high_fmt": "126.10",
-      "pos_pct": 41.5,
-      "pct_from_high": -30.93
+      "pos_pct": 41.2,
+      "pct_from_high": -31.06
     }
   },
   "usdinr": {
@@ -157,7 +157,7 @@
       "num": "02",
       "title": "Crude and input costs",
       "bias": "Context",
-      "desc": "Latest Brent quote: 87.10 USD/bbl (-2.13%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
+      "desc": "Latest Brent quote: 86.93 USD/bbl (-2.33%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
     },
     {
       "num": "03",
@@ -173,12 +173,12 @@
         "key": "BRENT",
         "quote_date": "2026-12-29",
         "label": "Brent Crude",
-        "price": "87.10",
-        "price_raw": 87.1,
+        "price": "86.93",
+        "price_raw": 86.93,
         "prev_close": 89.0,
         "prev_close_fmt": "89.00",
-        "change": -1.9,
-        "change_pct": -2.13,
+        "change": -2.07,
+        "change_pct": -2.33,
         "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
@@ -186,20 +186,20 @@
           "high": 126.1,
           "low_fmt": "59.45",
           "high_fmt": "126.10",
-          "pos_pct": 41.5,
-          "pct_from_high": -30.93
+          "pos_pct": 41.2,
+          "pct_from_high": -31.06
         }
       },
       "wti": {
         "key": "WTI",
         "quote_date": "2026-12-29",
         "label": "WTI Crude",
-        "price": "78.84",
-        "price_raw": 78.84,
+        "price": "78.68",
+        "price_raw": 78.68,
         "prev_close": 80.9,
         "prev_close_fmt": "80.90",
-        "change": -2.06,
-        "change_pct": -2.55,
+        "change": -2.22,
+        "change_pct": -2.74,
         "direction": "down",
         "unit": "USD/bbl",
         "range_52w": {
@@ -207,20 +207,20 @@
           "high": 119.48,
           "low_fmt": "55.76",
           "high_fmt": "119.48",
-          "pos_pct": 36.2,
-          "pct_from_high": -34.01
+          "pos_pct": 36.0,
+          "pct_from_high": -34.15
         }
       },
       "natgas": {
         "key": "NATGAS",
         "quote_date": "2026-12-29",
         "label": "Natural Gas",
-        "price": "2.76",
-        "price_raw": 2.762,
+        "price": "2.80",
+        "price_raw": 2.797,
         "prev_close": 2.742,
         "prev_close_fmt": "2.74",
-        "change": 0.02,
-        "change_pct": 0.73,
+        "change": 0.055,
+        "change_pct": 2.01,
         "direction": "up",
         "unit": "USD/MMBtu",
         "range_52w": {
@@ -228,20 +228,20 @@
           "high": 7.83,
           "low_fmt": "2.48",
           "high_fmt": "7.83",
-          "pos_pct": 5.2,
-          "pct_from_high": -64.71
+          "pos_pct": 5.9,
+          "pct_from_high": -64.26
         }
       },
       "gold": {
         "key": "GOLD",
         "quote_date": "2026-12-29",
         "label": "Gold",
-        "price": "3,556.60",
-        "price_raw": 3556.6001,
+        "price": "3,556.40",
+        "price_raw": 3556.3999,
         "prev_close": 3618.6001,
         "prev_close_fmt": "3,618.60",
-        "change": -62.0,
-        "change_pct": -1.71,
+        "change": -62.2002,
+        "change_pct": -1.72,
         "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
@@ -250,19 +250,19 @@
           "low_fmt": "3,425.20",
           "high_fmt": "5,586.20",
           "pos_pct": 6.1,
-          "pct_from_high": -36.33
+          "pct_from_high": -36.34
         }
       },
       "silver": {
         "key": "SILVER",
         "quote_date": "2026-12-29",
         "label": "Silver",
-        "price": "41.31",
-        "price_raw": 41.31,
+        "price": "41.36",
+        "price_raw": 41.36,
         "prev_close": 42.685,
         "prev_close_fmt": "42.69",
-        "change": -1.375,
-        "change_pct": -3.22,
+        "change": -1.325,
+        "change_pct": -3.1,
         "direction": "down",
         "unit": "USD/oz",
         "range_52w": {
@@ -270,14 +270,14 @@
           "high": 121.3,
           "low_fmt": "40.05",
           "high_fmt": "121.30",
-          "pos_pct": 1.5,
-          "pct_from_high": -65.94
+          "pos_pct": 1.6,
+          "pct_from_high": -65.9
         }
       },
       "catalyst": {
-        "title": "FOMC minutes and oil inventories among key data due Wednesday",
-        "url": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz",
+        "url": "https://www.livemint.com/market/oil-dips-below-90-in-quiet-holiday-trading-with-focus-on-hormuz-11798579331271.html",
+        "why_it_matters": "Falling crude can ease India’s import bill and input costs for airlines and paints, while reducing upstream oil realizations.",
         "source": ""
       }
     },
@@ -312,13 +312,13 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,384",
-          "pct": -0.48,
+          "val": "7,393",
+          "pct": -0.34,
           "date": "2026-12-29"
         },
         "NASDAQ": {
-          "val": "24,906",
-          "pct": -0.74,
+          "val": "24,936",
+          "pct": -0.61,
           "date": "2026-12-29"
         },
         "US10Y": {
@@ -328,8 +328,8 @@
         }
       },
       "catalyst": {
-        "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
-        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+        "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+        "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
         "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
