@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T15:30:19.110750+00:00",
+  "updated": "2026-12-30T21:37:37.012796+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-30T15:30:19.110216+00:00",
-  "quote_date": "2026-12-30",
+  "quote_updated": "2026-12-30T21:37:37.012313+00:00",
+  "quote_date": "2026-12-29",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,52 +19,32 @@
     "trend": "FII Selling / DII Absorbing",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-30T15:30:22.235468+00:00"
+    "updated": "2026-12-30T21:37:39.921691+00:00"
   },
   "vix": {
     "price": "13.39",
     "change": "+0.27",
-    "change_pct": "+2.08%",
+    "change_pct": "+2.07%",
     "regime": "Normal Volatility"
   },
   "overnight": {
     "SP500": {
-      "val": "7,384",
-      "pct": -0.13,
+      "val": "7,331",
+      "pct": -0.84,
       "date": "2026-12-30"
     },
     "NASDAQ": {
-      "val": "24,917",
-      "pct": -0.08,
+      "val": "24,730",
+      "pct": -0.83,
       "date": "2026-12-30"
     },
     "US10Y": {
-      "val": "5.07%",
-      "pct": 0.08,
+      "val": "5.06%",
+      "pct": -0.16,
       "date": "2026-12-30"
     }
   },
-  "brent": {
-    "key": "BRENT",
-    "quote_date": "2026-12-30",
-    "label": "Brent Crude",
-    "price": "84.99",
-    "price_raw": 84.99,
-    "prev_close": 86.11,
-    "prev_close_fmt": "86.11",
-    "change": -1.12,
-    "change_pct": -1.3,
-    "direction": "down",
-    "unit": "USD/bbl",
-    "range_52w": {
-      "low": 59.45,
-      "high": 126.1,
-      "low_fmt": "59.45",
-      "high_fmt": "126.10",
-      "pos_pct": 38.3,
-      "pct_from_high": -32.6
-    }
-  },
+  "brent": null,
   "usdinr": {
     "key": "USDINR",
     "quote_date": "2026-12-30",
@@ -88,35 +68,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25201,
-      "s1": 24905,
-      "r1": 25374,
-      "s2": 24732,
-      "r2": 25670,
-      "date": "2026-12-30"
+      "pivot": 25282,
+      "s1": 25135,
+      "r1": 25422,
+      "s2": 24995,
+      "r2": 25569,
+      "date": "2026-12-29"
     },
     "banknifty": {
-      "pivot": 62806,
-      "s1": 62245,
-      "r1": 63214,
-      "s2": 61837,
-      "r2": 63775,
-      "date": "2026-12-30"
+      "pivot": 62971,
+      "s1": 62420,
+      "r1": 63401,
+      "s2": 61990,
+      "r2": 63953,
+      "date": "2026-12-29"
     }
   },
   "posture": {
-    "dma50": 24894,
-    "dma50_fmt": "24,894",
-    "pct_dma50": 0.74,
-    "dma200": 24027,
-    "dma200_fmt": "24,027",
-    "pct_dma200": 4.38,
+    "dma50": 24853,
+    "dma50_fmt": "24,853",
+    "pct_dma50": 1.7,
+    "dma200": 24024,
+    "dma200_fmt": "24,024",
+    "pct_dma200": 5.21,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -4.91,
-    "pos_52w": 69.1,
+    "pct_from_high52": -4.16,
+    "pos_52w": 73.8,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -154,121 +134,28 @@
       "desc": "FII -369 crore; DII +2,479 crore. Combined net buying ₹2,110 crore."
     },
     {
-      "num": "02",
-      "title": "Crude and input costs",
-      "bias": "Context",
-      "desc": "Latest Brent quote: 84.99 USD/bbl (-1.30%). Higher crude can raise import and input costs; lower crude can ease them. This quote alone does not establish the cause of the move."
-    },
-    {
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 4.9% below 52W high (26,373), trading 4.4% above 200-DMA (24,027). Sector participation: 1/5 sectors in green (Top: IT +0.42%)."
+      "desc": "Nifty is 4.2% below 52W high (26,373), trading 5.2% above 200-DMA (24,024). Sector participation: 1/5 sectors in green (Top: IT +0.42%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,079 (-0.57% versus previous close). Latest Nifty reading is below the 25,201 pivot. Next calculated resistance above this reading: 25,374. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.9% from 52W peak, +4.4% vs 200-DMA). Sector breadth: 1/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,079 (-0.57% versus previous close). Latest Nifty reading is below the 25,282 pivot. Next calculated resistance above this reading: 25,422. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.2% from 52W peak, +5.2% vs 200-DMA). Sector breadth: 1/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
-      "brent": {
-        "key": "BRENT",
-        "quote_date": "2026-12-30",
-        "label": "Brent Crude",
-        "price": "84.99",
-        "price_raw": 84.99,
-        "prev_close": 86.11,
-        "prev_close_fmt": "86.11",
-        "change": -1.12,
-        "change_pct": -1.3,
-        "direction": "down",
-        "unit": "USD/bbl",
-        "range_52w": {
-          "low": 59.45,
-          "high": 126.1,
-          "low_fmt": "59.45",
-          "high_fmt": "126.10",
-          "pos_pct": 38.3,
-          "pct_from_high": -32.6
-        }
-      },
-      "wti": {
-        "key": "WTI",
-        "quote_date": "2026-12-30",
-        "label": "WTI Crude",
-        "price": "76.88",
-        "price_raw": 76.88,
-        "prev_close": 78.0,
-        "prev_close_fmt": "78.00",
-        "change": -1.12,
-        "change_pct": -1.44,
-        "direction": "down",
-        "unit": "USD/bbl",
-        "range_52w": {
-          "low": 55.76,
-          "high": 119.48,
-          "low_fmt": "55.76",
-          "high_fmt": "119.48",
-          "pos_pct": 33.1,
-          "pct_from_high": -35.65
-        }
-      },
+      "brent": null,
+      "wti": null,
       "natgas": null,
-      "gold": {
-        "key": "GOLD",
-        "quote_date": null,
-        "label": "Gold",
-        "price": "3,558.80",
-        "price_raw": 3558.8,
-        "prev_close": 3565.6001,
-        "prev_close_fmt": "3,565.60",
-        "change": -6.8,
-        "change_pct": -0.19,
-        "direction": "down",
-        "unit": "USD/oz",
-        "range_52w": {
-          "low": 3425.2,
-          "high": 5586.2,
-          "low_fmt": "3,425.20",
-          "high_fmt": "5,586.20",
-          "pos_pct": 6.2,
-          "pct_from_high": -36.29
-        }
-      },
-      "silver": {
-        "key": "SILVER",
-        "quote_date": "2026-12-30",
-        "label": "Silver",
-        "price": "41.22",
-        "price_raw": 41.225,
-        "prev_close": 41.32,
-        "prev_close_fmt": "41.32",
-        "change": -0.095,
-        "change_pct": -0.23,
-        "direction": "down",
-        "unit": "USD/oz",
-        "range_52w": {
-          "low": 40.05,
-          "high": 121.3,
-          "low_fmt": "40.05",
-          "high_fmt": "121.30",
-          "pos_pct": 1.4,
-          "pct_from_high": -66.01
-        }
-      },
+      "gold": null,
+      "silver": null,
       "catalyst": {
-        "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
-        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
+        "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+        "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     },
     "earnings": [
-      {
-        "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
-        "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
-        "companies": [],
-        "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-        "source": ""
-      },
       {
         "title": "Ather Energy starts trial production at Maharashtra plant, targets 11.4 lakh units by Q2 FY28",
         "url": "https://www.cnbctv18.com/market/stocks/ather-energy-share-price-starts-trial-production-at-maharashtra-plant-targets-11-4-lakh-units-by-q2-fy28-20062988.htm",
@@ -282,29 +169,36 @@
         "companies": [],
         "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
+      },
+      {
+        "title": "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT ₹1,080 cr, zooms 65% Y-o-Y",
+        "url": "https://www.livemint.com/market/yes-bank-in-middle-of-a-genuine-core-operating-turnaround-as-q2-fy27-pat-1-080-cr-zooms-65-yoy-11798618850093.html",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
       }
     ],
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,384",
-          "pct": -0.13,
+          "val": "7,331",
+          "pct": -0.84,
           "date": "2026-12-30"
         },
         "NASDAQ": {
-          "val": "24,917",
-          "pct": -0.08,
+          "val": "24,730",
+          "pct": -0.83,
           "date": "2026-12-30"
         },
         "US10Y": {
-          "val": "5.07%",
-          "pct": 0.08,
+          "val": "5.06%",
+          "pct": -0.16,
           "date": "2026-12-30"
         }
       },
       "catalyst": {
-        "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+        "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+        "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
         "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
