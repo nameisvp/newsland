@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-31T09:23:33.389391+00:00",
+  "updated": "2026-12-31T17:28:34.004537+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-31T09:23:33.388856+00:00",
+  "quote_updated": "2026-12-31T17:28:34.004108+00:00",
   "quote_date": "2026-12-31",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
-  "live_nifty_price": "25,202",
-  "live_pts": 52,
-  "live_pct": 0.21,
+  "live_nifty_price": "25,310",
+  "live_pts": 161,
+  "live_pct": 0.64,
   "nifty_prev_close": "25,149",
   "fii_dii": {
-    "date": "30 Dec 2026 (Prev Close)",
-    "fii_net_cr": -369.08,
-    "dii_net_cr": 2479.38,
-    "net_cr": 2110.3,
-    "trend": "FII Selling / DII Absorbing",
+    "date": "31 Dec 2026 (Prev Close)",
+    "fii_net_cr": 1492.62,
+    "dii_net_cr": 1282.5,
+    "net_cr": 2775.12,
+    "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-31T09:23:35.400963+00:00"
+    "updated": "2026-12-31T17:28:36.657257+00:00"
   },
   "vix": {
-    "price": "13.44",
-    "change": "+0.09",
-    "change_pct": "+0.67%",
+    "price": "13.39",
+    "change": "+0.04",
+    "change_pct": "+0.32%",
     "regime": "Normal Volatility"
   },
   "overnight": {
     "SP500": {
-      "val": "7,331",
-      "pct": -0.84,
-      "date": "2026-12-30"
+      "val": "7,238",
+      "pct": -1.28,
+      "date": "2026-12-31"
     },
     "NASDAQ": {
-      "val": "24,730",
-      "pct": -0.83,
-      "date": "2026-12-30"
+      "val": "24,363",
+      "pct": -1.48,
+      "date": "2026-12-31"
     },
     "US10Y": {
-      "val": "5.06%",
-      "pct": -0.16,
-      "date": "2026-12-30"
+      "val": "5.18%",
+      "pct": 2.51,
+      "date": "2026-12-31"
     }
   },
   "brent": null,
@@ -49,12 +49,12 @@
     "key": "USDINR",
     "quote_date": "2026-12-31",
     "label": "INR / USD",
-    "price": "93.61",
-    "price_raw": 93.615,
+    "price": "93.58",
+    "price_raw": 93.58,
     "prev_close": 93.675,
     "prev_close_fmt": "93.68",
-    "change": -0.06,
-    "change_pct": -0.06,
+    "change": -0.095,
+    "change_pct": -0.1,
     "direction": "down",
     "unit": "",
     "range_52w": {
@@ -62,85 +62,85 @@
       "high": 97.05,
       "low_fmt": "85.86",
       "high_fmt": "97.05",
-      "pos_pct": 69.3,
-      "pct_from_high": -3.54
+      "pos_pct": 69.0,
+      "pct_from_high": -3.58
     }
   },
   "pivots": {
     "nifty": {
-      "pivot": 25201,
-      "s1": 24905,
-      "r1": 25374,
-      "s2": 24732,
-      "r2": 25670,
-      "date": "2026-12-30"
+      "pivot": 25222,
+      "s1": 25133,
+      "r1": 25398,
+      "s2": 24957,
+      "r2": 25486,
+      "date": "2026-12-31"
     },
     "banknifty": {
-      "pivot": 62806,
-      "s1": 62245,
-      "r1": 63214,
-      "s2": 61837,
-      "r2": 63775,
-      "date": "2026-12-30"
+      "pivot": 62726,
+      "s1": 62493,
+      "r1": 63193,
+      "s2": 62027,
+      "r2": 63426,
+      "date": "2026-12-31"
     }
   },
   "posture": {
-    "dma50": 24935,
-    "dma50_fmt": "24,935",
-    "pct_dma50": 1.07,
+    "dma50": 24938,
+    "dma50_fmt": "24,938",
+    "pct_dma50": 1.49,
     "dma200": 24033,
     "dma200_fmt": "24,033",
-    "pct_dma200": 4.86,
+    "pct_dma200": 5.31,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -4.44,
-    "pos_52w": 72.1,
+    "pct_from_high52": -4.03,
+    "pos_52w": 74.6,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
-    "advances": 4,
+    "advances": 5,
     "total": 5,
     "sectors": [
       {
         "name": "Metal",
-        "pct": 1.43
+        "pct": 1.94
       },
       {
         "name": "Auto",
-        "pct": 0.49
-      },
-      {
-        "name": "IT",
-        "pct": 0.1
-      },
-      {
-        "name": "FMCG",
-        "pct": 0.09
+        "pct": 0.95
       },
       {
         "name": "Bank",
-        "pct": -0.01
+        "pct": 0.38
+      },
+      {
+        "name": "IT",
+        "pct": 0.37
+      },
+      {
+        "name": "FMCG",
+        "pct": 0.3
       }
     ],
-    "summary": "4/5 sectors in green"
+    "summary": "5/5 sectors in green"
   },
   "session_drivers": [
     {
       "num": "01",
       "title": "Institutional flows",
       "bias": "Context",
-      "desc": "FII -369 crore; DII +2,479 crore. Combined net buying ₹2,110 crore."
+      "desc": "FII +1,493 crore; DII +1,282 crore. Combined net buying ₹2,775 crore."
     },
     {
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 4.4% below 52W high (26,373), trading 4.9% above 200-DMA (24,033). Sector participation: 4/5 sectors in green (Top: Metal +1.43%)."
+      "desc": "Nifty is 4.0% below 52W high (26,373), trading 5.3% above 200-DMA (24,033). Sector participation: 5/5 sectors in green (Top: Metal +1.94%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,202 (+0.21% versus previous close). Latest Nifty reading is above the 25,201 pivot. Next calculated resistance above this reading: 25,374. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.4% from 52W peak, +4.9% vs 200-DMA). Sector breadth: 4/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,310 (+0.64% versus previous close). Latest Nifty reading is above the 25,222 pivot. Next calculated resistance above this reading: 25,398. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.0% from 52W peak, +5.3% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": null,
@@ -149,35 +149,35 @@
       "gold": null,
       "silver": null,
       "catalyst": {
-        "title": "Gold slips after Fed mins; focus on next week's US jobs data: Anup Sahu",
-        "url": "https://www.business-standard.com/markets/news/gold-slips-after-fed-meeting-focus-on-next-week-s-us-jobs-data-anup-sahu-126123100401_1.html",
+        "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+        "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
         "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",
-        "url": "https://www.investing.com/news/economy-news/outflows-iran-war-end-indian-shares-11year-winning-streak-earnings-brighten-2027-outlook-5108507",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?",
-        "url": "https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html",
+        "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
+        "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html",
         "companies": [
           {
-            "name": "Vedanta",
-            "symbol": "vedanta"
+            "name": "Paytm",
+            "symbol": "paytm"
           }
         ],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "Lower input costs, stronger demand to lift corporate earnings in 2027: Motilal Oswal MF",
-        "url": "https://www.cnbctv18.com/market/lower-input-costs-earnings-growth-2027-ajay-khandelwal-motilal-oswal-mutual-fund-alpha-article-20063360.htm",
+        "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
+        "url": "https://www.cnbctv18.com/market/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2027-outlook-20063614.htm",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Cupid expects Q3 revenue to cross ₹281 crore, sees record EBITDA and PAT",
+        "url": "https://www.cnbctv18.com/market/stocks/cupid-share-price-expects-q3-revenue-to-cross-rs-281-crore-sees-record-ebitda-and-pat-20063636.htm",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -186,24 +186,24 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,331",
-          "pct": -0.84,
-          "date": "2026-12-30"
+          "val": "7,238",
+          "pct": -1.28,
+          "date": "2026-12-31"
         },
         "NASDAQ": {
-          "val": "24,730",
-          "pct": -0.83,
-          "date": "2026-12-30"
+          "val": "24,363",
+          "pct": -1.48,
+          "date": "2026-12-31"
         },
         "US10Y": {
-          "val": "5.06%",
-          "pct": -0.16,
-          "date": "2026-12-30"
+          "val": "5.18%",
+          "pct": 2.51,
+          "date": "2026-12-31"
         }
       },
       "catalyst": {
-        "title": "Gold slips after Fed mins; focus on next week's US jobs data: Anup Sahu",
-        "url": "https://www.business-standard.com/markets/news/gold-slips-after-fed-meeting-focus-on-next-week-s-us-jobs-data-anup-sahu-126123100401_1.html",
+        "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+        "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
         "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
