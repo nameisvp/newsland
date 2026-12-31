@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31T17:28:34.004537+00:00",
+  "updated": "2026-12-31T22:48:47.271276+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-31T17:28:34.004108+00:00",
-  "quote_date": "2026-12-31",
+  "quote_updated": "2026-12-31T22:48:47.270779+00:00",
+  "quote_date": "2026-12-30",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,28 +19,28 @@
     "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-31T17:28:36.657257+00:00"
+    "updated": "2026-12-31T22:48:49.638772+00:00"
   },
   "vix": {
     "price": "13.39",
     "change": "+0.04",
-    "change_pct": "+0.32%",
+    "change_pct": "+0.31%",
     "regime": "Normal Volatility"
   },
   "overnight": {
     "SP500": {
-      "val": "7,238",
-      "pct": -1.28,
+      "val": "7,266",
+      "pct": -0.9,
       "date": "2026-12-31"
     },
     "NASDAQ": {
-      "val": "24,363",
-      "pct": -1.48,
+      "val": "24,493",
+      "pct": -0.96,
       "date": "2026-12-31"
     },
     "US10Y": {
-      "val": "5.18%",
-      "pct": 2.51,
+      "val": "5.20%",
+      "pct": 2.85,
       "date": "2026-12-31"
     }
   },
@@ -68,35 +68,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25222,
-      "s1": 25133,
-      "r1": 25398,
-      "s2": 24957,
-      "r2": 25486,
-      "date": "2026-12-31"
+      "pivot": 25201,
+      "s1": 24905,
+      "r1": 25374,
+      "s2": 24732,
+      "r2": 25670,
+      "date": "2026-12-30"
     },
     "banknifty": {
-      "pivot": 62726,
-      "s1": 62493,
-      "r1": 63193,
-      "s2": 62027,
-      "r2": 63426,
-      "date": "2026-12-31"
+      "pivot": 62806,
+      "s1": 62245,
+      "r1": 63214,
+      "s2": 61837,
+      "r2": 63775,
+      "date": "2026-12-30"
     }
   },
   "posture": {
-    "dma50": 24938,
-    "dma50_fmt": "24,938",
-    "pct_dma50": 1.49,
-    "dma200": 24033,
-    "dma200_fmt": "24,033",
-    "pct_dma200": 5.31,
+    "dma50": 24894,
+    "dma50_fmt": "24,894",
+    "pct_dma50": 0.74,
+    "dma200": 24027,
+    "dma200_fmt": "24,027",
+    "pct_dma200": 4.38,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -4.03,
-    "pos_52w": 74.6,
+    "pct_from_high52": -4.91,
+    "pos_52w": 69.1,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -137,10 +137,10 @@
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 4.0% below 52W high (26,373), trading 5.3% above 200-DMA (24,033). Sector participation: 5/5 sectors in green (Top: Metal +1.94%)."
+      "desc": "Nifty is 4.9% below 52W high (26,373), trading 4.4% above 200-DMA (24,027). Sector participation: 5/5 sectors in green (Top: Metal +1.94%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,310 (+0.64% versus previous close). Latest Nifty reading is above the 25,222 pivot. Next calculated resistance above this reading: 25,398. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.0% from 52W peak, +5.3% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,310 (+0.64% versus previous close). Latest Nifty reading is above the 25,201 pivot. Next calculated resistance above this reading: 25,374. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.9% from 52W peak, +4.4% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": null,
@@ -149,9 +149,9 @@
       "gold": null,
       "silver": null,
       "catalyst": {
-        "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
-        "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+        "why_it_matters": "Rising crude can increase India’s import bill and input costs, while supporting upstream oil realizations.",
         "source": ""
       }
     },
@@ -176,8 +176,8 @@
         "source": ""
       },
       {
-        "title": "Cupid expects Q3 revenue to cross ₹281 crore, sees record EBITDA and PAT",
-        "url": "https://www.cnbctv18.com/market/stocks/cupid-share-price-expects-q3-revenue-to-cross-rs-281-crore-sees-record-ebitda-and-pat-20063636.htm",
+        "title": "Lower input costs, stronger demand to lift corporate earnings in 2027: Motilal Oswal MF",
+        "url": "https://www.cnbctv18.com/market/lower-input-costs-earnings-growth-2027-ajay-khandelwal-motilal-oswal-mutual-fund-alpha-article-20063360.htm",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -186,25 +186,25 @@
     "global_macro": {
       "overnight": {
         "SP500": {
-          "val": "7,238",
-          "pct": -1.28,
+          "val": "7,266",
+          "pct": -0.9,
           "date": "2026-12-31"
         },
         "NASDAQ": {
-          "val": "24,363",
-          "pct": -1.48,
+          "val": "24,493",
+          "pct": -0.96,
           "date": "2026-12-31"
         },
         "US10Y": {
-          "val": "5.18%",
-          "pct": 2.51,
+          "val": "5.20%",
+          "pct": 2.85,
           "date": "2026-12-31"
         }
       },
       "catalyst": {
-        "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
-        "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
-        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
+        "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+        "why_it_matters": "Rising crude can increase India’s import bill and input costs, while supporting upstream oil realizations.",
         "source": ""
       }
     }
