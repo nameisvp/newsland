@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01T03:21:21.610480+00:00",
+  "updated": "2027-01-01T11:44:51.019157+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2027-01-01T03:21:21.609961+00:00",
-  "quote_date": "2026-12-31",
+  "quote_updated": "2027-01-01T11:44:51.018604+00:00",
+  "quote_date": "2027-01-01",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
-  "live_nifty_price": "25,310",
-  "live_pts": 161,
-  "live_pct": 0.64,
-  "nifty_prev_close": "25,149",
+  "live_nifty_price": "25,276",
+  "live_pts": 17,
+  "live_pct": 0.07,
+  "nifty_prev_close": "25,259",
   "fii_dii": {
     "date": "31 Dec 2026 (Prev Close)",
     "fii_net_cr": 1492.62,
@@ -19,12 +19,12 @@
     "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2027-01-01T03:21:23.604009+00:00"
+    "updated": "2027-01-01T11:44:52.734628+00:00"
   },
   "vix": {
     "price": "13.37",
-    "change": "+0.03",
-    "change_pct": "+0.19%",
+    "change": "-0.06",
+    "change_pct": "-0.45%",
     "regime": "Normal Volatility"
   },
   "overnight": {
@@ -47,14 +47,14 @@
   "brent": null,
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2026-12-31",
+    "quote_date": "2027-01-01",
     "label": "INR / USD",
-    "price": "93.58",
-    "price_raw": 93.58,
-    "prev_close": 93.675,
-    "prev_close_fmt": "93.68",
-    "change": -0.095,
-    "change_pct": -0.1,
+    "price": "93.56",
+    "price_raw": 93.555,
+    "prev_close": 93.58,
+    "prev_close_fmt": "93.58",
+    "change": -0.025,
+    "change_pct": -0.03,
     "direction": "down",
     "unit": "",
     "range_52w": {
@@ -62,69 +62,69 @@
       "high": 97.05,
       "low_fmt": "85.86",
       "high_fmt": "97.05",
-      "pos_pct": 69.0,
-      "pct_from_high": -3.58
+      "pos_pct": 68.7,
+      "pct_from_high": -3.61
     }
   },
   "pivots": {
     "nifty": {
-      "pivot": 25222,
-      "s1": 25133,
-      "r1": 25398,
-      "s2": 24957,
-      "r2": 25486,
-      "date": "2026-12-31"
+      "pivot": 25251,
+      "s1": 25163,
+      "r1": 25364,
+      "s2": 25050,
+      "r2": 25453,
+      "date": "2027-01-01"
     },
     "banknifty": {
-      "pivot": 62726,
+      "pivot": 62749,
       "s1": 62493,
-      "r1": 63193,
-      "s2": 62027,
-      "r2": 63426,
-      "date": "2026-12-31"
+      "r1": 63094,
+      "s2": 62148,
+      "r2": 63350,
+      "date": "2027-01-01"
     }
   },
   "posture": {
-    "dma50": 24938,
-    "dma50_fmt": "24,938",
-    "pct_dma50": 1.49,
-    "dma200": 24033,
-    "dma200_fmt": "24,033",
-    "pct_dma200": 5.31,
+    "dma50": 24985,
+    "dma50_fmt": "24,985",
+    "pct_dma50": 1.16,
+    "dma200": 24038,
+    "dma200_fmt": "24,038",
+    "pct_dma200": 5.15,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -4.03,
-    "pos_52w": 74.6,
+    "pct_from_high52": -4.16,
+    "pos_52w": 73.8,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
-    "advances": 5,
+    "advances": 2,
     "total": 5,
     "sectors": [
       {
-        "name": "Metal",
-        "pct": 1.94
-      },
-      {
         "name": "Auto",
-        "pct": 0.95
-      },
-      {
-        "name": "Bank",
-        "pct": 0.38
-      },
-      {
-        "name": "IT",
-        "pct": 0.37
+        "pct": 0.71
       },
       {
         "name": "FMCG",
-        "pct": 0.3
+        "pct": 0.5
+      },
+      {
+        "name": "Bank",
+        "pct": 0.0
+      },
+      {
+        "name": "IT",
+        "pct": -0.49
+      },
+      {
+        "name": "Metal",
+        "pct": -0.57
       }
     ],
-    "summary": "5/5 sectors in green"
+    "summary": "2/5 sectors in green"
   },
   "session_drivers": [
     {
@@ -137,10 +137,10 @@
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 4.0% below 52W high (26,373), trading 5.3% above 200-DMA (24,033). Sector participation: 5/5 sectors in green (Top: Metal +1.94%)."
+      "desc": "Nifty is 4.2% below 52W high (26,373), trading 5.2% above 200-DMA (24,038). Sector participation: 2/5 sectors in green (Top: Auto +0.71%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,310 (+0.64% versus previous close). Latest Nifty reading is above the 25,222 pivot. Next calculated resistance above this reading: 25,398. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.0% from 52W peak, +5.3% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,276 (+0.07% versus previous close). Latest Nifty reading is above the 25,251 pivot. Next calculated resistance above this reading: 25,364. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.2% from 52W peak, +5.2% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": null,
@@ -149,40 +149,31 @@
       "gold": null,
       "silver": null,
       "catalyst": {
-        "title": "Gold heads for worst annual loss since 2013 as rate hike fears weigh",
-        "url": "https://www.business-standard.com/markets/commodities/gold-heads-for-worst-annual-loss-since-2013-as-rate-hike-fears-weigh-126123100952_1.html",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300; PSU banks, oil & gas drag, FMCG, auto gain",
+        "url": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-cupid-axis-bank-max-hudco-auto-sales-oil-adani-maruti-ambuja-dcb-share-price-liveblog-20063794.htm",
+        "why_it_matters": "Crude affects India’s import bill and energy-sensitive sectors; the headline does not establish a clear price direction.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "HUDCO Q3 Business Update: Loan sanctions at ₹1.3 lakh crore in nine months; Disbursements up 31%",
-        "url": "https://www.cnbctv18.com/market/hudco-share-price-q3-business-update-loan-sanctions-disbursements-spreads-fy27-guidance-psu-stocks-20063801.htm",
-        "companies": [],
-        "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
-        "source": ""
-      },
-      {
-        "title": "This Condom Maker Is Down 38% From Its 52-Week High, But Expects Record Q3 Revenue And Sees FY27 Guidance Beat",
-        "url": "https://www.ndtvprofit.com/markets/this-condom-maker-stock-is-down-38-from-its-52-week-high-but-expects-record-q3-revenue-and-sees-fy27-guidance-beat-bse-nse-sensex-today-trending-f-o-v-12536884#publisher=newsstand",
+        "title": "Capital Small Finance Bank Q3 business update: Deposits jump 20.2%, advances grow 25.1%",
+        "url": "https://www.cnbctv18.com/business/companies/capital-small-finance-bank-q3-business-update-deposits-advances-grow-20064191.htm",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "Titan, Kalyan Jewellers: UBS Sees 15-17% Store Growth in Q3 Earnings, Says Q4 May Trigger A Jewellery Stock Re-Rating",
-        "url": "https://www.ndtvprofit.com/markets/titan-kalyan-jewellers-ubs-sees-15-17-percent-store-growth-says-q4-may-trigger-a-jewellery-stocks-re-rating-earnings-bse-nse-sensex-january-1-2027-tre-12536806#publisher=newsstand",
-        "companies": [
-          {
-            "name": "Kalyan Jewellers",
-            "symbol": "kalyan jewellers"
-          },
-          {
-            "name": "Titan",
-            "symbol": "titan"
-          }
-        ],
+        "title": "Dhanlaxmi Bank's total business rises 19.6% to ₹38,187 crore in Q3",
+        "url": "https://www.cnbctv18.com/business/companies/dhanlaxmi-banks-total-business-rises-19-6pc-yoy-to-rs38187-crore-in-q3-20064187.htm",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "JTL Industries shares gain Q3 sales volume rises 21%; 9-month sales hit record high",
+        "url": "https://www.cnbctv18.com/market/jtl-industries-q3-update-share-price-sales-volume-jumps-record-high-business-update-20064151.htm",
+        "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       }
