@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31T22:48:47.271276+00:00",
+  "updated": "2027-01-01T03:21:21.610480+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2026-12-31T22:48:47.270779+00:00",
-  "quote_date": "2026-12-30",
+  "quote_updated": "2027-01-01T03:21:21.609961+00:00",
+  "quote_date": "2026-12-31",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,12 +19,12 @@
     "trend": "FII & DII Inflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2026-12-31T22:48:49.638772+00:00"
+    "updated": "2027-01-01T03:21:23.604009+00:00"
   },
   "vix": {
-    "price": "13.39",
-    "change": "+0.04",
-    "change_pct": "+0.31%",
+    "price": "13.37",
+    "change": "+0.03",
+    "change_pct": "+0.19%",
     "regime": "Normal Volatility"
   },
   "overnight": {
@@ -68,35 +68,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25201,
-      "s1": 24905,
-      "r1": 25374,
-      "s2": 24732,
-      "r2": 25670,
-      "date": "2026-12-30"
+      "pivot": 25222,
+      "s1": 25133,
+      "r1": 25398,
+      "s2": 24957,
+      "r2": 25486,
+      "date": "2026-12-31"
     },
     "banknifty": {
-      "pivot": 62806,
-      "s1": 62245,
-      "r1": 63214,
-      "s2": 61837,
-      "r2": 63775,
-      "date": "2026-12-30"
+      "pivot": 62726,
+      "s1": 62493,
+      "r1": 63193,
+      "s2": 62027,
+      "r2": 63426,
+      "date": "2026-12-31"
     }
   },
   "posture": {
-    "dma50": 24894,
-    "dma50_fmt": "24,894",
-    "pct_dma50": 0.74,
-    "dma200": 24027,
-    "dma200_fmt": "24,027",
-    "pct_dma200": 4.38,
+    "dma50": 24938,
+    "dma50_fmt": "24,938",
+    "pct_dma50": 1.49,
+    "dma200": 24033,
+    "dma200_fmt": "24,033",
+    "pct_dma200": 5.31,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -4.91,
-    "pos_52w": 69.1,
+    "pct_from_high52": -4.03,
+    "pos_52w": 74.6,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -137,10 +137,10 @@
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 4.9% below 52W high (26,373), trading 4.4% above 200-DMA (24,027). Sector participation: 5/5 sectors in green (Top: Metal +1.94%)."
+      "desc": "Nifty is 4.0% below 52W high (26,373), trading 5.3% above 200-DMA (24,033). Sector participation: 5/5 sectors in green (Top: Metal +1.94%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,310 (+0.64% versus previous close). Latest Nifty reading is above the 25,201 pivot. Next calculated resistance above this reading: 25,374. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.9% from 52W peak, +4.4% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,310 (+0.64% versus previous close). Latest Nifty reading is above the 25,222 pivot. Next calculated resistance above this reading: 25,398. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.0% from 52W peak, +5.3% vs 200-DMA). Sector breadth: 5/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": null,
@@ -149,36 +149,40 @@
       "gold": null,
       "silver": null,
       "catalyst": {
-        "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
-        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-        "why_it_matters": "Rising crude can increase India’s import bill and input costs, while supporting upstream oil realizations.",
+        "title": "Gold heads for worst annual loss since 2013 as rate hike fears weigh",
+        "url": "https://www.business-standard.com/markets/commodities/gold-heads-for-worst-annual-loss-since-2013-as-rate-hike-fears-weigh-126123100952_1.html",
+        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     },
     "earnings": [
       {
-        "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
-        "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html",
+        "title": "HUDCO Q3 Business Update: Loan sanctions at ₹1.3 lakh crore in nine months; Disbursements up 31%",
+        "url": "https://www.cnbctv18.com/market/hudco-share-price-q3-business-update-loan-sanctions-disbursements-spreads-fy27-guidance-psu-stocks-20063801.htm",
+        "companies": [],
+        "why_it_matters": "Alters market structure, compliance mandates, capital allocation rules, and retail derivative trading liquidity.",
+        "source": ""
+      },
+      {
+        "title": "This Condom Maker Is Down 38% From Its 52-Week High, But Expects Record Q3 Revenue And Sees FY27 Guidance Beat",
+        "url": "https://www.ndtvprofit.com/markets/this-condom-maker-stock-is-down-38-from-its-52-week-high-but-expects-record-q3-revenue-and-sees-fy27-guidance-beat-bse-nse-sensex-today-trending-f-o-v-12536884#publisher=newsstand",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Titan, Kalyan Jewellers: UBS Sees 15-17% Store Growth in Q3 Earnings, Says Q4 May Trigger A Jewellery Stock Re-Rating",
+        "url": "https://www.ndtvprofit.com/markets/titan-kalyan-jewellers-ubs-sees-15-17-percent-store-growth-says-q4-may-trigger-a-jewellery-stocks-re-rating-earnings-bse-nse-sensex-january-1-2027-tre-12536806#publisher=newsstand",
         "companies": [
           {
-            "name": "Paytm",
-            "symbol": "paytm"
+            "name": "Kalyan Jewellers",
+            "symbol": "kalyan jewellers"
+          },
+          {
+            "name": "Titan",
+            "symbol": "titan"
           }
         ],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
-        "url": "https://www.cnbctv18.com/market/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2027-outlook-20063614.htm",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
-        "title": "Lower input costs, stronger demand to lift corporate earnings in 2027: Motilal Oswal MF",
-        "url": "https://www.cnbctv18.com/market/lower-input-costs-earnings-growth-2027-ajay-khandelwal-motilal-oswal-mutual-fund-alpha-article-20063360.htm",
-        "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       }
@@ -202,9 +206,9 @@
         }
       },
       "catalyst": {
-        "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
-        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-        "why_it_matters": "Rising crude can increase India’s import bill and input costs, while supporting upstream oil realizations.",
+        "title": "Gold heads for worst annual loss since 2013 as rate hike fears weigh",
+        "url": "https://www.business-standard.com/markets/commodities/gold-heads-for-worst-annual-loss-since-2013-as-rate-hike-fears-weigh-126123100952_1.html",
+        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
     }
