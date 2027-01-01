@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T11:44:51.019157+00:00",
+  "updated": "2027-01-01T19:06:16.661433+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2027-01-01T11:44:51.018604+00:00",
-  "quote_date": "2027-01-01",
+  "quote_updated": "2027-01-01T19:06:16.660932+00:00",
+  "quote_date": "2026-12-31",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
   "bias_label": "LATEST AVAILABLE QUOTE",
@@ -12,14 +12,14 @@
   "live_pct": 0.07,
   "nifty_prev_close": "25,259",
   "fii_dii": {
-    "date": "31 Dec 2026 (Prev Close)",
-    "fii_net_cr": 1492.62,
-    "dii_net_cr": 1282.5,
-    "net_cr": 2775.12,
-    "trend": "FII & DII Inflows",
+    "date": "01 Jan 2027 (Prev Close)",
+    "fii_net_cr": -683.65,
+    "dii_net_cr": -1215.61,
+    "net_cr": -1899.26,
+    "trend": "Broad Institutional Outflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2027-01-01T11:44:52.734628+00:00"
+    "updated": "2027-01-01T19:06:19.504923+00:00"
   },
   "vix": {
     "price": "13.37",
@@ -68,35 +68,35 @@
   },
   "pivots": {
     "nifty": {
-      "pivot": 25251,
-      "s1": 25163,
-      "r1": 25364,
-      "s2": 25050,
-      "r2": 25453,
-      "date": "2027-01-01"
+      "pivot": 25222,
+      "s1": 25133,
+      "r1": 25398,
+      "s2": 24957,
+      "r2": 25486,
+      "date": "2026-12-31"
     },
     "banknifty": {
-      "pivot": 62749,
+      "pivot": 62726,
       "s1": 62493,
-      "r1": 63094,
-      "s2": 62148,
-      "r2": 63350,
-      "date": "2027-01-01"
+      "r1": 63193,
+      "s2": 62027,
+      "r2": 63426,
+      "date": "2026-12-31"
     }
   },
   "posture": {
-    "dma50": 24985,
-    "dma50_fmt": "24,985",
-    "pct_dma50": 1.16,
-    "dma200": 24038,
-    "dma200_fmt": "24,038",
-    "pct_dma200": 5.15,
+    "dma50": 24938,
+    "dma50_fmt": "24,938",
+    "pct_dma50": 1.49,
+    "dma200": 24033,
+    "dma200_fmt": "24,033",
+    "pct_dma200": 5.31,
     "high52": 26373,
     "high52_fmt": "26,373",
     "low52": 22180,
     "low52_fmt": "22,180",
-    "pct_from_high52": -4.16,
-    "pos_52w": 73.8,
+    "pct_from_high52": -4.03,
+    "pos_52w": 74.6,
     "regime": "STRUCTURAL UPTREND"
   },
   "sector_breadth": {
@@ -131,16 +131,16 @@
       "num": "01",
       "title": "Institutional flows",
       "bias": "Context",
-      "desc": "FII +1,493 crore; DII +1,282 crore. Combined net buying ₹2,775 crore."
+      "desc": "FII -684 crore; DII -1,216 crore. Combined net selling ₹1,899 crore."
     },
     {
       "num": "03",
       "title": "Market posture & breadth",
       "bias": "Context",
-      "desc": "Nifty is 4.2% below 52W high (26,373), trading 5.2% above 200-DMA (24,038). Sector participation: 2/5 sectors in green (Top: Auto +0.71%)."
+      "desc": "Nifty is 4.0% below 52W high (26,373), trading 5.3% above 200-DMA (24,033). Sector participation: 2/5 sectors in green (Top: Auto +0.71%)."
     }
   ],
-  "trader_take": "Latest available Nifty quote: 25,276 (+0.07% versus previous close). Latest Nifty reading is above the 25,251 pivot. Next calculated resistance above this reading: 25,364. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.2% from 52W peak, +5.2% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
+  "trader_take": "Latest available Nifty quote: 25,276 (+0.07% versus previous close). Latest Nifty reading is above the 25,222 pivot. Next calculated resistance above this reading: 25,398. Pivots are calculated references, not confirmed support or resistance. Market regime: STRUCTURAL UPTREND (-4.0% from 52W peak, +5.3% vs 200-DMA). Sector breadth: 2/5 sectors in green.",
   "postmarket_pillars": {
     "commodities": {
       "brent": null,
@@ -157,22 +157,22 @@
     },
     "earnings": [
       {
-        "title": "Capital Small Finance Bank Q3 business update: Deposits jump 20.2%, advances grow 25.1%",
-        "url": "https://www.cnbctv18.com/business/companies/capital-small-finance-bank-q3-business-update-deposits-advances-grow-20064191.htm",
+        "title": "Indian Real Estate Draws Record $9.1 Billion In 2026, Residential Bets More Than Double In Q4",
+        "url": "https://www.ndtvprofit.com/business/indian-real-estate-draws-record-9-1-billion-in-2026-residential-bets-more-than-double-in-q4-12539862#publisher=newsstand",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "Dhanlaxmi Bank's total business rises 19.6% to ₹38,187 crore in Q3",
-        "url": "https://www.cnbctv18.com/business/companies/dhanlaxmi-banks-total-business-rises-19-6pc-yoy-to-rs38187-crore-in-q3-20064187.htm",
+        "title": "V-Mart Q3 Update: Revenue jumps 27% to ₹1,427 crore, same-store sales rise",
+        "url": "https://www.cnbctv18.com/market/v-mart-q3-update-revenue-jumps-27pc-to-rs1427-crore-same-store-sales-rise-20064285.htm",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
       },
       {
-        "title": "JTL Industries shares gain Q3 sales volume rises 21%; 9-month sales hit record high",
-        "url": "https://www.cnbctv18.com/market/jtl-industries-q3-update-share-price-sales-volume-jumps-record-high-business-update-20064151.htm",
+        "title": "PNB Q3 update: Global business rises 13% to ₹32.57 lakh crore, advances jump 15%",
+        "url": "https://www.cnbctv18.com/market/pnb-q3-update-global-business-rises-13-pc-to-rs-32-57-lakh-crore-advances-jump-15-pc-20064302.htm",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -197,8 +197,8 @@
         }
       },
       "catalyst": {
-        "title": "Gold heads for worst annual loss since 2013 as rate hike fears weigh",
-        "url": "https://www.business-standard.com/markets/commodities/gold-heads-for-worst-annual-loss-since-2013-as-rate-hike-fears-weigh-126123100952_1.html",
+        "title": "S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast",
+        "url": "https://www.ndtvprofit.com/markets/s-p-500-target-2027-wall-street-is-split-from-8-050-to-8-900-heres-every-major-forecast-12539647#publisher=newsstand",
         "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
         "source": ""
       }
