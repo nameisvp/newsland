@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T19:06:16.661433+00:00",
+  "updated": "2027-01-02T00:42:20.783647+00:00",
   "schema_version": 2,
   "is_live": false,
-  "quote_updated": "2027-01-01T19:06:16.660932+00:00",
+  "quote_updated": "2027-01-02T00:42:20.783092+00:00",
   "quote_date": "2026-12-31",
   "quote_source": "yfinance",
   "live_bias_label": "LATEST AVAILABLE QUOTE",
@@ -19,7 +19,7 @@
     "trend": "Broad Institutional Outflows",
     "source": "https://www.nseindia.com/api/fiidiiTradeReact",
     "verified": true,
-    "updated": "2027-01-01T19:06:19.504923+00:00"
+    "updated": "2027-01-02T00:42:22.546792+00:00"
   },
   "vix": {
     "price": "13.37",
@@ -47,7 +47,7 @@
   "brent": null,
   "usdinr": {
     "key": "USDINR",
-    "quote_date": "2027-01-01",
+    "quote_date": "2026-12-31",
     "label": "INR / USD",
     "price": "93.56",
     "price_raw": 93.555,
@@ -157,13 +157,6 @@
     },
     "earnings": [
       {
-        "title": "Indian Real Estate Draws Record $9.1 Billion In 2026, Residential Bets More Than Double In Q4",
-        "url": "https://www.ndtvprofit.com/business/indian-real-estate-draws-record-9-1-billion-in-2026-residential-bets-more-than-double-in-q4-12539862#publisher=newsstand",
-        "companies": [],
-        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
-        "source": ""
-      },
-      {
         "title": "V-Mart Q3 Update: Revenue jumps 27% to ₹1,427 crore, same-store sales rise",
         "url": "https://www.cnbctv18.com/market/v-mart-q3-update-revenue-jumps-27pc-to-rs1427-crore-same-store-sales-rise-20064285.htm",
         "companies": [],
@@ -173,6 +166,13 @@
       {
         "title": "PNB Q3 update: Global business rises 13% to ₹32.57 lakh crore, advances jump 15%",
         "url": "https://www.cnbctv18.com/market/pnb-q3-update-global-business-rises-13-pc-to-rs-32-57-lakh-crore-advances-jump-15-pc-20064302.htm",
+        "companies": [],
+        "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
+        "source": ""
+      },
+      {
+        "title": "Indian Real Estate Draws Record $9.1 Billion In 2026, Residential Bets More Than Double In Q4",
+        "url": "https://www.ndtvprofit.com/business/indian-real-estate-draws-record-9-1-billion-in-2026-residential-bets-more-than-double-in-q4-12539862#publisher=newsstand",
         "companies": [],
         "why_it_matters": "Directly benchmarks valuation multiples against quarterly operational delivery and forward revenue guidance.",
         "source": ""
@@ -197,9 +197,9 @@
         }
       },
       "catalyst": {
-        "title": "S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast",
-        "url": "https://www.ndtvprofit.com/markets/s-p-500-target-2027-wall-street-is-split-from-8-050-to-8-900-heres-every-major-forecast-12539647#publisher=newsstand",
-        "why_it_matters": "Key market catalyst driving market liquidity and session volatility.",
+        "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+        "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+        "why_it_matters": "Guides global liquidity dynamics, US Dollar Index (DXY) trajectory, and foreign institutional (FII) capital allocations.",
         "source": ""
       }
     }
